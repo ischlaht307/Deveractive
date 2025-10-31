@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+
+description: this website is going to be built using node and pocketbase as the backend. Pocketbase will be used for the login system and for any preferences and data the website will have.
+---
