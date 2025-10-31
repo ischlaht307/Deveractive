@@ -55,13 +55,14 @@ export class LoginPage extends AppObject {
         this.#Render();
     }
     #Render() {
-        if (!this.lays) {
+       // if (!this.lays) {
             const b = this.lays.base = ui.addLayout(this.Appl.lays.root, "linear", "fillxy");
             b.addClass("card")
+            b._div.style.margin = "200px";
             // b.style.margin = "200px 200px 200px 200px";
 
             this.lays.txt = ui.addText(this.lays.base, "my text asdfasdfasdfsdafasdfsadfdsf,", "", -1, -1);
-        }
+        //}
     }
     Destroy() {
         this.lays.base.release();
