@@ -33,6 +33,40 @@
     //     }
     // }
 
+    import { LoginPage } from "./pages/Login/login.mjs";
+    const modifier = {
+        get fill(){
+            return {
+                'x': 'fillx',
+                'y': 'filly',
+                'xy': 'fillxy',
+                'yx': 'fillxy'
+            }
+        },
+        get fillMax(){
+            return 'fillxy'
+        },
+        get align(){
+            return {
+                'center': 'center'
+            }
+        },
+        fillMax( alignment ){
+            return `fillxy, ${ alignment }`
+        },
+        'fill': {
+            x( alignment ){
+                return `fillx, ${ alignment }`
+            },
+            y( alignment ){
+                return `filly, ${ alignment }`
+            },
+            xy( alignment ){
+                return `fillxy, ${ alignment}`
+            }
+        }
+    }
+
 
     // const lay = new Proxy(layoutOptions, {
     //     get: function(t, p, r) {
@@ -46,18 +80,17 @@
 
 
 
-export default class extends App
+export class main extends App
 {
     onStart()
     {
-        this.lay = ui.addLayout( 'main', 'linear', 'fillxy, center' );
-        this.txt = ui.addText(this.lay, 'this is some text', "");
-        this.txt.textSize = 50;
+        let {fill, fillMax} = modifier;
+        this.lays = {}
+        this.lays.root = ui.addLayout( 'main', "linear", "fillxy" );
+        // this.lays.root.backColor = "red";
+        new LoginPage(this);
+
     }
 }
-// const main = new Main();
-// window.main = main;
+window.main = main;
 
-
-// // const Main = new MAIN();
-// export { Main };

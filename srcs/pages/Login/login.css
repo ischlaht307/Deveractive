@@ -1,0 +1,6 @@
+.card{
+    border-radius: 20px;
+    background-color: red;
+    background-image: radial-gradient(rgba(180, 180, 180, 0.8), rgba(140, 140, 140, 0.8));
+    box-shadow: 10px 10px 20px 6px black;
+}
