@@ -1,0 +1,17 @@
+{
+	"compilerOptions": {
+		"ignoreDeprecations": "6.0",
+		"experimentalDecorators": true,
+		"noImplicitAny":false,
+	"baseUrl": ".",
+		"module": "ESNext",
+		"target": "ESNext",
+		"checkJs": true,
+		"moduleResolution": "node"
+	},
+	"typeAcquisition": {
+		"include": ["jest"]
+	},
+	// "include": ["srcs/**/*", "utils.mjs", "Lib/**/*","" "*.mjs", "utils.d.ts", "types/**/*.d.ts"],
+	"exclude": ["node_modules", "docs", "trash"]
+}

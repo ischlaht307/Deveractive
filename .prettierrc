@@ -1,0 +1,18 @@
+{
+  "tabWidth": 4,
+  "useTabs": false,
+  "bracketSameLine": false,
+  "bracketSpacing": true,
+  "endOfLine": "lf",
+  "objectWrap": "preserve",
+  "quoteProps": "as-needed",
+  "semi": true,
+  "singleQuote": false,
+  "insertPragma": true,
+  "arrowParens": "avoid",
+  "checkIgnorePragma": true,
+  "embeddedLanguageFormatting": "auto",
+  "experimentalOperatorPosition": "end",
+  "proseWrap": "always",
+  "experimentalTernaries": true
+}

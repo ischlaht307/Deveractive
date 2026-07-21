@@ -1,38 +1,49 @@
 
-# ai stuff
+``` javascript
 
-**`Firecrawl`**
 
-```javascript
+ui.addMyVideo = function(parent, url, options, width, height)
+{
+    return new MyVideo(parent, url, options, width, height)
+}
 
-import Firecrawl from '@mendable/firecrawl-js';
 
-const firecrawl = new Firecrawl({ apiKey: "fc-a551772c380c42ecae4d0fde47ab70bc" });
 
-const schema = {
-  type: 'object',
-  properties: {
-    functions: { type: 'string' } || null,
-    parameters: { type: 'string' } || null,
-    return: { type: 'string' } || null,
-    descriptions: { type: 'string' },
-    examples: { type: 'string' } || null,
-  },
-  required: ['functions', 'descriptions', 'parameters', 'return', 'examples']
-};
+const MyVideo = class extends ui.Control
+{
+    constructor(parent, url, options, width, height)
+    {
+        super(parent, width, height, options, "MyVideo")
 
-const res = await firecrawl.extract({
-  urls: ['https://droidscript.github.io/Docs/docs/latest/Docs.htm','https://droidscript.github.io'],
-  prompt: 'Extract the title of the page.',
-  schema,
-  scrapeOptions: { formats: [{
-    type: 'json',
-    prompt: 'Extract',
-    schema }] },
-  output: 'json'
-});
+        this._create()
+    }
 
-console.log(res.status || res.success, res.data)
+    _create()
+    {
+        this._ctl = document.createElement( "video" )
+
+        // Make sure it will occupy the container's width and height
+        this._ctl.style.width = "100%"
+        this._ctl.style.height = "100%"
+
+        // Check if there is an "autoplay" option
+        if( this._options.includes("autoplay") ) this._ctl.autoplay = true
+
+        // Check if video is loop
+        if( this._options.includes("loop") ) this._ctl.loop = true
+
+        // Add the video element into the _div container
+        this._div.appendChild( this._ctl )
+    }
+
+}
+
+
+//Inherited setter/getter properties
+
+width, height, opacity, textSize, textColor, rotation, fontFile, visibility, type, absWidth, absHeight, backColor, backImage, isVisible, top, left, absTop, absLeft, parent, position, margins, padding, options, disabled, border, borderColor, borderStyle, cornerRadius, el, elStyle
+
+//Inherited methods
+
+setOnContextMenu, animate, setSize, show, hide, gone, destroy, setScale, getPosition, setMargins, setPadding, setPosition, setBorder, setCornerRadius, bringForward, sendBackward
 ```
-
----

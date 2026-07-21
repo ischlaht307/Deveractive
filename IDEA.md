@@ -1,0 +1,1 @@
+Completely adding type hints and types for ide and framework integration. I want to Add All Possible JSDOCs to the framework located in the enjine.io.core folder without changing any of the actual code that makes up the framework, i then want to create a complete d.ts file for all of the framework for type hints.

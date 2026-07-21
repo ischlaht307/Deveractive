@@ -1,16 +1,19 @@
 {
-  "type": "module", 
-  "name": "deveractive",
-  "version": "1.0.0",
-  "description": "Deveractive",
-  "main": "src/main.js",
-  "author": "MrSch",
-  "license": "MIT",
-  "keywords": ["deveractive", "mcp", "firecrawl"],
-  "dependencies": {
-    "@mendable/firecrawl-js": "^4.3.7"
-  },
-  "scripts": {
-    "start": "node src/main.js"
-  }
+    "type": "module",
+    "name": "deveractive",
+    "version": "1.0.0",
+    "description": "Deveractive",
+    "main": "index.html",
+    "author": "MrSch",
+    "license": "MIT",
+    "keywords": [
+        "deveractive"
+    ],
+    "dependencies": {
+        "@mendable/firecrawl-js": "^4.3.7"
+    },
+    "scripts": {
+        "setup": "npm install && npm start",
+        "start": "nw C:/Users/mrsch/Documents/devops/projects/enjine.io/deveractive/"
+    }
 }
