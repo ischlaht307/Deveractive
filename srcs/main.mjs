@@ -65,7 +65,7 @@ const opt = {
 export class main extends App {
     onStart() {
         let { fill, fillMax, align } = opt;
-        this.root = ui.addLayout("main", "linear", fillMax);
+        this.root = ui.addLayout("main", "linear", fillMax, );
         // new LoginPage(this);
     }
     goBack() {
@@ -119,6 +119,30 @@ const Row = class extends ui.Control {
 //===================================================================================================================
 //===================================================================================================================
 //===================================================================================================================
+function parseOptions(...properties){
+
+}
+
+ui.Row = class extends ui.Layout {
+    constructor( parent, options , width = -1, height=-1 ) {
+        super( parent, "linear"< "horizontal", width, height );
+            this.props = {
+                alignment: "center",
+                arrangment: "center",
+                width: width,
+                height: height,
+                margins: this._margins,
+                padding: this._padding,
+                border: this._border,
+                cornerRadius: this._cornerRadius,
+                color: this.fill
+            }
+
+    }
+    get alignment
+}
+let u = ui.addLayout();
+u.w
 
 function Row(parent, ...properties) {
     let options, placement;

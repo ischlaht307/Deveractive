@@ -469,6 +469,10 @@ $jscomp.polyfill(
  * @classdesc Public UI control for `Control`.
  */
 ui.Control = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d = "", e) {
         this._id = _ids++;
         this._ctl = this._div = null;
@@ -686,10 +690,20 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `ontouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnTouch(a) {
         this._touch = a;
         this._div && this._div.classList.add("uiControlTouchable");
     }
+/**
+ * Sets the `ontouchdown` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `ontouchdown` value.
  * @param {any} value - New value to apply.
@@ -703,6 +717,11 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `ontouchup` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnTouchUp(a) {
         this._touchUp = a;
     }
@@ -711,9 +730,18 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `ondoubletouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnDoubleTouch(a) {
         this._doubleTouch = a;
     }
+/**
+ * @method animate
+ * @public
+ */
 /**
  * animate
  * Context: animate(a, b, c = !1) {
@@ -732,6 +760,10 @@ ui.Control = class {
         this._anim.in = a;
     }
 /**
+ * @method animateIn
+ * @public
+ */
+/**
  * animateIn
  * Context: get animateIn() {
  * @method animateIn
@@ -744,6 +776,10 @@ ui.Control = class {
         this._anim.out = a;
     }
 /**
+ * @method animateOut
+ * @public
+ */
+/**
  * animateOut
  * Context: get animateOut() {
  * @method animateOut
@@ -755,6 +791,10 @@ ui.Control = class {
     set animateDuration(a) {
         this._anim.dur = a;
     }
+/**
+ * @method animateDuration
+ * @public
+ */
 /**
  * animateDuration
  * Context: get animateDuration() {
@@ -769,10 +809,20 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `size` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSize(a, b, c = "") {
         this.width = c ? a + c : a;
         this.height = c ? b + c : b;
     }
+/**
+ * Sets the `width` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `width` value.
  * @param {any} value - New value to apply.
@@ -785,6 +835,10 @@ ui.Control = class {
         this._width = _W(a);
         this._div.style.width = this._width;
     }
+/**
+ * @method width
+ * @public
+ */
 /**
  * width
  * Context: get width() {
@@ -799,6 +853,11 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `height` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setHeight(a, b) {
         this.height = b ? a + b : a;
     }
@@ -806,6 +865,10 @@ ui.Control = class {
         this._height = _H(a);
         this._div.style.height = this._height;
     }
+/**
+ * @method height
+ * @public
+ */
 /**
  * height
  * Context: get height() {
@@ -820,12 +883,21 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `opacity` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOpacity(a) {
         this.opacity = a;
     }
     set opacity(a) {
         this._div.style.opacity = a;
     }
+/**
+ * @method opacity
+ * @public
+ */
 /**
  * opacity
  * Context: get opacity() {
@@ -852,6 +924,10 @@ ui.Control = class {
         }
     }
 /**
+ * @method fontFile
+ * @public
+ */
+/**
  * fontFile
  * Context: get fontFile() {
  * @method fontFile
@@ -865,9 +941,19 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `fontfile` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setFontFile(a) {
         this.fontFile = a;
     }
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textsize` value.
  * @param {any} value - New value to apply.
@@ -877,6 +963,10 @@ ui.Control = class {
         this._div.style.fontSize = a;
         this._render();
     }
+/**
+ * @method getTextSize
+ * @public
+ */
 /**
  * Returns the current value of `textsize`.
  * @returns {any} Current value of `textsize`.
@@ -888,6 +978,10 @@ ui.Control = class {
         this._div.style.fontSize = a;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -902,6 +996,11 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColor(a) {
         this._div.style.color = a;
         this._render();
@@ -910,6 +1009,10 @@ ui.Control = class {
         this._div.style.color = a;
         this._render();
     }
+/**
+ * @method textColor
+ * @public
+ */
 /**
  * textColor
  * Context: get textColor() {
@@ -924,12 +1027,21 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `rotation` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setRotation(a) {
         this._div.style.transform = "rotate(" + a + "deg)";
     }
     set rotation(a) {
         this._div.style.transform = "rotate(" + a + "deg)";
     }
+/**
+ * @method rotation
+ * @public
+ */
 /**
  * rotation
  * Context: get rotation() {
@@ -942,6 +1054,10 @@ ui.Control = class {
             .replace("deg)", "");
         return parseInt(a);
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * Shows the control in the layout.
  * @returns {void}
@@ -965,6 +1081,10 @@ ui.Control = class {
         a.style.display = "inline-flex";
         this._visibility = "show";
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * Hides the control from the layout.
  * @returns {void}
@@ -992,6 +1112,10 @@ ui.Control = class {
         this._visibility = "hide";
     }
 /**
+ * @method gone
+ * @public
+ */
+/**
  * Hides the control without removing it from layout.
  * @returns {void}
  */
@@ -1003,6 +1127,11 @@ ui.Control = class {
         a.style.visibility = "hidden";
         this._visibility = "gone";
     }
+/**
+ * Sets the `visibility` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the visibility state by name.
  * @param {'show'|'hide'|'gone'} value - Desired visibility state.
@@ -1019,12 +1148,20 @@ ui.Control = class {
         this._visibility = a;
     }
 /**
+ * @method getVisibility
+ * @public
+ */
+/**
  * Returns the current value of `visibility`.
  * @returns {any} Current value of `visibility`.
  */
     getVisibility() {
         return this.visibility;
     }
+/**
+ * @method visibility
+ * @public
+ */
 /**
  * visibility
  * Context: get visibility() {
@@ -1034,6 +1171,10 @@ ui.Control = class {
     get visibility() {
         return this._visibility;
     }
+/**
+ * Removes the control DOM and marks it destroyed.
+ * @returns {{void}}
+ */
 /**
  * Removes the control from the document.
  * @returns {void}
@@ -1047,11 +1188,20 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `scale` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setScale(a, b) {
         a = isNaN(a) ? 1 : a;
         b = isNaN(b) ? 1 : b;
         this._div.style.transform = "scale(" + a + "," + b + ")";
     }
+/**
+ * @method getType
+ * @public
+ */
 /**
  * Returns the current value of `type`.
  * @returns {any} Current value of `type`.
@@ -1059,6 +1209,10 @@ ui.Control = class {
     getType() {
         return this._objType;
     }
+/**
+ * @method type
+ * @public
+ */
 /**
  * type
  * Context: get type() {
@@ -1069,12 +1223,20 @@ ui.Control = class {
         return this._objType;
     }
 /**
+ * @method getWidth
+ * @public
+ */
+/**
  * Returns the current value of `width`.
  * @returns {any} Current value of `width`.
  */
     getWidth() {
         return this._width;
     }
+/**
+ * @method getHeight
+ * @public
+ */
 /**
  * Returns the current value of `height`.
  * @returns {any} Current value of `height`.
@@ -1083,6 +1245,10 @@ ui.Control = class {
         return this._height;
     }
 /**
+ * @method getAbsWidth
+ * @public
+ */
+/**
  * Returns the current value of `abswidth`.
  * @returns {any} Current value of `abswidth`.
  */
@@ -1090,12 +1256,20 @@ ui.Control = class {
         return this._div.offsetWidth;
     }
 /**
+ * @method getAbsHeight
+ * @public
+ */
+/**
  * Returns the current value of `absheight`.
  * @returns {any} Current value of `absheight`.
  */
     getAbsHeight() {
         return this._div.offsetHeight;
     }
+/**
+ * @method absWidth
+ * @public
+ */
 /**
  * absWidth
  * Context: get absWidth() {
@@ -1105,6 +1279,10 @@ ui.Control = class {
     get absWidth() {
         return this._div.offsetWidth;
     }
+/**
+ * @method absHeight
+ * @public
+ */
 /**
  * absHeight
  * Context: get absHeight() {
@@ -1119,6 +1297,10 @@ ui.Control = class {
         this._backColor = a;
     }
 /**
+ * @method backColor
+ * @public
+ */
+/**
  * backColor
  * Context: get backColor() {
  * @method backColor
@@ -1127,6 +1309,11 @@ ui.Control = class {
     get backColor() {
         return this._backColor;
     }
+/**
+ * Sets the `backcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `backcolor` value.
  * @param {any} value - New value to apply.
@@ -1144,6 +1331,10 @@ ui.Control = class {
         b.style.backgroundRepeat = "no-repeat";
     }
 /**
+ * @method backImage
+ * @public
+ */
+/**
  * backImage
  * Context: get backImage() {
  * @method backImage
@@ -1157,9 +1348,18 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `backimage` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setBackImage(a) {
         this.backImage = a;
     }
+/**
+ * Returns whether the control is currently visible.
+ * @returns {{boolean}}
+ */
 /**
  * Reports whether the element is currently visible.
  * @returns {boolean}
@@ -1168,6 +1368,10 @@ ui.Control = class {
         return this._div.style.display && "none" !== this._div.style.display;
     }
 /**
+ * Returns whether the control is currently visible.
+ * @returns {{boolean}}
+ */
+/**
  * Reports whether the element is currently visible.
  * @returns {boolean}
  */
@@ -1175,12 +1379,20 @@ ui.Control = class {
         return this._div.style.display && "none" !== this._div.style.display;
     }
 /**
+ * @method getTop
+ * @public
+ */
+/**
  * Returns the current value of `top`.
  * @returns {any} Current value of `top`.
  */
     getTop() {
         return this._div.offsetTop / window.innerHeight;
     }
+/**
+ * Position offset from the parent edge in viewport-normalized units.
+ * @type {string|number}
+ */
 /**
  * top
  * Context: get top() {
@@ -1191,12 +1403,20 @@ ui.Control = class {
         return this._div.offsetTop / window.innerHeight;
     }
 /**
+ * @method getLeft
+ * @public
+ */
+/**
  * Returns the current value of `left`.
  * @returns {any} Current value of `left`.
  */
     getLeft() {
         return this._div.offsetLeft / window.innerWidth;
     }
+/**
+ * Position offset from the parent edge in viewport-normalized units.
+ * @type {string|number}
+ */
 /**
  * left
  * Context: get left() {
@@ -1207,12 +1427,20 @@ ui.Control = class {
         return this._div.offsetLeft / window.innerWidth;
     }
 /**
+ * @method getAbsTop
+ * @public
+ */
+/**
  * Returns the current value of `abstop`.
  * @returns {any} Current value of `abstop`.
  */
     getAbsTop() {
         return this._div.offsetTop;
     }
+/**
+ * @method absTop
+ * @public
+ */
 /**
  * absTop
  * Context: get absTop() {
@@ -1223,12 +1451,20 @@ ui.Control = class {
         return this._div.offsetTop;
     }
 /**
+ * @method getAbsLeft
+ * @public
+ */
+/**
  * Returns the current value of `absleft`.
  * @returns {any} Current value of `absleft`.
  */
     getAbsLeft() {
         return this._div.offsetLeft;
     }
+/**
+ * @method absLeft
+ * @public
+ */
 /**
  * absLeft
  * Context: get absLeft() {
@@ -1239,12 +1475,20 @@ ui.Control = class {
         return this._div.offsetLeft;
     }
 /**
+ * @method getParent
+ * @public
+ */
+/**
  * Returns the current value of `parent`.
  * @returns {any} Current value of `parent`.
  */
     getParent() {
         return this._parent;
     }
+/**
+ * @method parent
+ * @public
+ */
 /**
  * parent
  * Context: get parent() {
@@ -1254,6 +1498,10 @@ ui.Control = class {
     get parent() {
         return this._parent;
     }
+/**
+ * @method getPosition
+ * @public
+ */
 /**
  * Returns the current value of `position`.
  * @returns {any} Current value of `position`.
@@ -1278,6 +1526,10 @@ ui.Control = class {
         };
     }
 /**
+ * @method position
+ * @public
+ */
+/**
  * position
  * Context: get position() {
  * @method position
@@ -1293,6 +1545,15 @@ ui.Control = class {
                 (window.innerHeight - (a.top + a.height)) / window.innerHeight,
         };
     }
+/**
+ * Applies margin/padding values on each side.
+ * @param {number|string} top
+ * @param {number|string} right
+ * @param {number|string} bottom
+ * @param {number|string} left
+ * @param {string} [unit=''] - Optional CSS unit.
+ * @returns {{void}}
+ */
 /**
  * Sets the `margins` value.
  * @param {any} value - New value to apply.
@@ -1317,6 +1578,10 @@ ui.Control = class {
         :   this.setMargins(a, a, a, a);
     }
 /**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
+/**
  * margins
  * Context: get margins() {
  * @method margins
@@ -1325,6 +1590,15 @@ ui.Control = class {
     get margins() {
         return this._margins;
     }
+/**
+ * Applies margin/padding values on each side.
+ * @param {number|string} top
+ * @param {number|string} right
+ * @param {number|string} bottom
+ * @param {number|string} left
+ * @param {string} [unit=''] - Optional CSS unit.
+ * @returns {{void}}
+ */
 /**
  * Sets the `padding` value.
  * @param {any} value - New value to apply.
@@ -1340,6 +1614,10 @@ ui.Control = class {
             this.setPadding(a, a, a, a);
     }
 /**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
+/**
  * padding
  * Context: get padding() {
  * @method padding
@@ -1348,6 +1626,11 @@ ui.Control = class {
     get padding() {
         return this._padding;
     }
+/**
+ * Sets the `position` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `position` value.
  * @param {any} value - New value to apply.
@@ -1379,6 +1662,10 @@ ui.Control = class {
         this._div.style.right = _W(a);
     }
 /**
+ * Position offset from the parent edge in viewport-normalized units.
+ * @type {string|number}
+ */
+/**
  * right
  * Context: get right() {
  * @method right
@@ -1390,6 +1677,10 @@ ui.Control = class {
     set bottom(a) {
         this._div.style.bottom = _H(a);
     }
+/**
+ * Position offset from the parent edge in viewport-normalized units.
+ * @type {string|number}
+ */
 /**
  * bottom
  * Context: get bottom() {
@@ -1406,6 +1697,10 @@ ui.Control = class {
         this._render();
     }
 /**
+ * Raw option string affecting styling and behavior.
+ * @type {string}
+ */
+/**
  * options
  * Context: get options() {
  * @method options
@@ -1419,9 +1714,19 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `options` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOptions(a) {
         this.options = a;
     }
+/**
+ * Sets the `border` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `border` value.
  * @param {any} value - New value to apply.
@@ -1443,6 +1748,10 @@ ui.Control = class {
         this._border.style || (this.borderStyle = "solid");
     }
 /**
+ * @method border
+ * @public
+ */
+/**
  * border
  * Context: get border() {
  * @method border
@@ -1456,6 +1765,11 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `bordercolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setBorderColor(a) {
         this.borderColor = a;
     }
@@ -1463,6 +1777,10 @@ ui.Control = class {
         this._border.color = a;
         (this._ctrlEl || this._div).style.borderColor = a;
     }
+/**
+ * @method borderColor
+ * @public
+ */
 /**
  * borderColor
  * Context: get borderColor() {
@@ -1477,6 +1795,11 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `borderstyle` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setBorderStyle(a) {
         this.borderStyle = a;
     }
@@ -1484,6 +1807,10 @@ ui.Control = class {
         this._border.style = a.toLowerCase();
         (this._ctrlEl || this._div).style.borderStyle = this._border.style;
     }
+/**
+ * @method borderStyle
+ * @public
+ */
 /**
  * borderStyle
  * Context: get borderStyle() {
@@ -1493,6 +1820,11 @@ ui.Control = class {
     get borderStyle() {
         return this._border.style;
     }
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cornerradius` value.
  * @param {any} value - New value to apply.
@@ -1512,6 +1844,10 @@ ui.Control = class {
         :   this.setCornerRadius(a, a, a, a);
     }
 /**
+ * @method cornerRadius
+ * @public
+ */
+/**
  * cornerRadius
  * Context: get cornerRadius() {
  * @method cornerRadius
@@ -1520,6 +1856,11 @@ ui.Control = class {
     get cornerRadius() {
         return this._cornerRad;
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -1534,6 +1875,10 @@ ui.Control = class {
         this._render();
     }
 /**
+ * @method disabled
+ * @public
+ */
+/**
  * disabled
  * Context: get disabled() {
  * @method disabled
@@ -1542,6 +1887,10 @@ ui.Control = class {
     get disabled() {
         return this._props.disabled;
     }
+/**
+ * @method bringForward
+ * @public
+ */
 /**
  * bringForward
  * Context: bringForward(a) {
@@ -1553,6 +1902,10 @@ ui.Control = class {
         this._div.style.zIndex = b + a;
     }
 /**
+ * @method sendBackward
+ * @public
+ */
+/**
  * sendBackward
  * Context: sendBackward(a) {
  * @method sendBackward
@@ -1562,6 +1915,10 @@ ui.Control = class {
         var b = parseInt(this._div.style.zIndex || "0");
         this._div.style.zIndex = b - a;
     }
+/**
+ * @method el
+ * @public
+ */
 /**
  * el
  * Context: get el() {
@@ -1577,6 +1934,10 @@ ui.Control = class {
         :   (this._div.style = a);
     }
 /**
+ * @method style
+ * @public
+ */
+/**
  * style
  * Context: get style() {
  * @method style
@@ -1585,6 +1946,11 @@ ui.Control = class {
     get style() {
         return "HTMLElement" == this.type ? this._ctl.style : this._div.style;
     }
+/**
+ * Adds one or more CSS class names to the control element.
+ * @param {string|string[]} classes - Class names separated by spaces.
+ * @returns {{void}}
+ */
 /**
  * Adds one or more CSS class names to the control element.
  * @param {string|string[]} classes - Class names separated by spaces.
@@ -1602,10 +1968,20 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onmouseover` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnMouseOver(a) {
         this._onMouseOver = a;
         this._div.addEventListener("mouseover", this._onMouseOver.bind(this));
     }
+/**
+ * Sets the `onmouseout` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onmouseout` value.
  * @param {any} value - New value to apply.
@@ -1620,12 +1996,21 @@ ui.Control = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `oncontextmenu` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnContextMenu(a) {
         this._ctxMenu = a;
     }
     set badge(a) {
         this.setBadge(a);
     }
+/**
+ * @method badge
+ * @public
+ */
 /**
  * badge
  * Context: get badge() {
@@ -1639,6 +2024,10 @@ ui.Control = class {
         this.setBadge(null, a);
     }
 /**
+ * @method badgeColor
+ * @public
+ */
+/**
  * badgeColor
  * Context: get badgeColor() {
  * @method badgeColor
@@ -1647,6 +2036,11 @@ ui.Control = class {
     get badgeColor() {
         return this._badgeColor;
     }
+/**
+ * Sets the `badge` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `badge` value.
  * @param {any} value - New value to apply.
@@ -1707,6 +2101,10 @@ ui.Control = class {
         b.classList.add("MuiPaper-elevation" + a);
     }
 /**
+ * @method elevation
+ * @public
+ */
+/**
  * elevation
  * Context: get elevation() {
  * @method elevation
@@ -1738,6 +2136,10 @@ ui.addAccordion = function (a, b, c, d, e) {
     return new ui.Accordion(a, b, c, d, e);
 };
 ui.Accordion = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Accordion");
         this._list = [];
@@ -1948,6 +2350,11 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titles` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitles(a) {
         this.titles = a;
     }
@@ -1958,6 +2365,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method titles
+ * @public
+ */
+/**
  * titles
  * Context: get titles() {
  * @method titles
@@ -1966,6 +2377,10 @@ ui.Accordion = class extends ui.Control {
     get titles() {
         return this._list.map(a => a[0]);
     }
+/**
+ * @method getLayout
+ * @public
+ */
 /**
  * Returns the current value of `layout`.
  * @returns {any} Current value of `layout`.
@@ -1980,11 +2395,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titletext` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitleText(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTitleByIndex(c, b);
     }
+/**
+ * Sets the `titlebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titlebyindex` value.
  * @param {any} value - New value to apply.
@@ -2008,6 +2433,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method titleTextColor
+ * @public
+ */
+/**
  * titleTextColor
  * Context: get titleTextColor() {
  * @method titleTextColor
@@ -2021,11 +2450,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titletextcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitleTextColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTitleTextColorByIndex(c, b);
     }
+/**
+ * Sets the `titletextcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titletextcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -2049,6 +2488,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method titleTextSize
+ * @public
+ */
+/**
  * titleTextSize
  * Context: get titleTextSize() {
  * @method titleTextSize
@@ -2062,11 +2505,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titletextsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitleTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTitleTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `titletextsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titletextsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -2083,6 +2536,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method titleTextWeight
+ * @public
+ */
+/**
  * titleTextWeight
  * Context: get titleTextWeight() {
  * @method titleTextWeight
@@ -2096,11 +2553,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titletextweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitleTextWeight(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTitleTextWeightByIndex(c, b);
     }
+/**
+ * Sets the `titletextweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titletextweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -2119,6 +2586,10 @@ ui.Accordion = class extends ui.Control {
         }
     }
 /**
+ * @method titleWidth
+ * @public
+ */
+/**
  * titleWidth
  * Context: get titleWidth() {
  * @method titleWidth
@@ -2132,9 +2603,19 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titlewidth` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitleWidth(a) {
         this.titleWidth = a;
     }
+/**
+ * Sets the `secondarytext` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `secondarytext` value.
  * @param {any} value - New value to apply.
@@ -2150,10 +2631,20 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `secondarytextbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSecondaryTextByIndex(a, b) {
         this._list[a][1] = b;
         this._render();
     }
+/**
+ * Sets the `secondarytexts` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `secondarytexts` value.
  * @param {any} value - New value to apply.
@@ -2171,6 +2662,10 @@ ui.Accordion = class extends ui.Control {
         this._list.forEach((c, d) => (c[1] = b[d]));
         this._render();
     }
+/**
+ * @method secondaryTexts
+ * @public
+ */
 /**
  * secondaryTexts
  * Context: get secondaryTexts() {
@@ -2194,6 +2689,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method secondaryTextColor
+ * @public
+ */
+/**
  * secondaryTextColor
  * Context: get secondaryTextColor() {
  * @method secondaryTextColor
@@ -2207,11 +2706,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `secondarytextcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSecondaryTextColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setSecondaryTextColorByIndex(c, b);
     }
+/**
+ * Sets the `secondarytextcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `secondarytextcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -2235,6 +2744,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method secondaryTextSize
+ * @public
+ */
+/**
  * secondaryTextSize
  * Context: get secondaryTextSize() {
  * @method secondaryTextSize
@@ -2248,11 +2761,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `secondarytextsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSecondaryTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setSecondaryTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `secondarytextsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `secondarytextsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -2269,6 +2792,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method secondaryTextWeight
+ * @public
+ */
+/**
  * secondaryTextWeight
  * Context: get secondaryTextWeight() {
  * @method secondaryTextWeight
@@ -2277,6 +2804,11 @@ ui.Accordion = class extends ui.Control {
     get secondaryTextWeight() {
         return this._secondaryTextWeight;
     }
+/**
+ * Sets the `secondarytextweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `secondarytextweight` value.
  * @param {any} value - New value to apply.
@@ -2292,6 +2824,11 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `secondarytextweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSecondaryTextWeightByIndex(a, b) {
         b = b ? b.toLowerCase() : "regular";
         this._secondaryProps.styles[a].fontWeight = _weight(b);
@@ -2300,6 +2837,10 @@ ui.Accordion = class extends ui.Control {
     set textColor(a) {
         this._textColor = this.secondaryTextColor = this.titleTextColor = a;
     }
+/**
+ * @method textColor
+ * @public
+ */
 /**
  * textColor
  * Context: get textColor() {
@@ -2312,6 +2853,10 @@ ui.Accordion = class extends ui.Control {
     set textSize(a) {
         this._textSize = this.secondaryTextSize = this.titleTextSize = a;
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -2328,6 +2873,10 @@ ui.Accordion = class extends ui.Control {
             :   "regular";
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -2336,6 +2885,11 @@ ui.Accordion = class extends ui.Control {
     get textWeight() {
         return this._textWeight;
     }
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolor` value.
  * @param {any} value - New value to apply.
@@ -2350,10 +2904,20 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextSize(a, b) {
         this.titleTextSize = a;
         this.secondaryTextSize = b;
     }
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textweight` value.
  * @param {any} value - New value to apply.
@@ -2371,6 +2935,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method expandIcon
+ * @public
+ */
+/**
  * expandIcon
  * Context: get expandIcon() {
  * @method expandIcon
@@ -2384,11 +2952,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `expandicon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setExpandIcon(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setExpandIconByIndex(c, b);
     }
+/**
+ * Sets the `expandiconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `expandiconbyindex` value.
  * @param {any} value - New value to apply.
@@ -2410,6 +2988,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method expandIconColor
+ * @public
+ */
+/**
  * expandIconColor
  * Context: get expandIconColor() {
  * @method expandIconColor
@@ -2423,11 +3005,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `expandiconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setExpandIconColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setExpandIconColorByIndex(c, b);
     }
+/**
+ * Sets the `expandiconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `expandiconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -2456,6 +3048,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method expandIconSize
+ * @public
+ */
+/**
  * expandIconSize
  * Context: get expandIconSize() {
  * @method expandIconSize
@@ -2469,11 +3065,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `expandiconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setExpandIconSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setExpandIconSizeByIndex(c, b);
     }
+/**
+ * Sets the `expandiconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `expandiconsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -2496,10 +3102,19 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setList(a) {
         this._formatList(a);
         this._render();
     }
+/**
+ * @method clearList
+ * @public
+ */
 /**
  * clearList
  * Context: clearList() {
@@ -2513,6 +3128,11 @@ ui.Accordion = class extends ui.Control {
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
  * @returns {void}
  */
     addItem(a, b, c) {
@@ -2523,6 +3143,11 @@ ui.Accordion = class extends ui.Control {
         :   (this._list.push([a, b]), this._layouts.push(d));
         this._render();
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -2545,6 +3170,11 @@ ui.Accordion = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
@@ -2554,6 +3184,10 @@ ui.Accordion = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     shiftItem() {
@@ -2561,6 +3195,10 @@ ui.Accordion = class extends ui.Control {
         this.removeItemByIndex(0);
         return a;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -2576,6 +3214,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method disabled
+ * @public
+ */
+/**
  * disabled
  * Context: get disabled() {
  * @method disabled
@@ -2584,6 +3226,11 @@ ui.Accordion = class extends ui.Control {
     get disabled() {
         return this._itemProps.props.every(a => !0 === a.disabled);
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -2602,10 +3249,19 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByIndex(a, b) {
         this._itemProps.props[a].disabled = !b;
         this._render();
     }
+/**
+ * @method getEnabled
+ * @public
+ */
 /**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
@@ -2616,6 +3272,10 @@ ui.Accordion = class extends ui.Control {
         "string" == typeof a && (b = this._list.findIndex(c => c[0] == a));
         return this.getEnabledByIndex(b);
     }
+/**
+ * @method getEnabledByIndex
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyindex`.
  * @returns {any} Current value of `enabledbyindex`.
@@ -2628,9 +3288,18 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByName(a, b) {
         this.setEnabled(a, b);
     }
+/**
+ * @method getEnabledByName
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyname`.
  * @returns {any} Current value of `enabledbyname`.
@@ -2641,6 +3310,10 @@ ui.Accordion = class extends ui.Control {
     set expanded(a) {
         this._expanded !== a && ((this._expanded = a), this._render());
     }
+/**
+ * @method expanded
+ * @public
+ */
 /**
  * expanded
  * Context: get expanded() {
@@ -2655,11 +3328,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `expanded` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setExpanded(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setExpandedByIndex(c, b);
     }
+/**
+ * Sets the `expandedbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `expandedbyindex` value.
  * @param {any} value - New value to apply.
@@ -2679,9 +3362,18 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `toggle` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setToggle(a) {
         this.toggle = a;
     }
+/**
+ * @method getLayoutIndex
+ * @public
+ */
 /**
  * Returns the current value of `layoutindex`.
  * @returns {any} Current value of `layoutindex`.
@@ -2692,6 +3384,10 @@ ui.Accordion = class extends ui.Control {
     set textColor1(a) {
         this.titleTextColor = a;
     }
+/**
+ * @method textColor1
+ * @public
+ */
 /**
  * textColor1
  * Context: get textColor1() {
@@ -2705,6 +3401,10 @@ ui.Accordion = class extends ui.Control {
         this.titleTextSize = a;
     }
 /**
+ * @method textSize1
+ * @public
+ */
+/**
  * textSize1
  * Context: get textSize1() {
  * @method textSize1
@@ -2717,6 +3417,10 @@ ui.Accordion = class extends ui.Control {
         this.secondaryTextColor = a;
     }
 /**
+ * @method textColor2
+ * @public
+ */
+/**
  * textColor2
  * Context: get textColor2() {
  * @method textColor2
@@ -2728,6 +3432,10 @@ ui.Accordion = class extends ui.Control {
     set textSize2(a) {
         this.secondaryTextSize = a;
     }
+/**
+ * @method textSize2
+ * @public
+ */
 /**
  * textSize2
  * Context: get textSize2() {
@@ -2744,6 +3452,10 @@ ui.Accordion = class extends ui.Control {
         this._backColor = a;
         this._render();
     }
+/**
+ * @method backColor
+ * @public
+ */
 /**
  * backColor
  * Context: get backColor() {
@@ -2767,6 +3479,10 @@ ui.Accordion = class extends ui.Control {
         this._render();
     }
 /**
+ * @method rounded
+ * @public
+ */
+/**
  * rounded
  * Context: get rounded() {
  * @method rounded
@@ -2775,6 +3491,11 @@ ui.Accordion = class extends ui.Control {
     get rounded() {
         return !this._props.square;
     }
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cornerradius` value.
  * @param {any} value - New value to apply.
@@ -2802,6 +3523,10 @@ ui.Accordion = class extends ui.Control {
     set cornerRadius(a) {
         this.setCornerRadius(a, a, a, a);
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * Sets the `itempadding` value.
  * @param {any} value - New value to apply.
@@ -2834,6 +3559,10 @@ ui.Accordion = class extends ui.Control {
         this._itemPad = a;
     }
 /**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
+/**
  * itemPadding
  * Context: get itemPadding() {
  * @method itemPadding
@@ -2847,11 +3576,21 @@ ui.Accordion = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itemcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setItemColorByIndex(c, b);
     }
+/**
+ * Sets the `itemcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itemcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -3078,6 +3817,10 @@ ui.ActionSheet = class {
         this._render();
     }
 /**
+ * @method description
+ * @public
+ */
+/**
  * description
  * Context: get description() {
  * @method description
@@ -3089,6 +3832,10 @@ ui.ActionSheet = class {
     set title(a) {
         this._title = a;
     }
+/**
+ * @method title
+ * @public
+ */
 /**
  * title
  * Context: get title() {
@@ -3103,9 +3850,18 @@ ui.ActionSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setList(a) {
         this.list = a;
     }
+/**
+ * @method getList
+ * @public
+ */
 /**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
@@ -3118,6 +3874,10 @@ ui.ActionSheet = class {
         this._formatList();
         this._render();
     }
+/**
+ * @method list
+ * @public
+ */
 /**
  * list
  * Context: get list() {
@@ -3135,6 +3895,10 @@ ui.ActionSheet = class {
                 a ? a.toLowerCase() : "inherit";
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -3148,10 +3912,20 @@ ui.ActionSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a = "", b) {
         this.setTextColor(a, b);
         this.setIconColor(a, b);
     }
+/**
+ * Sets the `colorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `colorbyindex` value.
  * @param {any} value - New value to apply.
@@ -3175,6 +3949,10 @@ ui.ActionSheet = class {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -3188,6 +3966,11 @@ ui.ActionSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColor(a, b) {
         let c = a;
         "string" == typeof a &&
@@ -3196,6 +3979,11 @@ ui.ActionSheet = class {
             ));
         this.setTextColorByIndex(c, b);
     }
+/**
+ * Sets the `textcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -3218,6 +4006,10 @@ ui.ActionSheet = class {
         this._render();
     }
 /**
+ * @method textSize
+ * @public
+ */
+/**
  * textSize
  * Context: get textSize() {
  * @method textSize
@@ -3226,6 +4018,11 @@ ui.ActionSheet = class {
     get textSize() {
         return this._textSize;
     }
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textsize` value.
  * @param {any} value - New value to apply.
@@ -3244,6 +4041,11 @@ ui.ActionSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextSizeByIndex(a, b) {
         this._textProps.styles[a].fontSize = b;
         this._render();
@@ -3254,6 +4056,10 @@ ui.ActionSheet = class {
         this._textWeight = a;
         this._render();
     }
+/**
+ * @method textWeight
+ * @public
+ */
 /**
  * textWeight
  * Context: get textWeight() {
@@ -3268,6 +4074,11 @@ ui.ActionSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextWeight(a, b) {
         let c = a;
         "string" == typeof a &&
@@ -3276,6 +4087,11 @@ ui.ActionSheet = class {
             ));
         this.setTextWeightByIndex(c, b);
     }
+/**
+ * Sets the `textweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -3300,6 +4116,10 @@ ui.ActionSheet = class {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -3313,6 +4133,11 @@ ui.ActionSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconColor(a, b) {
         let c = a;
         "string" == typeof a &&
@@ -3321,6 +4146,11 @@ ui.ActionSheet = class {
             ));
         this.setIconColorByIndex(c, b);
     }
+/**
+ * Sets the `iconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -3343,6 +4173,10 @@ ui.ActionSheet = class {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -3351,6 +4185,11 @@ ui.ActionSheet = class {
     get iconSize() {
         return this._iconSize;
     }
+/**
+ * Sets the `iconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconsize` value.
  * @param {any} value - New value to apply.
@@ -3369,10 +4208,19 @@ ui.ActionSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconSizeByIndex(a, b) {
         this._iconProps.styles[a].fontSize = b;
         this._render();
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -3384,6 +4232,10 @@ ui.ActionSheet = class {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     shiftItem() {
@@ -3391,6 +4243,11 @@ ui.ActionSheet = class {
         this._render();
         return a;
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -3406,6 +4263,11 @@ ui.ActionSheet = class {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
@@ -3417,6 +4279,11 @@ ui.ActionSheet = class {
             :   this._list.findIndex(c => c.trim() == a);
         this.removeItemByIndex(b);
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -3435,6 +4302,11 @@ ui.ActionSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onopen` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnOpen(a) {
         this._onOpen = a;
     }
@@ -3443,9 +4315,18 @@ ui.ActionSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onclose` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnClose(a) {
         this._onClose = a;
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * Shows the control in the layout.
  * @returns {void}
@@ -3457,6 +4338,10 @@ ui.ActionSheet = class {
     }
 /**
  * Hides the control from the layout.
+ * @returns {{void}}
+ */
+/**
+ * Hides the control from the layout.
  * @returns {void}
  */
     hide() {
@@ -3465,6 +4350,10 @@ ui.ActionSheet = class {
         this._open = !1;
         this._render();
     }
+/**
+ * Removes the control DOM and marks it destroyed.
+ * @returns {{void}}
+ */
 /**
  * Removes the control from the document.
  * @returns {void}
@@ -3485,6 +4374,10 @@ ui.addAlert = function (a, b, c, d, e) {
     return new ui.Alert(a, b, c, d, e);
 };
 ui.Alert = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Alert");
         this._text = b;
@@ -3578,6 +4471,10 @@ ui.Alert = class extends ui.Control {
         this._render();
     }
 /**
+ * @method severity
+ * @public
+ */
+/**
  * severity
  * Context: get severity() {
  * @method severity
@@ -3590,6 +4487,10 @@ ui.Alert = class extends ui.Control {
         this._props.variant = a || "standard";
         this._render();
     }
+/**
+ * @method variant
+ * @public
+ */
 /**
  * variant
  * Context: get variant() {
@@ -3604,6 +4505,10 @@ ui.Alert = class extends ui.Control {
         this._render();
     }
 /**
+ * @method text
+ * @public
+ */
+/**
  * text
  * Context: get text() {
  * @method text
@@ -3616,6 +4521,10 @@ ui.Alert = class extends ui.Control {
         this._icon = a;
         this._render();
     }
+/**
+ * @method icon
+ * @public
+ */
 /**
  * icon
  * Context: get icon() {
@@ -3630,6 +4539,10 @@ ui.Alert = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textSize
+ * @public
+ */
+/**
  * textSize
  * Context: get textSize() {
  * @method textSize
@@ -3642,6 +4555,10 @@ ui.Alert = class extends ui.Control {
         this._style.color = a;
         this._render();
     }
+/**
+ * @method textColor
+ * @public
+ */
 /**
  * textColor
  * Context: get textColor() {
@@ -3658,6 +4575,10 @@ ui.Alert = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -3671,6 +4592,10 @@ ui.Alert = class extends ui.Control {
         delete this._style.backgroundColor;
         this._render();
     }
+/**
+ * @method color
+ * @public
+ */
 /**
  * color
  * Context: get color() {
@@ -3686,6 +4611,10 @@ ui.Alert = class extends ui.Control {
         this._render();
     }
 /**
+ * @method backColor
+ * @public
+ */
+/**
  * backColor
  * Context: get backColor() {
  * @method backColor
@@ -3694,6 +4623,11 @@ ui.Alert = class extends ui.Control {
     get backColor() {
         return this._style.backgroundColor || this._props.color;
     }
+/**
+ * Sets the `action` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `action` value.
  * @param {any} value - New value to apply.
@@ -3710,6 +4644,11 @@ ui.Alert = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onaction` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnAction(a) {
         this._onAction = a;
     }
@@ -3719,6 +4658,10 @@ ui.Alert = class extends ui.Control {
         this._actionTextColor = a;
         this._render();
     }
+/**
+ * @method actionTextColor
+ * @public
+ */
 /**
  * actionTextColor
  * Context: get actionTextColor() {
@@ -3732,6 +4675,10 @@ ui.Alert = class extends ui.Control {
         this._title = a;
         this._render();
     }
+/**
+ * @method title
+ * @public
+ */
 /**
  * title
  * Context: get title() {
@@ -3758,6 +4705,10 @@ ui.addAppBar = function (a, b, c, d, e) {
     return new ui.AppBar(a, b, c, d, e);
 };
 ui.AppBar = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d = 1, e) {
         super(a, d, e, c, "AppBar");
         this._title = b;
@@ -3935,9 +4886,18 @@ ui.AppBar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onmenu` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnMenu(a) {
         this._menuCb = a;
     }
+/**
+ * @method addLayout
+ * @public
+ */
 /**
  * addLayout
  * Context: addLayout(a) {
@@ -3948,6 +4908,10 @@ ui.AppBar = class extends ui.Control {
         this._lay = a;
         this._ref && this._ref.appendChild(this._lay._div);
     }
+/**
+ * @method layout
+ * @public
+ */
 /**
  * layout
  * Context: get layout() {
@@ -3962,10 +4926,19 @@ ui.AppBar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `title` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitle(a) {
         this._title = a;
         this._render();
     }
+/**
+ * @method getTitle
+ * @public
+ */
 /**
  * Returns the current value of `title`.
  * @returns {any} Current value of `title`.
@@ -3977,6 +4950,10 @@ ui.AppBar = class extends ui.Control {
         this._title = a;
         this._render();
     }
+/**
+ * @method text
+ * @public
+ */
 /**
  * text
  * Context: get text() {
@@ -3997,6 +4974,10 @@ ui.AppBar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -4010,9 +4991,18 @@ ui.AppBar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this.color = a;
     }
+/**
+ * @method getColor
+ * @public
+ */
 /**
  * Returns the current value of `color`.
  * @returns {any} Current value of `color`.
@@ -4034,6 +5024,10 @@ ui.AppBar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -4047,6 +5041,10 @@ ui.AppBar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textVariant
+ * @public
+ */
+/**
  * textVariant
  * Context: get textVariant() {
  * @method textVariant
@@ -4059,6 +5057,10 @@ ui.AppBar = class extends ui.Control {
         this._textProps.gstyles.fontSize = a;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -4075,6 +5077,10 @@ ui.AppBar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -4088,6 +5094,10 @@ ui.AppBar = class extends ui.Control {
         this._menuIcon = a ? a.toLowerCase() : "menu";
         this._render();
     }
+/**
+ * @method icon
+ * @public
+ */
 /**
  * icon
  * Context: get icon() {
@@ -4107,6 +5117,10 @@ ui.AppBar = class extends ui.Control {
         this._iconColor = a;
         this._render();
     }
+/**
+ * @method iconColor
+ * @public
+ */
 /**
  * iconColor
  * Context: get iconColor() {
@@ -4130,6 +5144,10 @@ ui.AppBar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -4142,6 +5160,10 @@ ui.AppBar = class extends ui.Control {
         this._barProps.gstyles.backgroundColor = a;
         this._render();
     }
+/**
+ * @method backColor
+ * @public
+ */
 /**
  * backColor
  * Context: get backColor() {
@@ -4165,6 +5187,10 @@ ui.AppBar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method menu
+ * @public
+ */
+/**
  * menu
  * Context: get menu() {
  * @method menu
@@ -4173,6 +5199,11 @@ ui.AppBar = class extends ui.Control {
     get menu() {
         return this._menu;
     }
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cornerradius` value.
  * @param {any} value - New value to apply.
@@ -4199,6 +5230,10 @@ ui.addBottomNavbar = function (a, b, c, d, e) {
     return new ui.BottomNavbar(a, b, c, d, e);
 };
 ui.BottomNavbar = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d = 1, e) {
         super(a, d, e, c, "BottomNavbar");
         this._navs = [];
@@ -4369,9 +5404,18 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setList(a) {
         this.list = a;
     }
+/**
+ * @method getList
+ * @public
+ */
 /**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
@@ -4388,6 +5432,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -4396,6 +5444,10 @@ ui.BottomNavbar = class extends ui.Control {
     get list() {
         return this._navs;
     }
+/**
+ * @method selectItem
+ * @public
+ */
 /**
  * selectItem
  * Context: selectItem(a) {
@@ -4408,6 +5460,10 @@ ui.BottomNavbar = class extends ui.Control {
         this.selectItemByIndex(b);
     }
 /**
+ * @method selectItemByIndex
+ * @public
+ */
+/**
  * selectItemByIndex
  * Context: selectItemByIndex(a) {
  * @method selectItemByIndex
@@ -4417,6 +5473,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._value = a;
         this._render();
     }
+/**
+ * @method clearSelection
+ * @public
+ */
 /**
  * clearSelection
  * Context: clearSelection() {
@@ -4432,6 +5492,11 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itembyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemByIndex(a, b, c) {
         0 <= a &&
             a < this._navs.length &&
@@ -4439,6 +5504,11 @@ ui.BottomNavbar = class extends ui.Control {
             c && (this._navs[a][1] = c),
             this._render());
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -4458,6 +5528,11 @@ ui.BottomNavbar = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
@@ -4468,11 +5543,21 @@ ui.BottomNavbar = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByName(a) {
         this.removeItem(a);
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -4489,6 +5574,10 @@ ui.BottomNavbar = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     shiftItem() {
@@ -4496,6 +5585,10 @@ ui.BottomNavbar = class extends ui.Control {
         this.removeItemByIndex(0);
         return a;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -4511,9 +5604,19 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnChange(a) {
         this._change = a;
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -4528,6 +5631,10 @@ ui.BottomNavbar = class extends ui.Control {
         }
     }
 /**
+ * @method getEnabled
+ * @public
+ */
+/**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
  */
@@ -4541,10 +5648,19 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByIndex(a, b) {
         this._disabled[a] = !b;
         this._render();
     }
+/**
+ * @method getEnabledByIndex
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyindex`.
  * @returns {any} Current value of `enabledbyindex`.
@@ -4557,9 +5673,18 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByName(a, b) {
         this.setEnabled(a, b);
     }
+/**
+ * @method getEnabledByName
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyname`.
  * @returns {any} Current value of `enabledbyname`.
@@ -4571,6 +5696,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._disabled = this._disabled.map(b => a);
         this._render();
     }
+/**
+ * @method disabled
+ * @public
+ */
 /**
  * disabled
  * Context: get disabled() {
@@ -4585,6 +5714,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method labels
+ * @public
+ */
+/**
  * labels
  * Context: get labels() {
  * @method labels
@@ -4594,6 +5727,10 @@ ui.BottomNavbar = class extends ui.Control {
         return this._props.showLabels;
     }
 /**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
+/**
  * showLabels
  * Context: showLabels() {
  * @method showLabels
@@ -4602,6 +5739,10 @@ ui.BottomNavbar = class extends ui.Control {
     showLabels() {
         this.labels = !0;
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * hideLabels
  * Context: hideLabels() {
@@ -4616,6 +5757,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -4624,6 +5769,11 @@ ui.BottomNavbar = class extends ui.Control {
     get textColor() {
         return this._textColor;
     }
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolor` value.
  * @param {any} value - New value to apply.
@@ -4639,6 +5789,11 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColorByIndex(a, b) {
         this._textProps.styles[a].color = b;
         this._render();
@@ -4647,6 +5802,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._textSize = this._textProps.gstyles.fontSize = a;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -4661,11 +5820,21 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._navs.findIndex(d => d[0] == a));
         this.setTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `textsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -4682,6 +5851,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -4690,6 +5863,11 @@ ui.BottomNavbar = class extends ui.Control {
     get textWeight() {
         return this._textWeight;
     }
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textweight` value.
  * @param {any} value - New value to apply.
@@ -4705,6 +5883,11 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextWeightByIndex(a, b) {
         b = b ? b.toLowerCase() : "regular";
         this._textProps.styles[a].fontWeight = _weight(b);
@@ -4715,11 +5898,21 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIcon(a, b) {
         let c = a;
         "string" == typeof a && (c = this._navs.findIndex(d => d[0] == a));
         this.setIconByIndex(c, b);
     }
+/**
+ * Sets the `iconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconbyindex` value.
  * @param {any} value - New value to apply.
@@ -4740,6 +5933,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -4753,11 +5950,21 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._navs.findIndex(d => d[0] == a));
         this.setIconColorByIndex(c, b);
     }
+/**
+ * Sets the `iconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -4786,6 +5993,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -4799,11 +6010,21 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._navs.findIndex(d => d[0] == a));
         this.setIconSizeByIndex(c, b);
     }
+/**
+ * Sets the `iconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -4830,6 +6051,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method backColor
+ * @public
+ */
+/**
  * backColor
  * Context: get backColor() {
  * @method backColor
@@ -4852,6 +6077,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method value
+ * @public
+ */
+/**
  * value
  * Context: get value() {
  * @method value
@@ -4867,6 +6096,10 @@ ui.BottomNavbar = class extends ui.Control {
         this._render();
     }
 /**
+ * @method activeColor
+ * @public
+ */
+/**
  * activeColor
  * Context: get activeColor() {
  * @method activeColor
@@ -4880,11 +6113,21 @@ ui.BottomNavbar = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itemcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._navs.findIndex(d => d[0] == a));
         this.setItemColorByIndex(c, b);
     }
+/**
+ * Sets the `itemcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itemcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -4915,6 +6158,10 @@ ui.addBottomSheet = function (a, b) {
  * @classdesc Public UI control for `BottomSheet`.
  */
 ui.BottomSheet = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a = "", b = "") {
         this._options = b.toLowerCase();
         this._title = a;
@@ -5108,6 +6355,10 @@ ui.BottomSheet = class {
         });
     }
 /**
+ * @method layout
+ * @public
+ */
+/**
  * layout
  * Context: get layout() {
  * @method layout
@@ -5120,6 +6371,10 @@ ui.BottomSheet = class {
         this._title = a;
         this._render();
     }
+/**
+ * @method title
+ * @public
+ */
 /**
  * title
  * Context: get title() {
@@ -5142,6 +6397,10 @@ ui.BottomSheet = class {
         this._render();
     }
 /**
+ * @method titleColor
+ * @public
+ */
+/**
  * titleColor
  * Context: get titleColor() {
  * @method titleColor
@@ -5154,6 +6413,10 @@ ui.BottomSheet = class {
         this._titleSize = this._titleProps.gstyles.fontSize = a;
         this._render();
     }
+/**
+ * @method titleSize
+ * @public
+ */
 /**
  * titleSize
  * Context: get titleSize() {
@@ -5170,6 +6433,10 @@ ui.BottomSheet = class {
         this._render();
     }
 /**
+ * @method titleWeight
+ * @public
+ */
+/**
  * titleWeight
  * Context: get titleWeight() {
  * @method titleWeight
@@ -5182,6 +6449,10 @@ ui.BottomSheet = class {
         this._desc = a;
         this._render();
     }
+/**
+ * @method description
+ * @public
+ */
 /**
  * description
  * Context: get description() {
@@ -5204,6 +6475,10 @@ ui.BottomSheet = class {
         this._render();
     }
 /**
+ * @method descriptionColor
+ * @public
+ */
+/**
  * descriptionColor
  * Context: get descriptionColor() {
  * @method descriptionColor
@@ -5216,6 +6491,10 @@ ui.BottomSheet = class {
         this._descriptionSize = this._descProps.gstyles.fontSize = a;
         this._render();
     }
+/**
+ * @method descriptionSize
+ * @public
+ */
 /**
  * descriptionSize
  * Context: get descriptionSize() {
@@ -5232,6 +6511,10 @@ ui.BottomSheet = class {
         this._render();
     }
 /**
+ * @method descriptionWeight
+ * @public
+ */
+/**
  * descriptionWeight
  * Context: get descriptionWeight() {
  * @method descriptionWeight
@@ -5244,6 +6527,10 @@ ui.BottomSheet = class {
         this._action1 = a;
         this._render();
     }
+/**
+ * @method leftActionIcon
+ * @public
+ */
 /**
  * leftActionIcon
  * Context: get leftActionIcon() {
@@ -5258,6 +6545,10 @@ ui.BottomSheet = class {
         this._render();
     }
 /**
+ * @method rightActionIcon
+ * @public
+ */
+/**
  * rightActionIcon
  * Context: get rightActionIcon() {
  * @method rightActionIcon
@@ -5266,6 +6557,10 @@ ui.BottomSheet = class {
     get rightActionIcon() {
         return this._action2;
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * Shows the control in the layout.
  * @returns {void}
@@ -5277,6 +6572,10 @@ ui.BottomSheet = class {
             ui._appendRoute(this._hash);
         }, 50);
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * Hides the control from the layout.
  * @returns {void}
@@ -5292,9 +6591,19 @@ ui.BottomSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onaction` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnAction(a) {
         this._onAction = a;
     }
+/**
+ * Sets the `onopen` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onopen` value.
  * @param {any} value - New value to apply.
@@ -5308,9 +6617,18 @@ ui.BottomSheet = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onclose` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnClose(a) {
         this._onclose = a;
     }
+/**
+ * Removes the control DOM and marks it destroyed.
+ * @returns {{void}}
+ */
 /**
  * Removes the control from the document.
  * @returns {void}
@@ -5331,6 +6649,10 @@ ui.addBreadcrumbs = function (a, b, c, d, e) {
     return new ui.Breadcrumbs(a, b, c, d, e);
 };
 ui.Breadcrumbs = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Breadcrumbs");
         this._value = 0;
@@ -5501,6 +6823,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -5517,6 +6843,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method value
+ * @public
+ */
+/**
  * value
  * Context: get value() {
  * @method value
@@ -5529,6 +6859,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._activeHighlight = a.toLowerCase();
         this._render();
     }
+/**
+ * @method color
+ * @public
+ */
 /**
  * color
  * Context: get color() {
@@ -5543,6 +6877,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method separator
+ * @public
+ */
+/**
  * separator
  * Context: get separator() {
  * @method separator
@@ -5555,6 +6893,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._textSize = a;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -5569,6 +6911,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -5581,6 +6927,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._iconSize = a;
         this._render();
     }
+/**
+ * @method iconSize
+ * @public
+ */
 /**
  * iconSize
  * Context: get iconSize() {
@@ -5595,6 +6945,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -5603,6 +6957,11 @@ ui.Breadcrumbs = class extends ui.Control {
     get iconColor() {
         return this._iconColor;
     }
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `text` value.
  * @param {any} value - New value to apply.
@@ -5617,10 +6976,20 @@ ui.Breadcrumbs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextByIndex(a, b) {
         this._list[a][0] = b;
         this._render();
     }
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `icon` value.
  * @param {any} value - New value to apply.
@@ -5635,10 +7004,20 @@ ui.Breadcrumbs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconByIndex(a, b) {
         this._list[a][1] = b;
         this._render();
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -5653,6 +7032,10 @@ ui.Breadcrumbs = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     popItem() {
@@ -5660,6 +7043,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._render();
         return a;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -5674,6 +7061,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method maxItems
+ * @public
+ */
+/**
  * maxItems
  * Context: get maxItems() {
  * @method maxItems
@@ -5687,6 +7078,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method itemsAfterCollapse
+ * @public
+ */
+/**
  * itemsAfterCollapse
  * Context: get itemsAfterCollapse() {
  * @method itemsAfterCollapse
@@ -5699,6 +7094,10 @@ ui.Breadcrumbs = class extends ui.Control {
         this._props.itemsBeforeCollapse = a;
         this._render();
     }
+/**
+ * @method itemsBeforeCollapse
+ * @public
+ */
 /**
  * itemsBeforeCollapse
  * Context: get itemsBeforeCollapse() {
@@ -5721,6 +7120,10 @@ ui.addButton = function (a, b, c, d, e) {
     return new ui.Button(a, b, c, d, e);
 };
 ui.Button = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Button");
         this._text = b;
@@ -5877,9 +7280,19 @@ ui.Button = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onlongtouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnLongTouch(a) {
         this._longTouch = a;
     }
+/**
+ * Sets the `onfileselect` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onfileselect` value.
  * @param {any} value - New value to apply.
@@ -5892,6 +7305,10 @@ ui.Button = class extends ui.Control {
         this._text = a;
         this._render();
     }
+/**
+ * @method text
+ * @public
+ */
 /**
  * text
  * Context: get text() {
@@ -5906,9 +7323,18 @@ ui.Button = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setText(a) {
         this.text = a;
     }
+/**
+ * @method getText
+ * @public
+ */
 /**
  * Returns the current value of `text`.
  * @returns {any} Current value of `text`.
@@ -5916,6 +7342,11 @@ ui.Button = class extends ui.Control {
     getText() {
         return this._text;
     }
+/**
+ * Sets the `tooltip` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `tooltip` value.
  * @param {any} value - New value to apply.
@@ -5938,6 +7369,10 @@ ui.Button = class extends ui.Control {
         this._render();
     }
 /**
+ * @method toolTip
+ * @public
+ */
+/**
  * toolTip
  * Context: get toolTip() {
  * @method toolTip
@@ -5950,6 +7385,10 @@ ui.Button = class extends ui.Control {
         this._toolTip.placement = a.toLowerCase();
         this._render();
     }
+/**
+ * @method toolTipPosition
+ * @public
+ */
 /**
  * toolTipPosition
  * Context: get toolTipPosition() {
@@ -5965,6 +7404,10 @@ ui.Button = class extends ui.Control {
         this._render();
     }
 /**
+ * @method variant
+ * @public
+ */
+/**
  * variant
  * Context: get variant() {
  * @method variant
@@ -5978,9 +7421,18 @@ ui.Button = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `variant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setVariant(a) {
         this.variant = val;
     }
+/**
+ * @method getVariant
+ * @public
+ */
 /**
  * Returns the current value of `variant`.
  * @returns {any} Current value of `variant`.
@@ -5997,6 +7449,10 @@ ui.Button = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -6010,9 +7466,19 @@ ui.Button = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this.color = a;
     }
+/**
+ * Sets the `textshadow` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textshadow` value.
  * @param {any} value - New value to apply.
@@ -6027,6 +7493,10 @@ ui.Button = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -6040,6 +7510,11 @@ ui.Button = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColor(a) {
         this.textColor = a;
     }
@@ -6047,6 +7522,10 @@ ui.Button = class extends ui.Control {
         this._style.fontSize = a;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -6063,6 +7542,10 @@ ui.Button = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -6078,6 +7561,10 @@ ui.Button = class extends ui.Control {
         :   (this._icon = "");
         this._render();
     }
+/**
+ * @method icon
+ * @public
+ */
 /**
  * icon
  * Context: get icon() {
@@ -6101,6 +7588,10 @@ ui.Button = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -6115,6 +7606,10 @@ ui.Button = class extends ui.Control {
         :   (this._iconProps.gstyles.fontSize = a);
         this._render();
     }
+/**
+ * @method iconSize
+ * @public
+ */
 /**
  * iconSize
  * Context: get iconSize() {
@@ -6138,6 +7633,10 @@ ui.Button = class extends ui.Control {
             this._render());
     }
 /**
+ * @method iconPosition
+ * @public
+ */
+/**
  * iconPosition
  * Context: get iconPosition() {
  * @method iconPosition
@@ -6146,6 +7645,15 @@ ui.Button = class extends ui.Control {
     get iconPosition() {
         return this._iconPosition;
     }
+/**
+ * Applies margin/padding values on each side.
+ * @param {number|string} top
+ * @param {number|string} right
+ * @param {number|string} bottom
+ * @param {number|string} left
+ * @param {string} [unit=''] - Optional CSS unit.
+ * @returns {{void}}
+ */
 /**
  * Sets the `padding` value.
  * @param {any} value - New value to apply.
@@ -6167,6 +7675,10 @@ ui.Button = class extends ui.Control {
         this._render();
     }
 /**
+ * @method size
+ * @public
+ */
+/**
  * size
  * Context: get size() {
  * @method size
@@ -6178,6 +7690,10 @@ ui.Button = class extends ui.Control {
     set sizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method sizeVariant
+ * @public
+ */
 /**
  * sizeVariant
  * Context: get sizeVariant() {
@@ -6192,9 +7708,18 @@ ui.Button = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `sizevariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSizeVariant(a) {
         this.sizeVariant = a;
     }
+/**
+ * @method getSizeVariant
+ * @public
+ */
 /**
  * Returns the current value of `sizevariant`.
  * @returns {any} Current value of `sizevariant`.
@@ -6202,6 +7727,11 @@ ui.Button = class extends ui.Control {
     getSizeVariant() {
         return this.sizeVariant;
     }
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cornerradius` value.
  * @param {any} value - New value to apply.
@@ -6220,6 +7750,10 @@ ui.Button = class extends ui.Control {
         this._style.backgroundImage = "";
         this._render();
     }
+/**
+ * @method backColor
+ * @public
+ */
 /**
  * backColor
  * Context: get backColor() {
@@ -6243,6 +7777,11 @@ ui.Button = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCornerRadius(a, b, c, d, e = "px") {
         this._cornerRad = { tl: a + e, tr: b + e, bl: c + e, br: d + e };
         this._style.borderTopLeftRadius = this._cornerRad.tl;
@@ -6255,6 +7794,10 @@ ui.Button = class extends ui.Control {
         this._inputProps.gprops.accept = a;
         this._render();
     }
+/**
+ * @method acceptedFiles
+ * @public
+ */
 /**
  * acceptedFiles
  * Context: get acceptedFiles() {
@@ -6273,6 +7816,10 @@ ui.Button = class extends ui.Control {
             :   a.classList.remove("uiButtonToggle-active"));
     }
 /**
+ * @method active
+ * @public
+ */
+/**
  * active
  * Context: get active() {
  * @method active
@@ -6286,6 +7833,10 @@ ui.Button = class extends ui.Control {
         this._render();
     }
 /**
+ * @method url
+ * @public
+ */
+/**
  * url
  * Context: get url() {
  * @method url
@@ -6294,6 +7845,11 @@ ui.Button = class extends ui.Control {
     get url() {
         return this._props.href;
     }
+/**
+ * Sets the `border` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `border` value.
  * @param {any} value - New value to apply.
@@ -6354,6 +7910,10 @@ ui.addButtonGroup = function (a, b, c, d, e) {
     return new ui.ButtonGroup(a, b, c, d, e);
 };
 ui.ButtonGroup = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "ButtonGroup");
         this._list = [];
@@ -6570,6 +8130,11 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setList(a) {
         this._formatList(a);
         this._btnProps.props.splice(this._list.length);
@@ -6582,6 +8147,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method getList
+ * @public
+ */
+/**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
  */
@@ -6592,6 +8161,10 @@ ui.ButtonGroup = class extends ui.Control {
         this.setList(a);
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -6600,6 +8173,11 @@ ui.ButtonGroup = class extends ui.Control {
     get list() {
         return this._list;
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -6622,6 +8200,11 @@ ui.ButtonGroup = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByIndex(a) {
@@ -6640,11 +8223,21 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `item` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItem(a, b, c) {
         let d = a;
         "string" == typeof a && (d = this._list.findIndex(e => e[0] == a));
         this.setItemByIndex(d, b, c);
     }
+/**
+ * Sets the `itembyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itembyindex` value.
  * @param {any} value - New value to apply.
@@ -6658,6 +8251,11 @@ ui.ButtonGroup = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
@@ -6668,11 +8266,20 @@ ui.ButtonGroup = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByName(a) {
         this.removeItem(a);
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -6683,6 +8290,10 @@ ui.ButtonGroup = class extends ui.Control {
         this.removeItemByIndex(a);
         return b;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -6697,6 +8308,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method variant
+ * @public
+ */
+/**
  * variant
  * Context: get variant() {
  * @method variant
@@ -6706,12 +8321,21 @@ ui.ButtonGroup = class extends ui.Control {
         return this._props.variant;
     }
 /**
+ * @method getVariant
+ * @public
+ */
+/**
  * Returns the current value of `variant`.
  * @returns {any} Current value of `variant`.
  */
     getVariant() {
         return this._props.variant;
     }
+/**
+ * Sets the `variant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `variant` value.
  * @param {any} value - New value to apply.
@@ -6726,10 +8350,20 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `tooltips` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setToolTips(a, b) {
         b && (this._toolTip.placement = b.toLowerCase());
         this.toolTips = a;
     }
+/**
+ * Sets the `tooltip` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `tooltip` value.
  * @param {any} value - New value to apply.
@@ -6740,6 +8374,11 @@ ui.ButtonGroup = class extends ui.Control {
         "string" == typeof a && (d = this._list.findIndex(e => e[0] == a));
         this.setToolTipByIndex(d, b, c);
     }
+/**
+ * Sets the `tooltipbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `tooltipbyindex` value.
  * @param {any} value - New value to apply.
@@ -6759,6 +8398,10 @@ ui.ButtonGroup = class extends ui.Control {
         this.toolTips = a;
     }
 /**
+ * @method toolTips
+ * @public
+ */
+/**
  * toolTips
  * Context: get toolTips() {
  * @method toolTips
@@ -6767,6 +8410,10 @@ ui.ButtonGroup = class extends ui.Control {
     get toolTips() {
         return this._toolTip.titles;
     }
+/**
+ * @method toolTip
+ * @public
+ */
 /**
  * toolTip
  * Context: get toolTip() {
@@ -6780,6 +8427,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._toolTip.placement = a ? a.toLowerCase() : "top";
         this._render();
     }
+/**
+ * @method toolTipPosition
+ * @public
+ */
 /**
  * toolTipPosition
  * Context: get toolTipPosition() {
@@ -6795,6 +8446,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method size
+ * @public
+ */
+/**
  * size
  * Context: get size() {
  * @method size
@@ -6808,9 +8463,18 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `sizevariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method getSizeVariant
+ * @public
+ */
 /**
  * Returns the current value of `sizevariant`.
  * @returns {any} Current value of `sizevariant`.
@@ -6821,6 +8485,10 @@ ui.ButtonGroup = class extends ui.Control {
     set sizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method sizeVariant
+ * @public
+ */
 /**
  * sizeVariant
  * Context: get sizeVariant() {
@@ -6835,10 +8503,19 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `orientation` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOrientation(a) {
         this._props.orientation = a ? a.toLowerCase() : "horizontal";
         this._render();
     }
+/**
+ * @method getOrientation
+ * @public
+ */
 /**
  * Returns the current value of `orientation`.
  * @returns {any} Current value of `orientation`.
@@ -6851,6 +8528,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method orientation
+ * @public
+ */
+/**
  * orientation
  * Context: get orientation() {
  * @method orientation
@@ -6859,6 +8540,10 @@ ui.ButtonGroup = class extends ui.Control {
     get orientation() {
         return this._props.orientation;
     }
+/**
+ * @method enableElevation
+ * @public
+ */
 /**
  * enableElevation
  * Context: enableElevation(a) {
@@ -6875,6 +8560,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method disabled
+ * @public
+ */
+/**
  * disabled
  * Context: get disabled() {
  * @method disabled
@@ -6883,6 +8572,11 @@ ui.ButtonGroup = class extends ui.Control {
     get disabled() {
         return this._btnProps.gprops.disabled;
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -6897,6 +8591,10 @@ ui.ButtonGroup = class extends ui.Control {
         }
     }
 /**
+ * @method getEnabled
+ * @public
+ */
+/**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
  */
@@ -6910,10 +8608,19 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByIndex(a, b) {
         this._btnProps.props[a].disabled = !b;
         this._render();
     }
+/**
+ * @method getEnabledByIndex
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyindex`.
  * @returns {any} Current value of `enabledbyindex`.
@@ -6926,9 +8633,18 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByName(a, b) {
         this.setEnabled(a, b);
     }
+/**
+ * @method getEnabledByName
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyname`.
  * @returns {any} Current value of `enabledbyname`.
@@ -6942,6 +8658,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -6950,6 +8670,11 @@ ui.ButtonGroup = class extends ui.Control {
     get textColor() {
         return this._btnProps.gstyles.color;
     }
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolor` value.
  * @param {any} value - New value to apply.
@@ -6965,6 +8690,11 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColorByIndex(a, b) {
         this._btnProps.styles[a].color = b;
         this._render();
@@ -6974,6 +8704,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._btnProps.styles.forEach(b => delete b.fontSize);
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -6988,11 +8722,21 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `textsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -7010,6 +8754,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -7023,11 +8771,21 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextWeight(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTextWeightByIndex(c, b);
     }
+/**
+ * Sets the `textweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -7055,6 +8813,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -7066,6 +8828,10 @@ ui.ButtonGroup = class extends ui.Control {
     set backColor(a) {
         this.color = a;
     }
+/**
+ * @method backColor
+ * @public
+ */
 /**
  * backColor
  * Context: get backColor() {
@@ -7080,11 +8846,21 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setColorByIndex(c, b);
     }
+/**
+ * Sets the `colorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `colorbyindex` value.
  * @param {any} value - New value to apply.
@@ -7109,6 +8885,11 @@ ui.ButtonGroup = class extends ui.Control {
         this._style.backgroundColor = "";
         this._render();
     }
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cornerradius` value.
  * @param {any} value - New value to apply.
@@ -7140,6 +8921,10 @@ ui.ButtonGroup = class extends ui.Control {
         }
     }
 /**
+ * @method activeItems
+ * @public
+ */
+/**
  * activeItems
  * Context: get activeItems() {
  * @method activeItems
@@ -7152,6 +8937,11 @@ ui.ButtonGroup = class extends ui.Control {
         });
         return a;
     }
+/**
+ * Sets the `border` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `border` value.
  * @param {any} value - New value to apply.
@@ -7190,9 +8980,18 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `urls` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setUrls(a) {
         this.urls = a;
     }
+/**
+ * @method getUrls
+ * @public
+ */
 /**
  * Returns the current value of `urls`.
  * @returns {any} Current value of `urls`.
@@ -7207,6 +9006,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._urls = a;
     }
 /**
+ * @method urls
+ * @public
+ */
+/**
  * urls
  * Context: get urls() {
  * @method urls
@@ -7220,11 +9023,20 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `url` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setUrl(a, b, c) {
         let d = a;
         "string" == typeof a && (d = this._list.findIndex(e => e[0] == a));
         this.setUrlByIndex(d, b, c);
     }
+/**
+ * @method getUrl
+ * @public
+ */
 /**
  * Returns the current value of `url`.
  * @returns {any} Current value of `url`.
@@ -7239,11 +9051,20 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `urlbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setUrlByIndex(a, b, c) {
         this._btnProps.props[a].href = b;
         "boolean" == typeof c && (this._btnProps.props[a].target = "_blank");
         this._render();
     }
+/**
+ * @method getUrlByIndex
+ * @public
+ */
 /**
  * Returns the current value of `urlbyindex`.
  * @returns {any} Current value of `urlbyindex`.
@@ -7256,11 +9077,21 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIcon(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setIconByIndex(c, b);
     }
+/**
+ * Sets the `iconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconbyindex` value.
  * @param {any} value - New value to apply.
@@ -7284,6 +9115,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -7297,11 +9132,21 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setIconColorByIndex(c, b);
     }
+/**
+ * Sets the `iconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -7321,6 +9166,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -7329,6 +9178,11 @@ ui.ButtonGroup = class extends ui.Control {
     get iconSize() {
         return this._iconProps.gstyles.fontSize;
     }
+/**
+ * Sets the `iconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconsize` value.
  * @param {any} value - New value to apply.
@@ -7344,6 +9198,11 @@ ui.ButtonGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconSizeByIndex(a, b) {
         this._iconProps.styles[a].fontSize = b;
         this._render();
@@ -7352,6 +9211,10 @@ ui.ButtonGroup = class extends ui.Control {
         this._iconPosition = a = a ? a.toLowerCase() : "left";
         this._render();
     }
+/**
+ * @method iconPosition
+ * @public
+ */
 /**
  * iconPosition
  * Context: get iconPosition() {
@@ -7374,6 +9237,10 @@ ui.addCameraView = function (a, b, c, d) {
     return new ui.CameraView(a, b, c, d);
 };
 ui.CameraView = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d) {
         super(a, c, d, b, "CameraView");
         this._supported = !0;
@@ -7420,6 +9287,10 @@ ui.CameraView = class extends ui.Control {
         return b && b.length ? b.find(c => c.kind == a) : null;
     }
 /**
+ * @method cameraCount
+ * @public
+ */
+/**
  * cameraCount
  * Context: get cameraCount() {
  * @method cameraCount
@@ -7431,6 +9302,10 @@ ui.CameraView = class extends ui.Control {
     set imageHeight(a) {
         return (this._props.video.height.ideal = a);
     }
+/**
+ * @method imageHeight
+ * @public
+ */
 /**
  * imageHeight
  * Context: get imageHeight() {
@@ -7444,6 +9319,10 @@ ui.CameraView = class extends ui.Control {
         this._props.video.width.ideal = a;
     }
 /**
+ * @method imageWidth
+ * @public
+ */
+/**
  * imageWidth
  * Context: get imageWidth() {
  * @method imageWidth
@@ -7452,6 +9331,10 @@ ui.CameraView = class extends ui.Control {
     get imageWidth() {
         return this._ctl.videoWidth;
     }
+/**
+ * @method maxZoom
+ * @public
+ */
 /**
  * maxZoom
  * Context: get maxZoom() {}
@@ -7642,6 +9525,10 @@ ui.addCard = function (a, b, c, d, e) {
     return new ui.Card(a, b, c, d, e);
 };
 ui.Card = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b = {}, c, d, e) {
         super(a, d, e, c, "Card");
         this._headerTitle = b.headerTitle || "";
@@ -7779,6 +9666,10 @@ ui.Card = class extends ui.Control {
         this._render();
     }
 /**
+ * @method media
+ * @public
+ */
+/**
  * media
  * Context: get media() {
  * @method media
@@ -7793,6 +9684,10 @@ ui.Card = class extends ui.Control {
         this._render();
     }
 /**
+ * @method actions
+ * @public
+ */
+/**
  * actions
  * Context: get actions() {
  * @method actions
@@ -7805,6 +9700,10 @@ ui.Card = class extends ui.Control {
         this._headerAvatar = a;
         this._render();
     }
+/**
+ * @method headerAvatar
+ * @public
+ */
 /**
  * headerAvatar
  * Context: get headerAvatar() {
@@ -7819,6 +9718,10 @@ ui.Card = class extends ui.Control {
         this._render();
     }
 /**
+ * @method headerTitle
+ * @public
+ */
+/**
  * headerTitle
  * Context: get headerTitle() {
  * @method headerTitle
@@ -7832,6 +9735,10 @@ ui.Card = class extends ui.Control {
         this._render();
     }
 /**
+ * @method headerSubtitle
+ * @public
+ */
+/**
  * headerSubtitle
  * Context: get headerSubtitle() {
  * @method headerSubtitle
@@ -7844,6 +9751,10 @@ ui.Card = class extends ui.Control {
         this._headerAction = a;
         this._render();
     }
+/**
+ * @method headerAction
+ * @public
+ */
 /**
  * headerAction
  * Context: get headerAction() {
@@ -7859,6 +9770,10 @@ ui.Card = class extends ui.Control {
         );
         b && (b.style.backgroundColor = a);
     }
+/**
+ * @method headerAvatarColor
+ * @public
+ */
 /**
  * headerAvatarColor
  * Context: get headerAvatarColor() {
@@ -7876,6 +9791,10 @@ ui.Card = class extends ui.Control {
         this._render();
     }
 /**
+ * @method bodyTitle
+ * @public
+ */
+/**
  * bodyTitle
  * Context: get bodyTitle() {
  * @method bodyTitle
@@ -7889,6 +9808,10 @@ ui.Card = class extends ui.Control {
         this._render();
     }
 /**
+ * @method bodyText
+ * @public
+ */
+/**
  * bodyText
  * Context: get bodyText() {
  * @method bodyText
@@ -7897,6 +9820,10 @@ ui.Card = class extends ui.Control {
     get bodyText() {
         return this._bodyText;
     }
+/**
+ * @method layout
+ * @public
+ */
 /**
  * layout
  * Context: get layout() {
@@ -7911,6 +9838,10 @@ ui.Card = class extends ui.Control {
         this._render();
     }
 /**
+ * @method actionType
+ * @public
+ */
+/**
  * actionType
  * Context: get actionType() {
  * @method actionType
@@ -7924,6 +9855,10 @@ ui.Card = class extends ui.Control {
         this._render();
     }
 /**
+ * @method elevation
+ * @public
+ */
+/**
  * elevation
  * Context: get elevation() {
  * @method elevation
@@ -7932,6 +9867,10 @@ ui.Card = class extends ui.Control {
     get elevation() {
         return this._cardOpt.elevation;
     }
+/**
+ * @method addHeaderItems
+ * @public
+ */
 /**
  * addHeaderItems
  * Context: addHeaderItems(a, b, c, d) {
@@ -7945,6 +9884,10 @@ ui.Card = class extends ui.Control {
         this._headerAction = d;
         this._render();
     }
+/**
+ * @method addBodyItems
+ * @public
+ */
 /**
  * addBodyItems
  * Context: addBodyItems(a, b) {
@@ -7961,6 +9904,11 @@ ui.Card = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onaction` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnAction(a) {
         this._cardOnAction = a;
     }
@@ -7969,9 +9917,19 @@ ui.Card = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onheaderaction` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnHeaderAction(a) {
         this._headerOnAction = a;
     }
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cornerradius` value.
  * @param {any} value - New value to apply.
@@ -7998,6 +9956,10 @@ ui.addCheckbox = function (a, b, c, d, e) {
     return new ui.Checkbox(a, b, c, d, e);
 };
 ui.Checkbox = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Checkbox");
         this._icon = "check_box_outline_blank";
@@ -8117,9 +10079,19 @@ ui.Checkbox = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `ontouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnTouch(a) {
         this._change = a;
     }
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onchange` value.
  * @param {any} value - New value to apply.
@@ -8140,6 +10112,10 @@ ui.Checkbox = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textPosition
+ * @public
+ */
+/**
  * textPosition
  * Context: get textPosition() {
  * @method textPosition
@@ -8158,9 +10134,19 @@ ui.Checkbox = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textposition` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextPosition(a) {
         this.textPosition = a;
     }
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `icon` value.
  * @param {any} value - New value to apply.
@@ -8172,6 +10158,10 @@ ui.Checkbox = class extends ui.Control {
         this._render();
     }
 /**
+ * @method getIcon
+ * @public
+ */
+/**
  * Returns the current value of `icon`.
  * @returns {any} Current value of `icon`.
  */
@@ -8182,6 +10172,10 @@ ui.Checkbox = class extends ui.Control {
         this._checkedIcon = a.toLowerCase();
         this._render();
     }
+/**
+ * @method checkIcon
+ * @public
+ */
 /**
  * checkIcon
  * Context: get checkIcon() {
@@ -8196,6 +10190,10 @@ ui.Checkbox = class extends ui.Control {
         this._render();
     }
 /**
+ * @method uncheckIcon
+ * @public
+ */
+/**
  * uncheckIcon
  * Context: get uncheckIcon() {
  * @method uncheckIcon
@@ -8208,6 +10206,10 @@ ui.Checkbox = class extends ui.Control {
         this._props.checked = a;
         this._render();
     }
+/**
+ * @method value
+ * @public
+ */
 /**
  * value
  * Context: get value() {
@@ -8222,9 +10224,18 @@ ui.Checkbox = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `value` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setValue(a) {
         this.value = a;
     }
+/**
+ * @method getValue
+ * @public
+ */
 /**
  * Returns the current value of `value`.
  * @returns {any} Current value of `value`.
@@ -8236,6 +10247,10 @@ ui.Checkbox = class extends ui.Control {
         this._props.color = a ? a.toLowerCase() : "primary";
         this._render();
     }
+/**
+ * @method color
+ * @public
+ */
 /**
  * color
  * Context: get color() {
@@ -8250,6 +10265,11 @@ ui.Checkbox = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this.color = a;
     }
@@ -8257,6 +10277,10 @@ ui.Checkbox = class extends ui.Control {
         this._text = a;
         this._render();
     }
+/**
+ * @method text
+ * @public
+ */
 /**
  * text
  * Context: get text() {
@@ -8271,9 +10295,18 @@ ui.Checkbox = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setText(a) {
         this.text = a;
     }
+/**
+ * @method getText
+ * @public
+ */
 /**
  * Returns the current value of `text`.
  * @returns {any} Current value of `text`.
@@ -8298,6 +10331,10 @@ ui.Checkbox = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -8306,6 +10343,11 @@ ui.Checkbox = class extends ui.Control {
     get textColor() {
         return this._textColor;
     }
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolor` value.
  * @param {any} value - New value to apply.
@@ -8321,6 +10363,10 @@ ui.Checkbox = class extends ui.Control {
         this._textSize = a;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -8339,6 +10385,10 @@ ui.Checkbox = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -8354,6 +10404,10 @@ ui.Checkbox = class extends ui.Control {
         this._iconSize = a;
         this._render();
     }
+/**
+ * @method iconSize
+ * @public
+ */
 /**
  * iconSize
  * Context: get iconSize() {
@@ -8377,6 +10431,10 @@ ui.Checkbox = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -8392,6 +10450,10 @@ ui.Checkbox = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -8404,6 +10466,10 @@ ui.Checkbox = class extends ui.Control {
         this._itemProps.gprops.disabled = a;
         this._render();
     }
+/**
+ * @method disabled
+ * @public
+ */
 /**
  * disabled
  * Context: get disabled() {
@@ -8424,6 +10490,10 @@ ui.Checkbox = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textOffset
+ * @public
+ */
+/**
  * textOffset
  * Context: get textOffset() {
  * @method textOffset
@@ -8435,6 +10505,10 @@ ui.Checkbox = class extends ui.Control {
     set spaceBetween(a) {
         this.textOffset = a;
     }
+/**
+ * @method spaceBetween
+ * @public
+ */
 /**
  * spaceBetween
  * Context: get spaceBetween() {
@@ -8453,6 +10527,10 @@ ui.Checkbox = class extends ui.Control {
             : "right";
         this._render();
     }
+/**
+ * @method iconPosition
+ * @public
+ */
 /**
  * iconPosition
  * Context: get iconPosition() {
@@ -8473,6 +10551,10 @@ ui.Checkbox = class extends ui.Control {
         this._render();
     }
 /**
+ * @method toolTip
+ * @public
+ */
+/**
  * toolTip
  * Context: get toolTip() {
  * @method toolTip
@@ -8481,6 +10563,11 @@ ui.Checkbox = class extends ui.Control {
     get toolTip() {
         return this._toolTip.title;
     }
+/**
+ * Sets the `tooltip` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `tooltip` value.
  * @param {any} value - New value to apply.
@@ -8511,6 +10598,10 @@ ui.addCheckboxGroup = function (a, b, c, d, e) {
     return new ui.CheckboxGroup(a, b, c, d, e);
 };
 ui.CheckboxGroup = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "CheckboxGroup");
         this._label = "";
@@ -8766,9 +10857,19 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnChange(a) {
         this._change = a;
     }
+/**
+ * Sets the `label` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `label` value.
  * @param {any} value - New value to apply.
@@ -8778,6 +10879,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._label = a;
         this._render();
     }
+/**
+ * @method getLabel
+ * @public
+ */
 /**
  * Returns the current value of `label`.
  * @returns {any} Current value of `label`.
@@ -8789,6 +10894,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._label = a;
         this._render();
     }
+/**
+ * @method label
+ * @public
+ */
 /**
  * label
  * Context: get label() {
@@ -8803,11 +10912,20 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIcon(a, b) {
         this._icon = b || "check_box_outline_blank";
         this._checkedIcon = a || "check_box";
         this._render();
     }
+/**
+ * @method getIcon
+ * @public
+ */
 /**
  * Returns the current value of `icon`.
  * @returns {any} Current value of `icon`.
@@ -8819,6 +10937,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._checkedIcon = a || "check_box";
         this._render();
     }
+/**
+ * @method checkIcon
+ * @public
+ */
 /**
  * checkIcon
  * Context: get checkIcon() {
@@ -8833,6 +10955,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method uncheckIcon
+ * @public
+ */
+/**
  * uncheckIcon
  * Context: get uncheckIcon() {
  * @method uncheckIcon
@@ -8841,6 +10967,11 @@ ui.CheckboxGroup = class extends ui.Control {
     get uncheckIcon() {
         return this._icon;
     }
+/**
+ * Sets the `checked` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `checked` value.
  * @param {any} value - New value to apply.
@@ -8856,9 +10987,19 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `checkedbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCheckedByName(a, b) {
         this.setChecked(a, b);
     }
+/**
+ * Sets the `checkedbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `checkedbyindex` value.
  * @param {any} value - New value to apply.
@@ -8868,6 +11009,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._checked[a] = b;
         this._render();
     }
+/**
+ * @method getCheckedItems
+ * @public
+ */
 /**
  * Returns the current value of `checkeditems`.
  * @returns {any} Current value of `checkeditems`.
@@ -8879,6 +11024,10 @@ ui.CheckboxGroup = class extends ui.Control {
         return a;
     }
 /**
+ * @method getChecked
+ * @public
+ */
+/**
  * Returns the current value of `checked`.
  * @returns {any} Current value of `checked`.
  */
@@ -8888,6 +11037,10 @@ ui.CheckboxGroup = class extends ui.Control {
         return this.getCheckedByIndex(b);
     }
 /**
+ * @method getCheckedByName
+ * @public
+ */
+/**
  * Returns the current value of `checkedbyname`.
  * @returns {any} Current value of `checkedbyname`.
  */
@@ -8895,12 +11048,20 @@ ui.CheckboxGroup = class extends ui.Control {
         return this.getChecked(a);
     }
 /**
+ * @method getCheckedByIndex
+ * @public
+ */
+/**
  * Returns the current value of `checkedbyindex`.
  * @returns {any} Current value of `checkedbyindex`.
  */
     getCheckedByIndex(a) {
         return this._checked[a];
     }
+/**
+ * @method clearSelections
+ * @public
+ */
 /**
  * clearSelections
  * Context: clearSelections() {
@@ -8911,6 +11072,11 @@ ui.CheckboxGroup = class extends ui.Control {
         this._checked = [];
         this._render();
     }
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `list` value.
  * @param {any} value - New value to apply.
@@ -8930,6 +11096,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method getList
+ * @public
+ */
+/**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
  */
@@ -8939,6 +11109,10 @@ ui.CheckboxGroup = class extends ui.Control {
     set list(a) {
         this.setList(a);
     }
+/**
+ * @method list
+ * @public
+ */
 /**
  * list
  * Context: get list() {
@@ -8953,9 +11127,18 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `sizevariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method getSizeVariant
+ * @public
+ */
 /**
  * Returns the current value of `sizevariant`.
  * @returns {any} Current value of `sizevariant`.
@@ -8966,6 +11149,10 @@ ui.CheckboxGroup = class extends ui.Control {
     set sizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method sizeVariant
+ * @public
+ */
 /**
  * sizeVariant
  * Context: get sizeVariant() {
@@ -8980,6 +11167,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method size
+ * @public
+ */
+/**
  * size
  * Context: get size() {
  * @method size
@@ -8993,6 +11184,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method disabled
+ * @public
+ */
+/**
  * disabled
  * Context: get disabled() {
  * @method disabled
@@ -9001,6 +11196,11 @@ ui.CheckboxGroup = class extends ui.Control {
     get disabled() {
         return this._disabled.every(a => !0 === a);
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -9019,6 +11219,11 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByIndex(a, b) {
         this._disabled[a] = !b;
         this._render();
@@ -9028,9 +11233,18 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByName(a, b) {
         this.setEnabled(a, b);
     }
+/**
+ * @method getEnabled
+ * @public
+ */
 /**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
@@ -9042,6 +11256,10 @@ ui.CheckboxGroup = class extends ui.Control {
         return this.getEnabledByIndex(b);
     }
 /**
+ * @method getEnabledByIndex
+ * @public
+ */
+/**
  * Returns the current value of `enabledbyindex`.
  * @returns {any} Current value of `enabledbyindex`.
  */
@@ -9049,12 +11267,21 @@ ui.CheckboxGroup = class extends ui.Control {
         return !this._disabled[a];
     }
 /**
+ * @method getEnabledByName
+ * @public
+ */
+/**
  * Returns the current value of `enabledbyname`.
  * @returns {any} Current value of `enabledbyname`.
  */
     getEnabledByName(a) {
         return this.getEnabled(a);
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -9077,6 +11304,11 @@ ui.CheckboxGroup = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByIndex(a) {
@@ -9094,6 +11326,11 @@ ui.CheckboxGroup = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
@@ -9104,11 +11341,20 @@ ui.CheckboxGroup = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByName(a) {
         this.removeItem(a);
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -9121,6 +11367,10 @@ ui.CheckboxGroup = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     shiftItem() {
@@ -9128,6 +11378,11 @@ ui.CheckboxGroup = class extends ui.Control {
         this.removeItemByIndex(0);
         return a;
     }
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `text` value.
  * @param {any} value - New value to apply.
@@ -9143,9 +11398,19 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextByName(a, b) {
         this.setText(a, b);
     }
+/**
+ * Sets the `textbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textbyindex` value.
  * @param {any} value - New value to apply.
@@ -9156,6 +11421,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method getText
+ * @public
+ */
+/**
  * Returns the current value of `text`.
  * @returns {any} Current value of `text`.
  */
@@ -9164,6 +11433,10 @@ ui.CheckboxGroup = class extends ui.Control {
         "string" == typeof a && (b = this._list.indexOf(a));
         return this.getTextByIndex(b);
     }
+/**
+ * @method getTextByIndex
+ * @public
+ */
 /**
  * Returns the current value of `textbyindex`.
  * @returns {any} Current value of `textbyindex`.
@@ -9192,6 +11465,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -9205,11 +11482,21 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setTextColorByIndex(c, b);
     }
+/**
+ * Sets the `textcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -9239,6 +11526,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textSize
+ * @public
+ */
+/**
  * textSize
  * Context: get textSize() {
  * @method textSize
@@ -9252,11 +11543,21 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `textsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -9278,6 +11579,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -9291,11 +11596,21 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextWeight(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setTextWeightByIndex(c, b);
     }
+/**
+ * Sets the `textweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -9317,6 +11632,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textPosition
+ * @public
+ */
+/**
  * textPosition
  * Context: get textPosition() {
  * @method textPosition
@@ -9332,6 +11651,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._textOffset = a;
         this._render();
     }
+/**
+ * @method textOffset
+ * @public
+ */
 /**
  * textOffset
  * Context: get textOffset() {
@@ -9357,6 +11680,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -9370,11 +11697,21 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setIconColorByIndex(c, b);
     }
+/**
+ * Sets the `iconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -9397,6 +11734,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this.textPosition = "left" == a ? "right" : "left";
     }
 /**
+ * @method iconPosition
+ * @public
+ */
+/**
  * iconPosition
  * Context: get iconPosition() {
  * @method iconPosition
@@ -9405,6 +11746,10 @@ ui.CheckboxGroup = class extends ui.Control {
     get iconPosition() {
         return "right" == this._labelPlacement ? "left" : "right";
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * Sets the `itempadding` value.
  * @param {any} value - New value to apply.
@@ -9425,6 +11770,10 @@ ui.CheckboxGroup = class extends ui.Control {
         :   this.setItemPadding(a, a, a, a);
     }
 /**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
+/**
  * itemPadding
  * Context: get itemPadding() {
  * @method itemPadding
@@ -9438,11 +11787,21 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itemcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setItemColorByIndex(c, b);
     }
+/**
+ * Sets the `itemcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itemcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -9464,6 +11823,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -9477,11 +11840,21 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setIconSizeByIndex(c, b);
     }
+/**
+ * Sets the `iconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -9498,6 +11871,11 @@ ui.CheckboxGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `backcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setBackColor(a) {
         this._style.backgroundColor = a;
         this._render();
@@ -9506,6 +11884,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._style.backgroundColor = a;
         this._render();
     }
+/**
+ * @method backColor
+ * @public
+ */
 /**
  * backColor
  * Context: get backColor() {
@@ -9529,6 +11911,10 @@ ui.CheckboxGroup = class extends ui.Control {
             ((this._textProps.gstyles.marginLeft = a), this._render());
     }
 /**
+ * @method spaceBetween
+ * @public
+ */
+/**
  * spaceBetween
  * Context: get spaceBetween() {
  * @method spaceBetween
@@ -9542,6 +11928,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -9554,6 +11944,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._paperProps.gprops.variant = a ? "outlined" : "elevation";
         this._render();
     }
+/**
+ * @method outlined
+ * @public
+ */
 /**
  * outlined
  * Context: get outlined() {
@@ -9569,6 +11963,10 @@ ui.CheckboxGroup = class extends ui.Control {
         this._orientation = a;
         this._render();
     }
+/**
+ * @method orientation
+ * @public
+ */
 /**
  * orientation
  * Context: get orientation() {
@@ -9591,6 +11989,10 @@ ui.addChip = function (a, b, c, d, e) {
     return new ui.Chip(a, b, c, d, e);
 };
 ui.Chip = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b = "", c, d, e) {
         super(a, d, e, c, "Chip");
         this._text = b.trim();
@@ -9731,6 +12133,11 @@ ui.Chip = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `touchable` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTouchable(a) {
         this._props.clickable = a;
         this._render();
@@ -9739,6 +12146,10 @@ ui.Chip = class extends ui.Control {
         this._text = a;
         this._render();
     }
+/**
+ * @method text
+ * @public
+ */
 /**
  * text
  * Context: get text() {
@@ -9753,9 +12164,18 @@ ui.Chip = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setText(a) {
         this.text = a;
     }
+/**
+ * @method getText
+ * @public
+ */
 /**
  * Returns the current value of `text`.
  * @returns {any} Current value of `text`.
@@ -9777,6 +12197,10 @@ ui.Chip = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -9791,6 +12215,10 @@ ui.Chip = class extends ui.Control {
         :   delete this._textProps.gstyles.fontSize;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -9809,6 +12237,10 @@ ui.Chip = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -9822,6 +12254,10 @@ ui.Chip = class extends ui.Control {
         this._render();
     }
 /**
+ * @method icon
+ * @public
+ */
+/**
  * icon
  * Context: get icon() {
  * @method icon
@@ -9830,6 +12266,11 @@ ui.Chip = class extends ui.Control {
     get icon() {
         return this._icon;
     }
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `icon` value.
  * @param {any} value - New value to apply.
@@ -9852,6 +12293,10 @@ ui.Chip = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -9868,6 +12313,10 @@ ui.Chip = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -9880,6 +12329,10 @@ ui.Chip = class extends ui.Control {
         this._deleteIcon = a ? a.toLowerCase().trim() : "";
         this._render();
     }
+/**
+ * @method deleteIcon
+ * @public
+ */
 /**
  * deleteIcon
  * Context: get deleteIcon() {
@@ -9894,11 +12347,21 @@ ui.Chip = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `ondelete` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnDelete(a) {
         this._onDelete = a;
         this._props.onDelete = this._handleDelete.bind(this);
         this._render();
     }
+/**
+ * Sets the `deleteicon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `deleteicon` value.
  * @param {any} value - New value to apply.
@@ -9921,6 +12384,10 @@ ui.Chip = class extends ui.Control {
         this._render();
     }
 /**
+ * @method deleteIconColor
+ * @public
+ */
+/**
  * deleteIconColor
  * Context: get deleteIconColor() {
  * @method deleteIconColor
@@ -9936,6 +12403,10 @@ ui.Chip = class extends ui.Control {
         this._deleteIconSize = a;
         this._render();
     }
+/**
+ * @method deleteIconSize
+ * @public
+ */
 /**
  * deleteIconSize
  * Context: get deleteIconSize() {
@@ -9954,6 +12425,10 @@ ui.Chip = class extends ui.Control {
         this._render();
     }
 /**
+ * @method avatar
+ * @public
+ */
+/**
  * avatar
  * Context: get avatar() {
  * @method avatar
@@ -9967,6 +12442,11 @@ ui.Chip = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `avatar` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setAvatar(a) {
         this.avatar = a;
     }
@@ -9974,6 +12454,10 @@ ui.Chip = class extends ui.Control {
         a ? (this._props.size = a.toLowerCase()) : delete this._props.size;
         this._render();
     }
+/**
+ * @method size
+ * @public
+ */
 /**
  * size
  * Context: get size() {
@@ -9988,9 +12472,18 @@ ui.Chip = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `sizevariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method getSizeVariant
+ * @public
+ */
 /**
  * Returns the current value of `sizevariant`.
  * @returns {any} Current value of `sizevariant`.
@@ -10001,6 +12494,10 @@ ui.Chip = class extends ui.Control {
     set sizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method sizeVariant
+ * @public
+ */
 /**
  * sizeVariant
  * Context: get sizeVariant() {
@@ -10015,6 +12512,10 @@ ui.Chip = class extends ui.Control {
         this._render();
     }
 /**
+ * @method variant
+ * @public
+ */
+/**
  * variant
  * Context: get variant() {
  * @method variant
@@ -10028,9 +12529,18 @@ ui.Chip = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `variant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setVariant(a) {
         this.variant = a;
     }
+/**
+ * @method getVariant
+ * @public
+ */
 /**
  * Returns the current value of `variant`.
  * @returns {any} Current value of `variant`.
@@ -10042,6 +12552,10 @@ ui.Chip = class extends ui.Control {
         this._props.color = a ? a.toLowerCase() : "default";
         this._render();
     }
+/**
+ * @method color
+ * @public
+ */
 /**
  * color
  * Context: get color() {
@@ -10056,6 +12570,10 @@ ui.Chip = class extends ui.Control {
         this._render();
     }
 /**
+ * @method disabled
+ * @public
+ */
+/**
  * disabled
  * Context: get disabled() {
  * @method disabled
@@ -10069,6 +12587,11 @@ ui.Chip = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this.color = a;
     }
@@ -10076,6 +12599,10 @@ ui.Chip = class extends ui.Control {
         this._style.borderRadius = a;
         this._render();
     }
+/**
+ * @method cornerRadius
+ * @public
+ */
 /**
  * cornerRadius
  * Context: get cornerRadius() {
@@ -10093,6 +12620,10 @@ ui.Chip = class extends ui.Control {
         this._backColor = a;
         this._render();
     }
+/**
+ * @method backColor
+ * @public
+ */
 /**
  * backColor
  * Context: get backColor() {
@@ -10116,6 +12647,11 @@ ui.Chip = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCornerRadius(a, b, c, d, e = "px") {
         this._cornerRad = { tl: a + e, tr: b + e, bl: c + e, br: d + e };
         this._style.borderTopLeftRadius = this._cornerRad.tl;
@@ -10124,6 +12660,11 @@ ui.Chip = class extends ui.Control {
         this._style.borderBottomRightRadius = this._cornerRad.br;
         this._render();
     }
+/**
+ * Sets the `border` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `border` value.
  * @param {any} value - New value to apply.
@@ -10161,6 +12702,10 @@ ui.Chip = class extends ui.Control {
         this._render();
     }
 /**
+ * @method url
+ * @public
+ */
+/**
  * url
  * Context: get url() {
  * @method url
@@ -10185,6 +12730,10 @@ ui.showColorPicker = function (a, b, c) {
  * @classdesc Public UI control for `ColorPicker`.
  */
 ui.ColorPicker = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c) {
         this.options = b ? b.toLowerCase() : "";
         this.onSelect = c;
@@ -10399,6 +12948,10 @@ ui.ColorPicker = class {
             .querySelectorAll("*:not(:empty):not(.material-icons)")
             .forEach(a => (a.style.fontFamily = this._fontName));
     }
+/**
+ * @method hexToRgbArray
+ * @public
+ */
 /**
  * hexToRgbArray
  * Context: hexToRgbArray(a) {
@@ -10743,6 +13296,10 @@ ui.ColorPicker = class {
         });
     }
 /**
+ * @method getValue
+ * @public
+ */
+/**
  * Returns the current value of `value`.
  * @returns {any} Current value of `value`.
  */
@@ -10765,6 +13322,10 @@ ui.ColorPicker = class {
         }
     }
 /**
+ * @method fontFile
+ * @public
+ */
+/**
  * fontFile
  * Context: get fontFile() {
  * @method fontFile
@@ -10778,9 +13339,18 @@ ui.ColorPicker = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `fontfile` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setFontFile(a) {
         this.fontFile = a;
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * Hides the control from the layout.
  * @returns {void}
@@ -10809,6 +13379,10 @@ ui.addDatePicker = function (a, b, c) {
  * @classdesc Public UI control for `DatePicker`.
  */
 ui.DatePicker = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b = "", c, d) {
         this.options = b.toLowerCase();
         this._shown = d;
@@ -10849,6 +13423,10 @@ ui.DatePicker = class {
     }
 /**
  * Shows the control in the layout.
+ * @returns {{void}}
+ */
+/**
+ * Shows the control in the layout.
  * @returns {void}
  */
     show() {
@@ -10856,11 +13434,20 @@ ui.DatePicker = class {
     }
 /**
  * Hides the control from the layout.
+ * @returns {{void}}
+ */
+/**
+ * Hides the control from the layout.
  * @returns {void}
  */
     hide() {
         this._shown && (this._dateDlg.toggle(), (this._shown = !1));
     }
+/**
+ * Sets the `limits` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `limits` value.
  * @param {any} value - New value to apply.
@@ -10876,9 +13463,19 @@ ui.DatePicker = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onselect` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnSelect(a) {
         this._callback = a;
     }
+/**
+ * Sets the `format` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `format` value.
  * @param {any} value - New value to apply.
@@ -10891,6 +13488,10 @@ ui.DatePicker = class {
         this._format = a;
     }
 /**
+ * @method format
+ * @public
+ */
+/**
  * format
  * Context: get format() {
  * @method format
@@ -10899,6 +13500,10 @@ ui.DatePicker = class {
     get format() {
         return this._format;
     }
+/**
+ * Returns whether the control is currently visible.
+ * @returns {{boolean}}
+ */
 /**
  * Reports whether the element is currently visible.
  * @returns {boolean}
@@ -10922,6 +13527,10 @@ ui.showDatePicker = function (a, b, c) {
  * @classdesc Public UI control for `DatePickerDialog`.
  */
 ui.DatePickerDialog = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b = {}, c) {
         this.options = b;
         this._format = b.format || "YYYY-MM-DD";
@@ -10976,6 +13585,10 @@ ui.DatePickerDialog = class {
     }
 /**
  * Hides the control from the layout.
+ * @returns {{void}}
+ */
+/**
+ * Hides the control from the layout.
  * @returns {void}
  */
     hide() {
@@ -11001,6 +13614,10 @@ ui.showDateTimePicker = function (a, b, c, d) {
  * @classdesc Public UI control for `DateTimePicker`.
  */
 ui.DateTimePicker = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a = "", b = "00:00:00", c = "YYYY-MM-DD", d) {
         this._objType = "DateTimePicker";
         this._submit = d;
@@ -11029,6 +13646,10 @@ ui.DateTimePicker = class {
         }, 50);
     }
 /**
+ * @method type
+ * @public
+ */
+/**
  * type
  * Context: get type() {
  * @method type
@@ -11047,6 +13668,10 @@ ui.DateTimePicker = class {
             this._submit(this._value.format(this._format));
         ui._getRoute().includes(this._hash) && history.back();
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * Hides the control from the layout.
  * @returns {void}
@@ -11073,6 +13698,10 @@ ui.addDialog = function (a, b, c, d, e) {
  * @classdesc Public UI control for `Dialog`.
  */
 ui.Dialog = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b = "", c = [], d = "", e = "20rem") {
         this._props = {};
         this._title = a;
@@ -11241,12 +13870,20 @@ ui.Dialog = class {
         });
     }
 /**
+ * @method getLayout
+ * @public
+ */
+/**
  * Returns the current value of `layout`.
  * @returns {any} Current value of `layout`.
  */
     getLayout() {
         return this._layout;
     }
+/**
+ * @method layout
+ * @public
+ */
 /**
  * layout
  * Context: get layout() {
@@ -11261,9 +13898,19 @@ ui.Dialog = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onaction` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnAction(a) {
         this._action = a;
     }
+/**
+ * Sets the `onclose` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onclose` value.
  * @param {any} value - New value to apply.
@@ -11277,9 +13924,19 @@ ui.Dialog = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onopen` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnOpen(a) {
         this._open = a;
     }
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `text` value.
  * @param {any} value - New value to apply.
@@ -11293,6 +13950,10 @@ ui.Dialog = class {
         this._body = a;
         this._render();
     }
+/**
+ * @method text
+ * @public
+ */
 /**
  * text
  * Context: get text() {
@@ -11319,6 +13980,10 @@ ui.Dialog = class {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -11333,6 +13998,10 @@ ui.Dialog = class {
         :   delete this._textProps.gstyles.fontSize;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -11350,6 +14019,10 @@ ui.Dialog = class {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -11358,6 +14031,11 @@ ui.Dialog = class {
     get textWeight() {
         return this._textProps.gstyles.fontWeight;
     }
+/**
+ * Sets the `titletext` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titletext` value.
  * @param {any} value - New value to apply.
@@ -11372,6 +14050,10 @@ ui.Dialog = class {
         this._render();
     }
 /**
+ * @method titleText
+ * @public
+ */
+/**
  * titleText
  * Context: get titleText() {
  * @method titleText
@@ -11384,6 +14066,10 @@ ui.Dialog = class {
         this._title = a;
         this._render();
     }
+/**
+ * @method title
+ * @public
+ */
 /**
  * title
  * Context: get title() {
@@ -11407,6 +14093,10 @@ ui.Dialog = class {
         this._render();
     }
 /**
+ * @method titleColor
+ * @public
+ */
+/**
  * titleColor
  * Context: get titleColor() {
  * @method titleColor
@@ -11415,6 +14105,11 @@ ui.Dialog = class {
     get titleColor() {
         return this._titleColor;
     }
+/**
+ * Sets the `titlecolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titlecolor` value.
  * @param {any} value - New value to apply.
@@ -11429,6 +14124,10 @@ ui.Dialog = class {
         :   delete this._titleProps.gstyles.fontSize;
         this._render();
     }
+/**
+ * @method titleSize
+ * @public
+ */
 /**
  * titleSize
  * Context: get titleSize() {
@@ -11447,6 +14146,10 @@ ui.Dialog = class {
         this._render();
     }
 /**
+ * @method titleWeight
+ * @public
+ */
+/**
  * titleWeight
  * Context: get titleWeight() {
  * @method titleWeight
@@ -11455,6 +14158,10 @@ ui.Dialog = class {
     get titleWeight() {
         return this._titleWeight;
     }
+/**
+ * @method addAction
+ * @public
+ */
 /**
  * addAction
  * Context: addAction(a, b) {
@@ -11483,6 +14190,10 @@ ui.Dialog = class {
         this._render();
     }
 /**
+ * @method actionColor
+ * @public
+ */
+/**
  * actionColor
  * Context: get actionColor() {
  * @method actionColor
@@ -11496,11 +14207,21 @@ ui.Dialog = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actioncolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._actions.indexOf(a));
         this.setActionColorByIndex(c, b);
     }
+/**
+ * Sets the `actioncolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actioncolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -11525,6 +14246,10 @@ ui.Dialog = class {
         this._render();
     }
 /**
+ * @method actionSize
+ * @public
+ */
+/**
  * actionSize
  * Context: get actionSize() {
  * @method actionSize
@@ -11538,11 +14263,21 @@ ui.Dialog = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actionsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._actions.indexOf(a));
         this.setActionSizeByIndex(c, b);
     }
+/**
+ * Sets the `actionsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actionsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -11563,6 +14298,10 @@ ui.Dialog = class {
         this._render();
     }
 /**
+ * @method actionWeight
+ * @public
+ */
+/**
  * actionWeight
  * Context: get actionWeight() {
  * @method actionWeight
@@ -11576,11 +14315,21 @@ ui.Dialog = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actionweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionWeight(a, b) {
         let c = a;
         "string" == typeof a && (c = this._actions.indexOf(a));
         this.setActionWeightByIndex(c, b);
     }
+/**
+ * Sets the `actionweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actionweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -11602,6 +14351,10 @@ ui.Dialog = class {
         this._render();
     }
 /**
+ * @method justifyActions
+ * @public
+ */
+/**
  * justifyActions
  * Context: get justifyActions() {
  * @method justifyActions
@@ -11610,6 +14363,11 @@ ui.Dialog = class {
     get justifyActions() {
         return this._actionAlignment;
     }
+/**
+ * Sets the `enabledaction` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabledaction` value.
  * @param {any} value - New value to apply.
@@ -11625,10 +14383,19 @@ ui.Dialog = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledactionbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledActionByIndex(a, b) {
         this._actionProps.props[a].disabled = !b;
         this._render();
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * Shows the control in the layout.
  * @returns {void}
@@ -11640,6 +14407,10 @@ ui.Dialog = class {
             ui._appendRoute(this._hash);
         }, 50);
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * Hides the control from the layout.
  * @returns {void}
@@ -11666,6 +14437,10 @@ ui.Dialog = class {
         }
     }
 /**
+ * @method fontFile
+ * @public
+ */
+/**
  * fontFile
  * Context: get fontFile() {
  * @method fontFile
@@ -11679,6 +14454,11 @@ ui.Dialog = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `fontfile` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setFontFile(a) {
         this.fontFile = a;
     }
@@ -11687,6 +14467,10 @@ ui.Dialog = class {
         this._styles.contentWidth = isFinite(a) ? `${100 * a}vw` : a;
         this._render();
     }
+/**
+ * Removes the control DOM and marks it destroyed.
+ * @returns {{void}}
+ */
 /**
  * Removes the control from the document.
  * @returns {void}
@@ -11707,6 +14491,10 @@ ui.addDivider = function (a, b, c) {
     return new ui.Divider(a, b, c);
 };
 ui.Divider = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c) {
         super(a, b || 1, "1px", c, "Divider");
         this._div.style.margin = "16px 0px";
@@ -11726,6 +14514,10 @@ ui.Divider = class extends ui.Control {
     set color(a) {
         this._div.style.backgroundColor = a;
     }
+/**
+ * @method color
+ * @public
+ */
 /**
  * color
  * Context: get color() {
@@ -11753,6 +14545,10 @@ ui.addDrawer = function (a, b, c) {
  * @classdesc Public UI control for `Drawer`.
  */
 ui.Drawer = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b = "", c) {
         this._options = b.toLowerCase();
         this._id = "d" + _drawer().children.length;
@@ -11849,6 +14645,10 @@ ui.Drawer = class {
         });
     }
 /**
+ * @method addLayout
+ * @public
+ */
+/**
  * addLayout
  * Context: addLayout(a) {
  * @method addLayout
@@ -11857,6 +14657,10 @@ ui.Drawer = class {
     addLayout(a) {
         this._lay = a;
     }
+/**
+ * @method disableSwipeToOpen
+ * @public
+ */
 /**
  * disableSwipeToOpen
  * Context: disableSwipeToOpen(a) {
@@ -11868,6 +14672,10 @@ ui.Drawer = class {
         this._render();
     }
 /**
+ * @method disableBackdropTransition
+ * @public
+ */
+/**
  * disableBackdropTransition
  * Context: disableBackdropTransition(a) {
  * @method disableBackdropTransition
@@ -11877,6 +14685,10 @@ ui.Drawer = class {
         this._props.disableBackdropTransition = a;
         this._render();
     }
+/**
+ * @method disableDiscovery
+ * @public
+ */
 /**
  * disableDiscovery
  * Context: disableDiscovery(a) {
@@ -11892,6 +14704,11 @@ ui.Drawer = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onopen` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnOpen(a) {
         this._onOpen = a;
     }
@@ -11900,9 +14717,18 @@ ui.Drawer = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onclose` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnClose(a) {
         this._onClose = a;
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * Shows the control in the layout.
  * @returns {void}
@@ -11918,6 +14744,10 @@ ui.Drawer = class {
     }
 /**
  * Hides the control from the layout.
+ * @returns {{void}}
+ */
+/**
+ * Hides the control from the layout.
  * @returns {void}
  */
     hide() {
@@ -11929,6 +14759,10 @@ ui.Drawer = class {
         this._disabled = a;
         this._render();
     }
+/**
+ * @method disabled
+ * @public
+ */
 /**
  * disabled
  * Context: get disabled() {
@@ -11949,6 +14783,10 @@ ui.Drawer = class {
         this._render();
     }
 /**
+ * @method width
+ * @public
+ */
+/**
  * width
  * Context: get width() {
  * @method width
@@ -11960,6 +14798,10 @@ ui.Drawer = class {
     set anchor(a = "") {
         this._props.anchor = a.toLowerCase();
     }
+/**
+ * @method anchor
+ * @public
+ */
 /**
  * anchor
  * Context: get anchor() {
@@ -11974,6 +14816,10 @@ ui.Drawer = class {
         this._render();
     }
 /**
+ * @method swipeAreaWidth
+ * @public
+ */
+/**
  * swipeAreaWidth
  * Context: get swipeAreaWidth() {
  * @method swipeAreaWidth
@@ -11982,6 +14828,10 @@ ui.Drawer = class {
     get swipeAreaWidth() {
         return this._props.swipeAreaWidth;
     }
+/**
+ * Removes the control DOM and marks it destroyed.
+ * @returns {{void}}
+ */
 /**
  * Removes the control from the document.
  * @returns {void}
@@ -12002,6 +14852,10 @@ ui.addDropdown = function (a, b, c, d, e) {
     return new ui.Dropdown(a, b, c, d, e);
 };
 ui.Dropdown = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Dropdown");
         this._list = [];
@@ -12293,9 +15147,19 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnChange(a) {
         this._change = a;
     }
+/**
+ * Sets the `onopen` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onopen` value.
  * @param {any} value - New value to apply.
@@ -12309,6 +15173,11 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onclose` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnClose(a) {
         this._close = a;
     }
@@ -12317,9 +15186,18 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setList(a) {
         this.list = a;
     }
+/**
+ * @method getList
+ * @public
+ */
 /**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
@@ -12354,6 +15232,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -12362,6 +15244,11 @@ ui.Dropdown = class extends ui.Control {
     get list() {
         return this._list;
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -12382,6 +15269,11 @@ ui.Dropdown = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
@@ -12392,11 +15284,21 @@ ui.Dropdown = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByName(a) {
         this.removeItem(a);
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -12412,6 +15314,10 @@ ui.Dropdown = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     shiftItem() {
@@ -12419,6 +15325,10 @@ ui.Dropdown = class extends ui.Control {
         this.removeItemByIndex(0);
         return a;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -12434,11 +15344,21 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `item` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItem(a, b, c) {
         let d = a;
         "string" == typeof a && (d = this._list.findIndex(e => e[0] == a));
         this.setItemByIndex(d, b, c);
     }
+/**
+ * Sets the `itembyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itembyindex` value.
  * @param {any} value - New value to apply.
@@ -12455,6 +15375,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method getItemByIndex
+ * @public
+ */
+/**
  * Returns the current value of `itembyindex`.
  * @returns {any} Current value of `itembyindex`.
  */
@@ -12469,6 +15393,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method value
+ * @public
+ */
+/**
  * value
  * Context: get value() {
  * @method value
@@ -12482,9 +15410,18 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `value` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setValue(a) {
         this.value = a;
     }
+/**
+ * @method getValue
+ * @public
+ */
 /**
  * Returns the current value of `value`.
  * @returns {any} Current value of `value`.
@@ -12492,6 +15429,11 @@ ui.Dropdown = class extends ui.Control {
     getValue() {
         return this.value;
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -12511,10 +15453,19 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByIndex(a, b) {
         this._itemProps.props[a].disabled = !b;
         this._render();
     }
+/**
+ * @method getEnabled
+ * @public
+ */
 /**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
@@ -12524,6 +15475,10 @@ ui.Dropdown = class extends ui.Control {
         "string" == typeof a && (b = this._list.findIndex(c => c[0] == a));
         return this.getEnabledByIndex(b);
     }
+/**
+ * @method getEnabledByIndex
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyindex`.
  * @returns {any} Current value of `enabledbyindex`.
@@ -12536,9 +15491,18 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByName(a, b) {
         this.setEnabled(a, b);
     }
+/**
+ * @method getEnabledByName
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyname`.
  * @returns {any} Current value of `enabledbyname`.
@@ -12553,6 +15517,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method variant
+ * @public
+ */
+/**
  * variant
  * Context: get variant() {
  * @method variant
@@ -12566,9 +15534,18 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `variant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setVariant(a) {
         this.variant = a;
     }
+/**
+ * @method getVariant
+ * @public
+ */
 /**
  * Returns the current value of `variant`.
  * @returns {any} Current value of `variant`.
@@ -12580,6 +15557,10 @@ ui.Dropdown = class extends ui.Control {
         this._props.size = a ? a.toLowerCase() : "medium";
         this._render();
     }
+/**
+ * @method size
+ * @public
+ */
 /**
  * size
  * Context: get size() {
@@ -12594,12 +15575,21 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `sizevariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSizeVariant(a) {
         this.size = a;
     }
     set sizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method sizeVariant
+ * @public
+ */
 /**
  * sizeVariant
  * Context: get sizeVariant() {
@@ -12622,6 +15612,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -12635,6 +15629,11 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this.color = a;
     }
@@ -12642,6 +15641,10 @@ ui.Dropdown = class extends ui.Control {
         this._props.orientation = a ? a.toLowerCase() : "";
         this._render();
     }
+/**
+ * @method orientation
+ * @public
+ */
 /**
  * orientation
  * Context: get orientation() {
@@ -12656,6 +15659,11 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `orientation` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOrientation(a) {
         this.orientation = a;
     }
@@ -12663,6 +15671,10 @@ ui.Dropdown = class extends ui.Control {
         this._label = a;
         this._render();
     }
+/**
+ * @method label
+ * @public
+ */
 /**
  * label
  * Context: get label() {
@@ -12672,6 +15684,11 @@ ui.Dropdown = class extends ui.Control {
     get label() {
         return this._label;
     }
+/**
+ * Sets the `label` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `label` value.
  * @param {any} value - New value to apply.
@@ -12689,6 +15706,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -12703,6 +15724,10 @@ ui.Dropdown = class extends ui.Control {
         :   delete this._btnProps.styles[0].fontSize;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -12720,6 +15745,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -12732,6 +15761,10 @@ ui.Dropdown = class extends ui.Control {
         this._icon = a.toLowerCase();
         this._render();
     }
+/**
+ * @method icon
+ * @public
+ */
 /**
  * icon
  * Context: get icon() {
@@ -12748,6 +15781,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -12763,6 +15800,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -12775,6 +15816,10 @@ ui.Dropdown = class extends ui.Control {
         this._btnProps.styles[1].padding = a;
         this._render();
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * iconPadding
  * Context: get iconPadding() {
@@ -12791,6 +15836,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method buttonGap
+ * @public
+ */
+/**
  * buttonGap
  * Context: get buttonGap() {
  * @method buttonGap
@@ -12799,6 +15848,10 @@ ui.Dropdown = class extends ui.Control {
     get buttonGap() {
         return this._btnProps.styles[0].marginRight;
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * Sets the `iconpadding` value.
  * @param {any} value - New value to apply.
@@ -12817,6 +15870,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method menuTextColor
+ * @public
+ */
+/**
  * menuTextColor
  * Context: get menuTextColor() {
  * @method menuTextColor
@@ -12830,11 +15887,21 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `menutextcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setMenuTextColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setMenuTextColorByIndex(c, b);
     }
+/**
+ * Sets the `menutextcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `menutextcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -12856,6 +15923,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method menuTextWeight
+ * @public
+ */
+/**
  * menuTextWeight
  * Context: get menuTextWeight() {
  * @method menuTextWeight
@@ -12869,11 +15940,21 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `menutextweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setMenuTextWeight(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setMenuTextWeightByIndex(c, b);
     }
+/**
+ * Sets the `menutextweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `menutextweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -12893,6 +15974,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method menuTextSize
+ * @public
+ */
+/**
  * menuTextSize
  * Context: get menuTextSize() {
  * @method menuTextSize
@@ -12906,11 +15991,21 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `menutextsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setMenuTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setMenuTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `menutextsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `menutextsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -12931,6 +16026,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method itemColor
+ * @public
+ */
+/**
  * itemColor
  * Context: get itemColor() {
  * @method itemColor
@@ -12944,11 +16043,21 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itemcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setItemColorByIndex(c, b);
     }
+/**
+ * Sets the `itemcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itemcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -12966,11 +16075,21 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `menuicon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setMenuIcon(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setMenuIconByIndex(c, b);
     }
+/**
+ * Sets the `menuiconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `menuiconbyindex` value.
  * @param {any} value - New value to apply.
@@ -12989,6 +16108,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method menuIconColor
+ * @public
+ */
+/**
  * menuIconColor
  * Context: get menuIconColor() {
  * @method menuIconColor
@@ -13002,11 +16125,21 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `menuiconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setMenuIconColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setMenuIconColorByIndex(c, b);
     }
+/**
+ * Sets the `menuiconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `menuiconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -13026,6 +16159,10 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method menuIconSize
+ * @public
+ */
+/**
  * menuIconSize
  * Context: get menuIconSize() {
  * @method menuIconSize
@@ -13034,6 +16171,11 @@ ui.Dropdown = class extends ui.Control {
     get menuIconSize() {
         return this._iconProps.gstyles.fontSize;
     }
+/**
+ * Sets the `menuiconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `menuiconsize` value.
  * @param {any} value - New value to apply.
@@ -13049,6 +16191,11 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `menuiconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setMenuIconSizeByIndex(a, b) {
         b ?
             (this._iconProps.styles[a].fontSize = b)
@@ -13058,6 +16205,10 @@ ui.Dropdown = class extends ui.Control {
     set backColor(a) {
         this.color = a;
     }
+/**
+ * @method backColor
+ * @public
+ */
 /**
  * backColor
  * Context: get backColor() {
@@ -13076,6 +16227,11 @@ ui.Dropdown = class extends ui.Control {
         this._btnProps.styles[0].backgroundRepeat = "no-repeat";
         this._render();
     }
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cornerradius` value.
  * @param {any} value - New value to apply.
@@ -13117,6 +16273,11 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `border` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setBorder(a, b, c, d, e, f = "solid") {
         f = f.toLowerCase();
         const g = this._div.querySelector(".MuiButtonGroup-root");
@@ -13150,11 +16311,20 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `urls` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setUrls(a) {
         a.map((b, c) => {
             this.setUrlByIndex(c, b);
         });
     }
+/**
+ * @method getUrls
+ * @public
+ */
 /**
  * Returns the current value of `urls`.
  * @returns {any} Current value of `urls`.
@@ -13162,6 +16332,10 @@ ui.Dropdown = class extends ui.Control {
     getUrls() {
         return this._urls;
     }
+/**
+ * @method urls
+ * @public
+ */
 /**
  * urls
  * Context: get urls() {
@@ -13171,6 +16345,11 @@ ui.Dropdown = class extends ui.Control {
     get urls() {
         return this._urls;
     }
+/**
+ * Sets the `url` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `url` value.
  * @param {any} value - New value to apply.
@@ -13186,6 +16365,11 @@ ui.Dropdown = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `urlbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setUrlByIndex(a, b, c) {
         this._itemProps.props[a].component = "a";
         this._itemProps.props[a].href = b;
@@ -13194,12 +16378,20 @@ ui.Dropdown = class extends ui.Control {
         this._render();
     }
 /**
+ * @method geturlByIndex
+ * @public
+ */
+/**
  * Returns the current value of `urlbyindex`.
  * @returns {any} Current value of `urlbyindex`.
  */
     geturlByIndex(a) {
         return this._itemProps.props[a].href;
     }
+/**
+ * @method toggleMenu
+ * @public
+ */
 /**
  * toggleMenu
  * Context: toggleMenu() {
@@ -13210,6 +16402,10 @@ ui.Dropdown = class extends ui.Control {
         this._onToggle();
     }
 /**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
+/**
  * showMenu
  * Context: showMenu() {
  * @method showMenu
@@ -13219,6 +16415,10 @@ ui.Dropdown = class extends ui.Control {
         this._open = !0;
         this._render();
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * hideMenu
  * Context: hideMenu() {
@@ -13243,6 +16443,10 @@ ui.addFAB = function (a, b, c, d) {
     return new ui.FloatingActionButton(a, b, c, d);
 };
 ui.FloatingActionButton = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d) {
         super(a, null, null, c, "FAB");
         this._icon = b;
@@ -13323,6 +16527,10 @@ ui.FloatingActionButton = class extends ui.Control {
         this._render();
     }
 /**
+ * @method icon
+ * @public
+ */
+/**
  * icon
  * Context: get icon() {
  * @method icon
@@ -13336,6 +16544,11 @@ ui.FloatingActionButton = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIcon(a) {
         this.icon = a;
     }
@@ -13343,6 +16556,10 @@ ui.FloatingActionButton = class extends ui.Control {
         this._text = a;
         this._render();
     }
+/**
+ * @method text
+ * @public
+ */
 /**
  * text
  * Context: get text() {
@@ -13357,9 +16574,18 @@ ui.FloatingActionButton = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setText(a) {
         this.text = a;
     }
+/**
+ * @method getText
+ * @public
+ */
 /**
  * Returns the current value of `text`.
  * @returns {any} Current value of `text`.
@@ -13374,6 +16600,10 @@ ui.FloatingActionButton = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -13387,12 +16617,21 @@ ui.FloatingActionButton = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this.color = a;
     }
     set backColor(a) {
         this.color = a;
     }
+/**
+ * @method backColor
+ * @public
+ */
 /**
  * backColor
  * Context: get backColor() {
@@ -13407,6 +16646,10 @@ ui.FloatingActionButton = class extends ui.Control {
         this._render();
     }
 /**
+ * @method variant
+ * @public
+ */
+/**
  * variant
  * Context: get variant() {
  * @method variant
@@ -13415,6 +16658,11 @@ ui.FloatingActionButton = class extends ui.Control {
     get variant() {
         return this._props.variant;
     }
+/**
+ * Sets the `variant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `variant` value.
  * @param {any} value - New value to apply.
@@ -13431,6 +16679,10 @@ ui.FloatingActionButton = class extends ui.Control {
         this._render();
     }
 /**
+ * @method size
+ * @public
+ */
+/**
  * size
  * Context: get size() {
  * @method size
@@ -13444,12 +16696,21 @@ ui.FloatingActionButton = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `sizevariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSizeVariant(a) {
         this.size = a;
     }
     set sizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method sizeVariant
+ * @public
+ */
 /**
  * sizeVariant
  * Context: get sizeVariant() {
@@ -13464,6 +16725,10 @@ ui.FloatingActionButton = class extends ui.Control {
         this._render();
     }
 /**
+ * @method disabledRipple
+ * @public
+ */
+/**
  * disabledRipple
  * Context: get disabledRipple() {
  * @method disabledRipple
@@ -13472,6 +16737,11 @@ ui.FloatingActionButton = class extends ui.Control {
     get disabledRipple() {
         return this._props.disableRipple;
     }
+/**
+ * Sets the `enabledripple` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabledripple` value.
  * @param {any} value - New value to apply.
@@ -13486,6 +16756,10 @@ ui.FloatingActionButton = class extends ui.Control {
         :   delete this._textProps.gstyles.fontSize;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -13503,6 +16777,10 @@ ui.FloatingActionButton = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -13517,6 +16795,10 @@ ui.FloatingActionButton = class extends ui.Control {
         :   delete this._textProps.gstyles.fontSize;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -13535,6 +16817,10 @@ ui.FloatingActionButton = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -13551,6 +16837,10 @@ ui.FloatingActionButton = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -13565,6 +16855,10 @@ ui.FloatingActionButton = class extends ui.Control {
         :   delete this._iconProps.gstyles.fontSize;
         this._render();
     }
+/**
+ * @method iconSize
+ * @public
+ */
 /**
  * iconSize
  * Context: get iconSize() {
@@ -13591,6 +16885,11 @@ ui.FloatingActionButton = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCornerRadius(a, b, c, d, e = "px") {
         this._cornerRad = { tl: a + e, tr: b + e, bl: c + e, br: d + e };
         this._style.borderTopLeftRadius = this._cornerRad.tl;
@@ -13599,6 +16898,11 @@ ui.FloatingActionButton = class extends ui.Control {
         this._style.borderBottomRightRadius = this._cornerRad.br;
         this._render();
     }
+/**
+ * Sets the `border` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `border` value.
  * @param {any} value - New value to apply.
@@ -13644,6 +16948,10 @@ ui.addHTMLElement = function (a, b, c, d, e) {
     return new HtmlElement(a, b, c, d, e);
 };
 const HtmlElement = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "HTMLElement");
         this._tag = b;
@@ -13687,6 +16995,10 @@ ui.addImage = function (a, b, c, d, e) {
     return new ui.Image(a, b, d, e, c);
 };
 ui.Image = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, c, d, e, "Image");
         this._file = b;
@@ -13871,6 +17183,10 @@ ui.Image = class extends ui.Control {
     }
     _render() {}
 /**
+ * @method enableContextMenu
+ * @public
+ */
+/**
  * enableContextMenu
  * Context: enableContextMenu(a) {
  * @method enableContextMenu
@@ -13879,6 +17195,11 @@ ui.Image = class extends ui.Control {
     enableContextMenu(a) {
         this._enabledCtxMenu = a;
     }
+/**
+ * Sets the `image` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `image` value.
  * @param {any} value - New value to apply.
@@ -13896,6 +17217,10 @@ ui.Image = class extends ui.Control {
             (this._ctl.src = this._file));
     }
 /**
+ * @method image
+ * @public
+ */
+/**
  * image
  * Context: get image() {
  * @method image
@@ -13904,6 +17229,11 @@ ui.Image = class extends ui.Control {
     get image() {
         return this._file;
     }
+/**
+ * Sets the `options` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `options` value.
  * @param {any} value - New value to apply.
@@ -13923,6 +17253,10 @@ ui.Image = class extends ui.Control {
                 (this._ctl.style.height = this._h + "px"),
                 (this._ctl.style.borderRadius = this._w + "px")));
     }
+/**
+ * @method getPixelColor
+ * @public
+ */
 /**
  * Returns the current value of `pixelcolor`.
  * @returns {any} Current value of `pixelcolor`.
@@ -13967,6 +17301,11 @@ ui.Image = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `pixelcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setPixelColor(a = 0, b = 0, c) {
         if (c) {
             var d = c;
@@ -13982,6 +17321,10 @@ ui.Image = class extends ui.Control {
             this._resetCtxStyle();
         }
     }
+/**
+ * @method getPixelData
+ * @public
+ */
 /**
  * Returns the current value of `pixeldata`.
  * @returns {any} Current value of `pixeldata`.
@@ -14002,6 +17345,10 @@ ui.Image = class extends ui.Control {
         return e;
     }
 /**
+ * @method pixelData
+ * @public
+ */
+/**
  * pixelData
  * Context: get pixelData() {
  * @method pixelData
@@ -14010,6 +17357,11 @@ ui.Image = class extends ui.Control {
     get pixelData() {
         return this.getPixelData();
     }
+/**
+ * Sets the `pixeldata` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `pixeldata` value.
  * @param {any} value - New value to apply.
@@ -14037,6 +17389,10 @@ ui.Image = class extends ui.Control {
         this._ctxFs = a;
     }
 /**
+ * @method fillColor
+ * @public
+ */
+/**
  * fillColor
  * Context: get fillColor() {
  * @method fillColor
@@ -14048,6 +17404,10 @@ ui.Image = class extends ui.Control {
     set strokeColor(a) {
         this._ctxSs = a;
     }
+/**
+ * @method strokeColor
+ * @public
+ */
 /**
  * strokeColor
  * Context: get strokeColor() {
@@ -14061,6 +17421,10 @@ ui.Image = class extends ui.Control {
         this._ctxLw = a;
     }
 /**
+ * @method lineWidth
+ * @public
+ */
+/**
  * lineWidth
  * Context: get lineWidth() {
  * @method lineWidth
@@ -14072,6 +17436,10 @@ ui.Image = class extends ui.Control {
     set lineCap(a) {
         this._ctxLc = a;
     }
+/**
+ * @method lineCap
+ * @public
+ */
 /**
  * lineCap
  * Context: get lineCap() {
@@ -14085,6 +17453,10 @@ ui.Image = class extends ui.Control {
         this._ctxLj = a;
     }
 /**
+ * @method lineJoin
+ * @public
+ */
+/**
  * lineJoin
  * Context: get lineJoin() {
  * @method lineJoin
@@ -14096,6 +17468,10 @@ ui.Image = class extends ui.Control {
     set miterLimit(a) {
         this._ctxMl = a;
     }
+/**
+ * @method miterLimit
+ * @public
+ */
 /**
  * miterLimit
  * Context: get miterLimit() {
@@ -14109,6 +17485,10 @@ ui.Image = class extends ui.Control {
         this._fontFile = a;
     }
 /**
+ * @method fontFile
+ * @public
+ */
+/**
  * fontFile
  * Context: get fontFile() {
  * @method fontFile
@@ -14120,6 +17500,10 @@ ui.Image = class extends ui.Control {
     set textStyle(a = "normal") {
         this._ctxFont.style = a.toLowerCase();
     }
+/**
+ * @method textStyle
+ * @public
+ */
 /**
  * textStyle
  * Context: get textStyle() {
@@ -14133,6 +17517,10 @@ ui.Image = class extends ui.Control {
         this._ctxFont.size = "number" == typeof a ? a + "px" : a;
     }
 /**
+ * @method textSize
+ * @public
+ */
+/**
  * textSize
  * Context: get textSize() {
  * @method textSize
@@ -14144,6 +17532,10 @@ ui.Image = class extends ui.Control {
     set textWeight(a) {
         this._ctxFont.weight = a;
     }
+/**
+ * @method textWeight
+ * @public
+ */
 /**
  * textWeight
  * Context: get textWeight() {
@@ -14158,6 +17550,11 @@ ui.Image = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `font` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setFont(a, b, c, d) {
         a = this._ctxFont.family;
         b = this._ctxFont.size;
@@ -14165,6 +17562,10 @@ ui.Image = class extends ui.Control {
         d = this._ctxFont.weight;
         this._ctx.font = `${c} ${d} ${b} ${a}`;
     }
+/**
+ * @method drawLine
+ * @public
+ */
 /**
  * drawLine
  * Context: drawLine(a, b, c, d, e, f) {
@@ -14185,6 +17586,10 @@ ui.Image = class extends ui.Control {
             this._resetCtxStyle();
         }
     }
+/**
+ * @method drawCircle
+ * @public
+ */
 /**
  * drawCircle
  * Context: drawCircle(a, b, c, d, e, f) {
@@ -14207,6 +17612,10 @@ ui.Image = class extends ui.Control {
         }
     }
 /**
+ * @method drawSquare
+ * @public
+ */
+/**
  * drawSquare
  * Context: drawSquare(a, b, c, d, e, f) {
  * @method drawSquare
@@ -14224,6 +17633,10 @@ ui.Image = class extends ui.Control {
         }
     }
 /**
+ * @method drawRectangle
+ * @public
+ */
+/**
  * drawRectangle
  * Context: drawRectangle(a, b, c, d, e, f, g) {
  * @method drawRectangle
@@ -14240,6 +17653,10 @@ ui.Image = class extends ui.Control {
             this._resetCtxStyle();
         }
     }
+/**
+ * @method drawArc
+ * @public
+ */
 /**
  * drawArc
  * Context: drawArc(a, b, c, d, e, f, g, h, k = "filled") {
@@ -14264,6 +17681,10 @@ ui.Image = class extends ui.Control {
         }
     }
 /**
+ * @method drawPolyline
+ * @public
+ */
+/**
  * drawPolyline
  * Context: drawPolyline(a, b, c) {
  * @method drawPolyline
@@ -14284,6 +17705,10 @@ ui.Image = class extends ui.Control {
             this._resetCtxStyle();
         }
     }
+/**
+ * @method drawPolygon
+ * @public
+ */
 /**
  * drawPolygon
  * Context: drawPolygon(a, b, c, d) {
@@ -14310,6 +17735,10 @@ ui.Image = class extends ui.Control {
         }
     }
 /**
+ * @method drawPoint
+ * @public
+ */
+/**
  * drawPoint
  * Context: drawPoint(a, b, c = 1, d) {
  * @method drawPoint
@@ -14321,6 +17750,10 @@ ui.Image = class extends ui.Control {
             this._ctx.fillRect(a, b, c, c),
             this._resetCtxStyle());
     }
+/**
+ * @method drawText
+ * @public
+ */
 /**
  * drawText
  * Context: drawText(a, b, c, d, e, f) {
@@ -14341,6 +17774,10 @@ ui.Image = class extends ui.Control {
         }
     }
 /**
+ * @method drawImage
+ * @public
+ */
+/**
  * drawImage
  * Context: drawImage(a, b = 0, c = 0, d, e) {
  * @method drawImage
@@ -14358,6 +17795,10 @@ ui.Image = class extends ui.Control {
         }
     }
 /**
+ * @method clear
+ * @public
+ */
+/**
  * clear
  * Context: clear() {
  * @method clear
@@ -14368,6 +17809,10 @@ ui.Image = class extends ui.Control {
             ((this._ctx.fillStyle = "#ffffff"),
             this._ctx.fillRect(0, 0, this._ctl.width, this._ctl.height));
     }
+/**
+ * @method translateOrigin
+ * @public
+ */
 /**
  * translateOrigin
  * Context: translateOrigin(a = 0, b = 0, c = 0) {
@@ -14380,6 +17825,10 @@ ui.Image = class extends ui.Control {
         this._ctx.rotate(c);
     }
 /**
+ * @method rotate
+ * @public
+ */
+/**
  * rotate
  * Context: rotate(a, b, c) {
  * @method rotate
@@ -14391,6 +17840,10 @@ ui.Image = class extends ui.Control {
         this._ctl.style.transform = `rotate(${a}deg)`;
         this._ctl.style.transformOrigin = `${b}px ${c}px`;
     }
+/**
+ * @method measureText
+ * @public
+ */
 /**
  * measureText
  * Context: measureText(a) {
@@ -14415,6 +17868,10 @@ ui.Image = class extends ui.Control {
             this._ctx.fillRect(0, 0, this._ctl.width, this._ctl.height));
     }
 /**
+ * @method fill
+ * @public
+ */
+/**
  * fill
  * Context: get fill() {
  * @method fill
@@ -14428,9 +17885,19 @@ ui.Image = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `ontouchdown` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnTouchDown(a) {
         this._touchDown = a;
     }
+/**
+ * Sets the `ontouchup` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `ontouchup` value.
  * @param {any} value - New value to apply.
@@ -14444,9 +17911,19 @@ ui.Image = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onload` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnLoad(a) {
         this._load = a;
     }
+/**
+ * Sets the `ontouchmove` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `ontouchmove` value.
  * @param {any} value - New value to apply.
@@ -14463,6 +17940,11 @@ ui.Image = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onlongtouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnLongTouch(a) {
         this._longTouch = a;
     }
@@ -14470,6 +17952,10 @@ ui.Image = class extends ui.Control {
         this._errorIcon = a;
         this._errorIconEl && (this._errorIconEl.innerText = this._errorIcon);
     }
+/**
+ * @method errorIcon
+ * @public
+ */
 /**
  * errorIcon
  * Context: get errorIcon() {
@@ -14499,6 +17985,10 @@ ui.addLayout = function (a, b = "Linear", c = "", d, e) {
     return new ui.Layout(a, b, c, d, e);
 };
 ui.Layout = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c = "top,left", d, e) {
         super("string" == typeof a ? _root() : a, d, e, c, "Layout");
         this._type = b.toLowerCase().trim();
@@ -14721,6 +18211,10 @@ ui.Layout = class extends ui.Control {
         });
     }
 /**
+ * @method addChild
+ * @public
+ */
+/**
  * addChild
  * Context: addChild(a, b = !0) {
  * @method addChild
@@ -14742,6 +18236,10 @@ ui.Layout = class extends ui.Control {
         : "card" == this._type ? this._cardEl.appendChild(a._div)
         : this._div.appendChild(a._div);
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * Sets the `childmargins` value.
  * @param {any} value - New value to apply.
@@ -14788,6 +18286,11 @@ ui.Layout = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `orientation` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOrientation(a) {
         this.orientation = a;
     }
@@ -14801,6 +18304,10 @@ ui.Layout = class extends ui.Control {
                 a,
             )));
     }
+/**
+ * @method orientation
+ * @public
+ */
 /**
  * orientation
  * Context: get orientation() {
@@ -14817,9 +18324,18 @@ ui.Layout = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `alignment` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setAlignment(a) {
         this.alignment = a;
     }
+/**
+ * @method getAlignment
+ * @public
+ */
 /**
  * Returns the current value of `alignment`.
  * @returns {any} Current value of `alignment`.
@@ -14842,6 +18358,10 @@ ui.Layout = class extends ui.Control {
             (this._alignment = a));
     }
 /**
+ * @method alignment
+ * @public
+ */
+/**
  * alignment
  * Context: get alignment() {
  * @method alignment
@@ -14855,9 +18375,18 @@ ui.Layout = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `verticalalignment` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setVerticalAlignment(a) {
         this.verticalAlignment = a;
     }
+/**
+ * @method getVerticalAlignment
+ * @public
+ */
 /**
  * Returns the current value of `verticalalignment`.
  * @returns {any} Current value of `verticalalignment`.
@@ -14880,6 +18409,10 @@ ui.Layout = class extends ui.Control {
             (this._verticalAlignment = a));
     }
 /**
+ * @method verticalAlignment
+ * @public
+ */
+/**
  * verticalAlignment
  * Context: get verticalAlignment() {
  * @method verticalAlignment
@@ -14888,6 +18421,10 @@ ui.Layout = class extends ui.Control {
     get verticalAlignment() {
         return this._verticalAlignment || "";
     }
+/**
+ * @method goto
+ * @public
+ */
 /**
  * goto
  * Context: goto(a) {
@@ -14899,6 +18436,10 @@ ui.Layout = class extends ui.Control {
             a < this._children.length &&
             ((this._currIndex = a), this._onChangeIndex(this._currIndex));
     }
+/**
+ * @method getCurrentSlide
+ * @public
+ */
 /**
  * Returns the current value of `currentslide`.
  * @returns {any} Current value of `currentslide`.
@@ -14912,6 +18453,10 @@ ui.Layout = class extends ui.Control {
             ((this._currIndex = a), this._onChangeIndex(this._currIndex));
     }
 /**
+ * @method currentSlide
+ * @public
+ */
+/**
  * currentSlide
  * Context: get currentSlide() {
  * @method currentSlide
@@ -14920,6 +18465,10 @@ ui.Layout = class extends ui.Control {
     get currentSlide() {
         return this._currIndex;
     }
+/**
+ * @method next
+ * @public
+ */
 /**
  * next
  * Context: next() {
@@ -14931,6 +18480,10 @@ ui.Layout = class extends ui.Control {
             this._currIndex >= this._children.length - 1 ||
             ((this._currIndex += 1), this._onChangeIndex(this._currIndex));
     }
+/**
+ * @method previous
+ * @public
+ */
 /**
  * previous
  * Context: previous() {
@@ -14947,9 +18500,18 @@ ui.Layout = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onslide` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnSlide(a) {
         this._change = a;
     }
+/**
+ * @method getChildOrder
+ * @public
+ */
 /**
  * Returns the current value of `childorder`.
  * @returns {any} Current value of `childorder`.
@@ -14957,6 +18519,10 @@ ui.Layout = class extends ui.Control {
     getChildOrder(a) {
         return Array.prototype.indexOf.call(this._div.children, a._div);
     }
+/**
+ * @method childToFront
+ * @public
+ */
 /**
  * childToFront
  * Context: childToFront(a) {
@@ -14971,6 +18537,10 @@ ui.Layout = class extends ui.Control {
         }
     }
 /**
+ * @method hasChild
+ * @public
+ */
+/**
  * hasChild
  * Context: hasChild(a) {
  * @method hasChild
@@ -14979,6 +18549,10 @@ ui.Layout = class extends ui.Control {
     hasChild(a) {
         return 0 <= Array.prototype.indexOf.call(this._div.children, a._div);
     }
+/**
+ * @method removeChild
+ * @public
+ */
 /**
  * removeChild
  * Context: removeChild(a) {
@@ -14995,9 +18569,18 @@ ui.Layout = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `childspacing` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setChildSpacing(a = "") {
         this.childSpacing = a;
     }
+/**
+ * @method getChildSpacing
+ * @public
+ */
 /**
  * Returns the current value of `childspacing`.
  * @returns {any} Current value of `childspacing`.
@@ -15013,6 +18596,10 @@ ui.Layout = class extends ui.Control {
             (this._div.style.justifyContent = "space-" + this._spacing));
     }
 /**
+ * @method childSpacing
+ * @public
+ */
+/**
  * childSpacing
  * Context: get childSpacing() {
  * @method childSpacing
@@ -15026,6 +18613,10 @@ ui.Layout = class extends ui.Control {
         this._div.style.width = this._width;
         "absolute" == this._type && this._resize();
     }
+/**
+ * @method width
+ * @public
+ */
 /**
  * width
  * Context: get width() {
@@ -15041,6 +18632,10 @@ ui.Layout = class extends ui.Control {
         "absolute" == this._type && this._resize();
     }
 /**
+ * @method height
+ * @public
+ */
+/**
  * height
  * Context: get height() {
  * @method height
@@ -15054,6 +18649,11 @@ ui.Layout = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `ontouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnTouch(a) {
         a && (this._touch = a);
         a = "absolute" == this._type ? this._div2 : this._div;
@@ -15061,6 +18661,11 @@ ui.Layout = class extends ui.Control {
         a.ontouchend = platform.ios ? this._onTouch : null;
         a.oncontextmenu = this._onContextMenu.bind(this);
     }
+/**
+ * Sets the `onlongtouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onlongtouch` value.
  * @param {any} value - New value to apply.
@@ -15084,6 +18689,10 @@ ui.Layout = class extends ui.Control {
         });
     }
 /**
+ * @method clear
+ * @public
+ */
+/**
  * clear
  * Context: clear() {
  * @method clear
@@ -15095,6 +18704,10 @@ ui.Layout = class extends ui.Control {
         :   (this._div.innerHTML = "");
         this._children = [];
     }
+/**
+ * @method children
+ * @public
+ */
 /**
  * children
  * Context: get children() {
@@ -15132,6 +18745,10 @@ ui.Layout = class extends ui.Control {
             (this._props.elevation = a));
     }
 /**
+ * @method elevation
+ * @public
+ */
+/**
  * elevation
  * Context: get elevation() {
  * @method elevation
@@ -15148,6 +18765,10 @@ ui.Layout = class extends ui.Control {
         this._renderCard();
     }
 /**
+ * @method variant
+ * @public
+ */
+/**
  * variant
  * Context: get variant() {
  * @method variant
@@ -15156,6 +18777,11 @@ ui.Layout = class extends ui.Control {
     get variant() {
         return this._cardOpt.variant;
     }
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cornerradius` value.
  * @param {any} value - New value to apply.
@@ -15191,6 +18817,10 @@ ui.Layout = class extends ui.Control {
                     a._div.style.left || (a._div.style.left = 0)));
     }
 /**
+ * @method layoutType
+ * @public
+ */
+/**
  * layoutType
  * Context: get layoutType() {
  * @method layoutType
@@ -15199,6 +18829,11 @@ ui.Layout = class extends ui.Control {
     get layoutType() {
         return this._type;
     }
+/**
+ * Sets the `onscroll` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onscroll` value.
  * @param {any} value - New value to apply.
@@ -15231,6 +18866,10 @@ ui.addList = function (a, b, c, d, e) {
     return new ui.List(a, b, c, d, e);
 };
 ui.List = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "List");
         this._list = [];
@@ -15686,9 +19325,19 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onlongtouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnLongTouch(a) {
         this._longTouch = a;
     }
+/**
+ * Sets the `onselect` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onselect` value.
  * @param {any} value - New value to apply.
@@ -15702,9 +19351,19 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onaction` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnAction(a) {
         this._onAction = a;
     }
+/**
+ * Sets the `avatarsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `avatarsize` value.
  * @param {any} value - New value to apply.
@@ -15719,6 +19378,10 @@ ui.List = class extends ui.Control {
             ((this._props.avatar.size = a), this._render());
     }
 /**
+ * @method avatarSize
+ * @public
+ */
+/**
  * avatarSize
  * Context: get avatarSize() {
  * @method avatarSize
@@ -15727,6 +19390,11 @@ ui.List = class extends ui.Control {
     get avatarSize() {
         return this._props.avatar.size;
     }
+/**
+ * Sets the `avatarvariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `avatarvariant` value.
  * @param {any} value - New value to apply.
@@ -15741,6 +19409,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method avatarVariant
+ * @public
+ */
+/**
  * avatarVariant
  * Context: get avatarVariant() {
  * @method avatarVariant
@@ -15749,6 +19421,10 @@ ui.List = class extends ui.Control {
     get avatarVariant() {
         return this._props.avatar.variant;
     }
+/**
+ * @method getSelectedItems
+ * @public
+ */
 /**
  * Returns the current value of `selecteditems`.
  * @returns {any} Current value of `selecteditems`.
@@ -15759,6 +19435,10 @@ ui.List = class extends ui.Control {
             return a;
         }, []);
     }
+/**
+ * @method getSelectedTitles
+ * @public
+ */
 /**
  * Returns the current value of `selectedtitles`.
  * @returns {any} Current value of `selectedtitles`.
@@ -15782,6 +19462,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method checkboxColor
+ * @public
+ */
+/**
  * checkboxColor
  * Context: get checkboxColor() {
  * @method checkboxColor
@@ -15795,11 +19479,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `checkboxcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCheckboxColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setCheckboxColorByIndex(c, b);
     }
+/**
+ * Sets the `checkboxcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `checkboxcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -15830,6 +19524,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method checkboxSize
+ * @public
+ */
+/**
  * checkboxSize
  * Context: get checkboxSize() {
  * @method checkboxSize
@@ -15843,11 +19541,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `checkboxsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCheckboxSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setCheckboxSizeByIndex(c, b);
     }
+/**
+ * Sets the `checkboxsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `checkboxsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -15869,11 +19577,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIcon(a, b) {
         let c = a;
         "string" == typeof c && (c = this._list.findIndex(d => d[0] == a));
         this.setIconByIndex(c, b);
     }
+/**
+ * Sets the `iconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconbyindex` value.
  * @param {any} value - New value to apply.
@@ -15895,6 +19613,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -15908,11 +19630,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setIconColorByIndex(c, b);
     }
+/**
+ * Sets the `iconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -15943,6 +19675,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -15956,11 +19692,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setIconSizeByIndex(c, b);
     }
+/**
+ * Sets the `iconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -15982,11 +19728,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titletext` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitleText(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTitleTextByIndex(c, b);
     }
+/**
+ * Sets the `titletextbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titletextbyindex` value.
  * @param {any} value - New value to apply.
@@ -16012,6 +19768,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method titleTextColor
+ * @public
+ */
+/**
  * titleTextColor
  * Context: get titleTextColor() {
  * @method titleTextColor
@@ -16025,11 +19785,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titletextcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitleTextColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTitleTextColorByIndex(c, b);
     }
+/**
+ * Sets the `titletextcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titletextcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -16055,6 +19825,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method titleTextWeight
+ * @public
+ */
+/**
  * titleTextWeight
  * Context: get titleTextWeight() {
  * @method titleTextWeight
@@ -16068,11 +19842,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titletextweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitleTextWeight(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTitleTextWeightByIndex(c, b);
     }
+/**
+ * Sets the `titletextweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titletextweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -16089,6 +19873,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method titleTextSize
+ * @public
+ */
+/**
  * titleTextSize
  * Context: get titleTextSize() {
  * @method titleTextSize
@@ -16102,11 +19890,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titletextsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitleTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTitleTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `titletextsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titletextsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -16123,6 +19921,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method titleOffset
+ * @public
+ */
+/**
  * titleOffset
  * Context: get titleOffset() {
  * @method titleOffset
@@ -16136,11 +19938,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `bodytext` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setBodyText(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setBodyTextByIndex(c, b);
     }
+/**
+ * Sets the `bodytextbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `bodytextbyindex` value.
  * @param {any} value - New value to apply.
@@ -16166,6 +19978,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method bodyTextColor
+ * @public
+ */
+/**
  * bodyTextColor
  * Context: get bodyTextColor() {
  * @method bodyTextColor
@@ -16179,11 +19995,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `bodytextcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setBodyTextColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setBodyTextColorByIndex(c, b);
     }
+/**
+ * Sets the `bodytextcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `bodytextcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -16208,6 +20034,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method bodyTextSize
+ * @public
+ */
+/**
  * bodyTextSize
  * Context: get bodyTextSize() {
  * @method bodyTextSize
@@ -16221,11 +20051,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `bodytextsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setBodyTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setBodyTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `bodytextsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `bodytextsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -16243,6 +20083,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method bodyTextWeight
+ * @public
+ */
+/**
  * bodyTextWeight
  * Context: get bodyTextWeight() {
  * @method bodyTextWeight
@@ -16256,11 +20100,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `bodytextweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setBodyTextWeight(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setBodyTextWeightByIndex(c, b);
     }
+/**
+ * Sets the `bodytextweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `bodytextweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -16278,6 +20132,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method bodyOffset
+ * @public
+ */
+/**
  * bodyOffset
  * Context: get bodyOffset() {
  * @method bodyOffset
@@ -16291,11 +20149,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actiontext` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionText(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setActionTextByIndex(c, b);
     }
+/**
+ * Sets the `actiontextbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actiontextbyindex` value.
  * @param {any} value - New value to apply.
@@ -16321,6 +20189,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method actionTextColor
+ * @public
+ */
+/**
  * actionTextColor
  * Context: get actionTextColor() {
  * @method actionTextColor
@@ -16334,11 +20206,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actiontextcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionTextColor(a, b = "") {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setActionTextColorByIndex(c, b);
     }
+/**
+ * Sets the `actiontextcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actiontextcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -16363,6 +20245,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method actionTextSize
+ * @public
+ */
+/**
  * actionTextSize
  * Context: get actionTextSize() {
  * @method actionTextSize
@@ -16376,11 +20262,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actiontextsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setActionTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `actiontextsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actiontextsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -16398,6 +20294,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method actionTextWeight
+ * @public
+ */
+/**
  * actionTextWeight
  * Context: get actionTextWeight() {
  * @method actionTextWeight
@@ -16406,6 +20306,11 @@ ui.List = class extends ui.Control {
     get actionTextWeight() {
         return this._actionTextWeight;
     }
+/**
+ * Sets the `actiontextweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actiontextweight` value.
  * @param {any} value - New value to apply.
@@ -16421,6 +20326,11 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actiontextweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionTextWeightByIndex(a, b = "") {
         b = b.toLowerCase();
         this._actionProps.styles[a].fontWeight = _weight(b);
@@ -16431,11 +20341,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actionicon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionIcon(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setActionIconByIndex(c, b);
     }
+/**
+ * Sets the `actioniconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actioniconbyindex` value.
  * @param {any} value - New value to apply.
@@ -16458,6 +20378,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method actionIconColor
+ * @public
+ */
+/**
  * actionIconColor
  * Context: get actionIconColor() {
  * @method actionIconColor
@@ -16471,11 +20395,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actioniconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionIconColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setActionIconColorByIndex(c, b);
     }
+/**
+ * Sets the `actioniconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actioniconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -16507,6 +20441,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method actionIconSize
+ * @public
+ */
+/**
  * actionIconSize
  * Context: get actionIconSize() {
  * @method actionIconSize
@@ -16520,11 +20458,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actioniconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionIconSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setActionIconSizeByIndex(c, b);
     }
+/**
+ * Sets the `actioniconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actioniconsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -16552,6 +20500,11 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextSize(a, b) {
         a && (this.titleTextSize = a);
         b && (this.bodyTextSize = b);
@@ -16559,6 +20512,11 @@ ui.List = class extends ui.Control {
     set textColor(a) {
         this.setTextColor(a, a);
     }
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolor` value.
  * @param {any} value - New value to apply.
@@ -16576,6 +20534,11 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextWeight(a, b) {
         a && (this.titleTextWeight = a);
         b && (this.bodyTextWeight = b);
@@ -16588,6 +20551,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method label
+ * @public
+ */
+/**
  * label
  * Context: get label() {
  * @method label
@@ -16596,6 +20563,11 @@ ui.List = class extends ui.Control {
     get label() {
         return this._label;
     }
+/**
+ * Sets the `label` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `label` value.
  * @param {any} value - New value to apply.
@@ -16620,6 +20592,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -16633,9 +20609,18 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setList(a) {
         this.list = a;
     }
+/**
+ * @method getList
+ * @public
+ */
 /**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
@@ -16643,6 +20628,11 @@ ui.List = class extends ui.Control {
     getList() {
         return this._list;
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -16655,6 +20645,11 @@ ui.List = class extends ui.Control {
         :   (this._list.push([a, b, c, d]), this._checked.push(!1));
         this._render();
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -16678,6 +20673,11 @@ ui.List = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a = "") {
@@ -16688,11 +20688,20 @@ ui.List = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByName(a) {
         this.removeItem(a);
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -16702,6 +20711,10 @@ ui.List = class extends ui.Control {
         this.removeItemByIndex(0);
         return a;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -16716,6 +20729,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method selectable
+ * @public
+ */
+/**
  * selectable
  * Context: get selectable() {
  * @method selectable
@@ -16729,9 +20746,19 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `selectable` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSelectable(a) {
         this.selectable = a;
     }
+/**
+ * Sets the `item` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `item` value.
  * @param {any} value - New value to apply.
@@ -16746,6 +20773,11 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itembyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemByIndex(a, b, c, d, e) {
         "string" == typeof b && (this._list[a][0] = b);
         "string" == typeof c && (this._list[a][1] = c);
@@ -16754,6 +20786,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method getItem
+ * @public
+ */
+/**
  * Returns the current value of `item`.
  * @returns {any} Current value of `item`.
  */
@@ -16761,6 +20797,10 @@ ui.List = class extends ui.Control {
         var c = this._list.findIndex(d => d[0].trim() == a.trim());
         return this.getItemByIndex(c, b);
     }
+/**
+ * @method getItemByIndex
+ * @public
+ */
 /**
  * Returns the current value of `itembyindex`.
  * @returns {any} Current value of `itembyindex`.
@@ -16776,6 +20816,10 @@ ui.List = class extends ui.Control {
         }
     }
 /**
+ * @method deselectAll
+ * @public
+ */
+/**
  * deselectAll
  * Context: deselectAll() {
  * @method deselectAll
@@ -16786,6 +20830,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method selectItem
+ * @public
+ */
+/**
  * selectItem
  * Context: selectItem(a = "") {
  * @method selectItem
@@ -16795,6 +20843,10 @@ ui.List = class extends ui.Control {
         const b = this._list.findIndex(c => c[0] == a);
         this.selectItemByIndex(b);
     }
+/**
+ * @method selectItemByIndex
+ * @public
+ */
 /**
  * selectItemByIndex
  * Context: selectItemByIndex(a) {
@@ -16810,6 +20862,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method elevation
+ * @public
+ */
+/**
  * elevation
  * Context: get elevation() {
  * @method elevation
@@ -16823,9 +20879,19 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `elevation` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setElevation(a) {
         this.elevation = a;
     }
+/**
+ * Sets the `backcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `backcolor` value.
  * @param {any} value - New value to apply.
@@ -16839,6 +20905,10 @@ ui.List = class extends ui.Control {
         this._paperProps.gstyles.backgroundColor = a;
         this._render();
     }
+/**
+ * @method backColor
+ * @public
+ */
 /**
  * backColor
  * Context: get backColor() {
@@ -16861,6 +20931,10 @@ ui.List = class extends ui.Control {
         this.titleTextSize = a;
     }
 /**
+ * @method textSize1
+ * @public
+ */
+/**
  * textSize1
  * Context: get textSize1() {
  * @method textSize1
@@ -16872,6 +20946,10 @@ ui.List = class extends ui.Control {
     set textSize2(a) {
         this.bodyTextSize = a;
     }
+/**
+ * @method textSize2
+ * @public
+ */
 /**
  * textSize2
  * Context: get textSize2() {
@@ -16885,6 +20963,10 @@ ui.List = class extends ui.Control {
         this.titleTextColor = a;
     }
 /**
+ * @method textColor1
+ * @public
+ */
+/**
  * textColor1
  * Context: get textColor1() {
  * @method textColor1
@@ -16896,6 +20978,10 @@ ui.List = class extends ui.Control {
     set textColor2(a) {
         this.bodyTextColor = a;
     }
+/**
+ * @method textColor2
+ * @public
+ */
 /**
  * textColor2
  * Context: get textColor2() {
@@ -16910,6 +20996,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * @method outlined
+ * @public
+ */
+/**
  * outlined
  * Context: get outlined() {
  * @method outlined
@@ -16918,6 +21008,11 @@ ui.List = class extends ui.Control {
     get outlined() {
         return "outlined" == this._paperProps.gprops.variant;
     }
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cornerradius` value.
  * @param {any} value - New value to apply.
@@ -16936,6 +21031,10 @@ ui.List = class extends ui.Control {
         this._render();
     }
 /**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
+/**
  * Sets the `itempadding` value.
  * @param {any} value - New value to apply.
  * @returns {void}
@@ -16953,6 +21052,10 @@ ui.List = class extends ui.Control {
         this.setItemPadding(...a);
     }
 /**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
+/**
  * itemPadding
  * Context: get itemPadding() {
  * @method itemPadding
@@ -16961,6 +21064,10 @@ ui.List = class extends ui.Control {
     get itemPadding() {
         return this._itemPad;
     }
+/**
+ * @method highlightItem
+ * @public
+ */
 /**
  * highlightItem
  * Context: highlightItem(a) {
@@ -16972,6 +21079,10 @@ ui.List = class extends ui.Control {
         "string" == typeof a && (b = this._list.findIndex(c => c[0] == a));
         this.highlightItemByIndex(b);
     }
+/**
+ * @method highlightItemByIndex
+ * @public
+ */
 /**
  * highlightItemByIndex
  * Context: highlightItemByIndex(a) {
@@ -16985,6 +21096,10 @@ ui.List = class extends ui.Control {
                 ui.theme.dark ? "#50565a" : "rgba(0,0,0,0.15)");
     }
 /**
+ * @method removeHighlight
+ * @public
+ */
+/**
  * removeHighlight
  * Context: removeHighlight(a) {
  * @method removeHighlight
@@ -16995,6 +21110,10 @@ ui.List = class extends ui.Control {
         "string" == typeof a && (b = this._list.findIndex(c => c[0] == a));
         this.removeHighlightByIndex(b);
     }
+/**
+ * @method removeHighlightByIndex
+ * @public
+ */
 /**
  * removeHighlightByIndex
  * Context: removeHighlightByIndex(a) {
@@ -17011,10 +21130,20 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itemstyle` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemStyle(a, b) {
         var c = this._list.findIndex(d => d[0] == a);
         this.setItemStyleByIndex(c, b);
     }
+/**
+ * Sets the `itemstylebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itemstylebyindex` value.
  * @param {any} value - New value to apply.
@@ -17028,12 +21157,22 @@ ui.List = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemStyle(a) {
         var b = this._list.findIndex(c => c[0] == a);
         this.removeItemStyleByIndex(b);
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -17049,11 +21188,21 @@ ui.List = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itemcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setItemColorByIndex(c, b);
     }
+/**
+ * Sets the `itemcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itemcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -17079,6 +21228,10 @@ ui.addMenu = function (a, b, c, d, e) {
     return new ui.Menu(a, b, c, d, e);
 };
 ui.Menu = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(null, d, e, c, "Menu");
         this._menus = b || [];
@@ -17261,6 +21414,10 @@ ui.Menu = class extends ui.Control {
     }
 /**
  * Shows the control in the layout.
+ * @returns {{void}}
+ */
+/**
+ * Shows the control in the layout.
  * @returns {void}
  */
     show(a, b) {
@@ -17280,6 +21437,10 @@ ui.Menu = class extends ui.Control {
     }
 /**
  * Hides the control from the layout.
+ * @returns {{void}}
+ */
+/**
+ * Hides the control from the layout.
  * @returns {void}
  */
     hide() {
@@ -17293,11 +21454,20 @@ ui.Menu = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setList(a) {
         this._formatList(a);
         this._disabledItems = [];
         this._render();
     }
+/**
+ * @method getList
+ * @public
+ */
 /**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
@@ -17309,6 +21479,10 @@ ui.Menu = class extends ui.Control {
         this.setList(a);
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -17317,6 +21491,11 @@ ui.Menu = class extends ui.Control {
     get list() {
         return this._menus;
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -17331,6 +21510,11 @@ ui.Menu = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByIndex(a) {
@@ -17339,6 +21523,11 @@ ui.Menu = class extends ui.Control {
             this._disabledItems.splice(a, 1),
             this._render());
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -17361,11 +21550,20 @@ ui.Menu = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
         this.removeItemByName(a);
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -17377,6 +21575,10 @@ ui.Menu = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     shiftItem() {
@@ -17384,6 +21586,11 @@ ui.Menu = class extends ui.Control {
         this.removeItemByIndex(0);
         return a;
     }
+/**
+ * Sets the `position` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `position` value.
  * @param {any} value - New value to apply.
@@ -17399,10 +21606,20 @@ ui.Menu = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `autofocus` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setAutoFocus(a) {
         this._props.autoFocus = a;
         this._render();
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -17415,6 +21632,10 @@ ui.Menu = class extends ui.Control {
             ((this._disabledItems[a] = !b), this._render());
     }
 /**
+ * @method getEnabled
+ * @public
+ */
+/**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
  */
@@ -17426,11 +21647,20 @@ ui.Menu = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByName(a, b) {
         "string" == typeof a &&
             "boolean" == typeof b &&
             this.setEnabled(this._getIndexByName(a), b);
     }
+/**
+ * @method getEnabledByName
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyname`.
  * @returns {any} Current value of `enabledbyname`.
@@ -17456,6 +21686,10 @@ ui.Menu = class extends ui.Control {
         }
     }
 /**
+ * @method fontFile
+ * @public
+ */
+/**
  * fontFile
  * Context: get fontFile() {
  * @method fontFile
@@ -17469,9 +21703,18 @@ ui.Menu = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `fontfile` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setFontFile(a) {
         this.fontFile = a;
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * Sets the `itempadding` value.
  * @param {any} value - New value to apply.
@@ -17490,6 +21733,10 @@ ui.Menu = class extends ui.Control {
         this.setItemPadding(...a);
     }
 /**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
+/**
  * itemPadding
  * Context: get itemPadding() {
  * @method itemPadding
@@ -17503,10 +21750,19 @@ ui.Menu = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `urls` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setUrls(a) {
         this._urls = a;
         this._render();
     }
+/**
+ * @method getUrls
+ * @public
+ */
 /**
  * Returns the current value of `urls`.
  * @returns {any} Current value of `urls`.
@@ -17514,6 +21770,10 @@ ui.Menu = class extends ui.Control {
     getUrls() {
         return this._urls;
     }
+/**
+ * @method urls
+ * @public
+ */
 /**
  * urls
  * Context: get urls() {
@@ -17528,11 +21788,20 @@ ui.Menu = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `urlbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setUrlByIndex(a, b, c) {
         this._urls[a] = b;
         this._newtabs[a] = c;
         this._render();
     }
+/**
+ * @method geturlByIndex
+ * @public
+ */
 /**
  * Returns the current value of `urlbyindex`.
  * @returns {any} Current value of `urlbyindex`.
@@ -17540,6 +21809,10 @@ ui.Menu = class extends ui.Control {
     geturlByIndex(a) {
         return this._urls[a];
     }
+/**
+ * Removes the control DOM and marks it destroyed.
+ * @returns {{void}}
+ */
 /**
  * Removes the control from the document.
  * @returns {void}
@@ -17620,6 +21893,10 @@ ui._initPage = function () {
  * @classdesc Public UI control for `Page`.
  */
 ui.Page = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b = "Page") {
         ui.pages || (ui.pages = []);
         this.type = b;
@@ -17646,6 +21923,10 @@ ui.Page = class {
         }
     }
 /**
+ * @method loadJson
+ * @public
+ */
+/**
  * loadJson
  * Context: loadJson() {
  * @method loadJson
@@ -17669,6 +21950,10 @@ ui.Page = class {
         });
     }
 /**
+ * @method initDrawer
+ * @public
+ */
+/**
  * initDrawer
  * Context: initDrawer() {
  * @method initDrawer
@@ -17689,6 +21974,10 @@ ui.Page = class {
             }
         });
     }
+/**
+ * @method load
+ * @public
+ */
 /**
  * load
  * Context: load() {
@@ -17711,11 +22000,19 @@ ui.Page = class {
     }
 /**
  * Shows the control in the layout.
+ * @returns {{void}}
+ */
+/**
+ * Shows the control in the layout.
  * @returns {void}
  */
     show() {
         this.parent.show();
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * Hides the control from the layout.
  * @returns {void}
@@ -17799,6 +22096,10 @@ ui.showPopover = function (a, b, c, d, e) {
  * @classdesc Public UI control for `Popover`.
  */
 ui.Popover = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b = "", c = "", d, e) {
         this._ctl = null;
         this._div = document.createElement("div");
@@ -18012,6 +22313,10 @@ ui.Popover = class {
         }
     }
 /**
+ * @method fontFile
+ * @public
+ */
+/**
  * fontFile
  * Context: get fontFile() {
  * @method fontFile
@@ -18025,9 +22330,18 @@ ui.Popover = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `fontfile` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setFontFile(a) {
         this.fontFile = a;
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * Shows the control in the layout.
  * @returns {void}
@@ -18037,6 +22351,10 @@ ui.Popover = class {
         this._render();
         this._addRoute();
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * Hides the control from the layout.
  * @returns {void}
@@ -18057,6 +22375,10 @@ ui.Popover = class {
         this._render();
     }
 /**
+ * @method backImage
+ * @public
+ */
+/**
  * backImage
  * Context: get backImage() {
  * @method backImage
@@ -18070,9 +22392,18 @@ ui.Popover = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onclose` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnClose(a) {
         this._close = a;
     }
+/**
+ * Removes the control DOM and marks it destroyed.
+ * @returns {{void}}
+ */
 /**
  * Removes the control from the document.
  * @returns {void}
@@ -18084,6 +22415,10 @@ ui.Popover = class {
         this._child = a;
         this._render();
     }
+/**
+ * @method text
+ * @public
+ */
 /**
  * text
  * Context: get text() {
@@ -18099,6 +22434,10 @@ ui.Popover = class {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -18111,6 +22450,10 @@ ui.Popover = class {
         this._textProps.gstyles.fontSize = a ? a.toLowerCase() : null;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -18127,6 +22470,10 @@ ui.Popover = class {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -18139,6 +22486,10 @@ ui.Popover = class {
         this._props.anchorEl = a ? a._div : void 0;
         this._render();
     }
+/**
+ * @method anchor
+ * @public
+ */
 /**
  * anchor
  * Context: get anchor() {
@@ -18161,6 +22512,10 @@ ui.showPopup = function (a, b, c, d) {
  * @classdesc Public UI control for `Popup`.
  */
 ui.Popup = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d) {
         this._options = b ? b.toLowerCase() : "top,center";
         this._ctl = null;
@@ -18276,9 +22631,19 @@ ui.Popup = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onclose` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnClose(a) {
         this._close = a;
     }
+/**
+ * Sets the `onaction` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onaction` value.
  * @param {any} value - New value to apply.
@@ -18292,10 +22657,19 @@ ui.Popup = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setText(a) {
         this._props.message = a;
         this._render();
     }
+/**
+ * @method getText
+ * @public
+ */
 /**
  * Returns the current value of `text`.
  * @returns {any} Current value of `text`.
@@ -18308,6 +22682,10 @@ ui.Popup = class {
         this._render();
     }
 /**
+ * @method text
+ * @public
+ */
+/**
  * text
  * Context: get text() {
  * @method text
@@ -18318,12 +22696,20 @@ ui.Popup = class {
     }
 /**
  * Shows the control in the layout.
+ * @returns {{void}}
+ */
+/**
+ * Shows the control in the layout.
  * @returns {void}
  */
     show() {
         this._props.open = !0;
         this._render();
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * Hides the control from the layout.
  * @returns {void}
@@ -18337,9 +22723,18 @@ ui.Popup = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `duration` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setDuration(a) {
         this._props.autoHideDuration = a || 3e4;
     }
+/**
+ * @method getDuration
+ * @public
+ */
 /**
  * Returns the current value of `duration`.
  * @returns {any} Current value of `duration`.
@@ -18350,6 +22745,10 @@ ui.Popup = class {
     set duration(a) {
         this._props.autoHideDuration = a || 3e4;
     }
+/**
+ * @method duration
+ * @public
+ */
 /**
  * duration
  * Context: get duration() {
@@ -18364,11 +22763,20 @@ ui.Popup = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `position` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setPosition(a, b) {
         this._props.anchorOrigin.vertical = a || "top";
         this._props.anchorOrigin.horizontal = b || "center";
         this._render();
     }
+/**
+ * @method getPosition
+ * @public
+ */
 /**
  * Returns the current value of `position`.
  * @returns {any} Current value of `position`.
@@ -18391,6 +22799,10 @@ ui.Popup = class {
         }
     }
 /**
+ * @method fontFile
+ * @public
+ */
+/**
  * fontFile
  * Context: get fontFile() {
  * @method fontFile
@@ -18404,9 +22816,18 @@ ui.Popup = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `fontfile` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setFontFile(a) {
         this.fontFile = a;
     }
+/**
+ * Removes the control DOM and marks it destroyed.
+ * @returns {{void}}
+ */
 /**
  * Removes the control from the document.
  * @returns {void}
@@ -18421,6 +22842,10 @@ ui.Popup = class {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -18433,6 +22858,10 @@ ui.Popup = class {
         a ? (this._style.fontSize = a) : delete this._style.fontSize;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -18449,6 +22878,10 @@ ui.Popup = class {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -18457,6 +22890,11 @@ ui.Popup = class {
     get textWeight() {
         return this._textWeight;
     }
+/**
+ * Sets the `action` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `action` value.
  * @param {any} value - New value to apply.
@@ -18475,6 +22913,10 @@ ui.Popup = class {
         this._render();
     }
 /**
+ * @method actionColor
+ * @public
+ */
+/**
  * actionColor
  * Context: get actionColor() {
  * @method actionColor
@@ -18490,6 +22932,10 @@ ui.Popup = class {
         this._render();
     }
 /**
+ * @method actionSize
+ * @public
+ */
+/**
  * actionSize
  * Context: get actionSize() {
  * @method actionSize
@@ -18504,6 +22950,10 @@ ui.Popup = class {
         this._actionWeight = a;
         this._render();
     }
+/**
+ * @method actionWeight
+ * @public
+ */
 /**
  * actionWeight
  * Context: get actionWeight() {
@@ -18526,6 +22976,10 @@ ui.addProgress = function (a, b, c, d, e) {
     return new ui.Progress(a, b, c, d, e);
 };
 ui.Progress = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Progress");
         this._value = b;
@@ -18568,6 +23022,10 @@ ui.Progress = class extends ui.Control {
             ((this._props.value = a), this._render());
     }
 /**
+ * @method value
+ * @public
+ */
+/**
  * value
  * Context: get value() {
  * @method value
@@ -18581,10 +23039,19 @@ ui.Progress = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `value` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setValue(a) {
         "determinate" == this._props.variant &&
             ((this._props.value = a), this._render());
     }
+/**
+ * @method getValue
+ * @public
+ */
 /**
  * Returns the current value of `value`.
  * @returns {any} Current value of `value`.
@@ -18596,6 +23063,10 @@ ui.Progress = class extends ui.Control {
         this._type = a ? a.toLowerCase() : "linear";
         this._render();
     }
+/**
+ * @method type
+ * @public
+ */
 /**
  * type
  * Context: get type() {
@@ -18610,10 +23081,19 @@ ui.Progress = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `type` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setType(a) {
         this._type = a ? a.toLowerCase() : "linear";
         this._render();
     }
+/**
+ * @method getType
+ * @public
+ */
 /**
  * Returns the current value of `type`.
  * @returns {any} Current value of `type`.
@@ -18625,6 +23105,10 @@ ui.Progress = class extends ui.Control {
         this._props.variant = a ? a.toLowerCase() : "determinate";
         this._render();
     }
+/**
+ * @method variant
+ * @public
+ */
 /**
  * variant
  * Context: get variant() {
@@ -18639,10 +23123,19 @@ ui.Progress = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `variant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setVariant(a) {
         this._props.variant = a ? a.toLowerCase() : "determinate";
         this._render();
     }
+/**
+ * @method getVariant
+ * @public
+ */
 /**
  * Returns the current value of `variant`.
  * @returns {any} Current value of `variant`.
@@ -18659,6 +23152,10 @@ ui.Progress = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -18672,9 +23169,18 @@ ui.Progress = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this.color = a;
     }
+/**
+ * @method getColor
+ * @public
+ */
 /**
  * Returns the current value of `color`.
  * @returns {any} Current value of `color`.
@@ -18685,6 +23191,10 @@ ui.Progress = class extends ui.Control {
     set circleSize(a) {
         "circular" == this._type && ((this._props.size = a), this._render());
     }
+/**
+ * @method circleSize
+ * @public
+ */
 /**
  * circleSize
  * Context: get circleSize() {
@@ -18699,9 +23209,18 @@ ui.Progress = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `circlesize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCircleSize(a) {
         "circular" == this._type && ((this._props.size = a), this._render());
     }
+/**
+ * @method getCircleSize
+ * @public
+ */
 /**
  * Returns the current value of `circlesize`.
  * @returns {any} Current value of `circlesize`.
@@ -18713,6 +23232,10 @@ ui.Progress = class extends ui.Control {
         "circular" == this._type &&
             ((this._props.thickness = a), this._render());
     }
+/**
+ * @method thickness
+ * @public
+ */
 /**
  * thickness
  * Context: get thickness() {
@@ -18727,9 +23250,18 @@ ui.Progress = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `thickness` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setThickness(a) {
         this.thickness = a;
     }
+/**
+ * @method getThickness
+ * @public
+ */
 /**
  * Returns the current value of `thickness`.
  * @returns {any} Current value of `thickness`.
@@ -18759,6 +23291,10 @@ ui.showProgressDialog = function (a, b) {
  * @classdesc Public UI control for `ProgressDialog`.
  */
 ui.ProgressDialog = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b) {
         this._text = a || "";
         this._options = b ? b.toLowerCase() : "";
@@ -18846,12 +23382,20 @@ ui.ProgressDialog = class {
     }
 /**
  * Shows the control in the layout.
+ * @returns {{void}}
+ */
+/**
+ * Shows the control in the layout.
  * @returns {void}
  */
     show() {
         this._props.open = !0;
         this._render();
     }
+/**
+ * Hides the control from the layout.
+ * @returns {{void}}
+ */
 /**
  * Hides the control from the layout.
  * @returns {void}
@@ -18865,9 +23409,18 @@ ui.ProgressDialog = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onclose` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnClose(a) {
         this._close = a;
     }
+/**
+ * Removes the control DOM and marks it destroyed.
+ * @returns {{void}}
+ */
 /**
  * Removes the control from the document.
  * @returns {void}
@@ -18886,6 +23439,10 @@ ui.ProgressDialog = class {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -18898,6 +23455,10 @@ ui.ProgressDialog = class {
         this._circleSize = this._progProps.gprops.size = a;
         this._render();
     }
+/**
+ * @method circleSize
+ * @public
+ */
 /**
  * circleSize
  * Context: get circleSize() {
@@ -18912,6 +23473,10 @@ ui.ProgressDialog = class {
         this._render();
     }
 /**
+ * @method thickness
+ * @public
+ */
+/**
  * thickness
  * Context: get thickness() {
  * @method thickness
@@ -18924,6 +23489,10 @@ ui.ProgressDialog = class {
         this._value = this._progProps.gprops.value = a;
         this._render();
     }
+/**
+ * @method value
+ * @public
+ */
 /**
  * value
  * Context: get value() {
@@ -18938,6 +23507,10 @@ ui.ProgressDialog = class {
         this._render();
     }
 /**
+ * @method text
+ * @public
+ */
+/**
  * text
  * Context: get text() {
  * @method text
@@ -18951,9 +23524,18 @@ ui.ProgressDialog = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setText(a) {
         this.text = a;
     }
+/**
+ * @method getText
+ * @public
+ */
 /**
  * Returns the current value of `text`.
  * @returns {any} Current value of `text`.
@@ -18977,6 +23559,10 @@ ui.ProgressDialog = class {
         }
     }
 /**
+ * @method fontFile
+ * @public
+ */
+/**
  * fontFile
  * Context: get fontFile() {
  * @method fontFile
@@ -18985,6 +23571,11 @@ ui.ProgressDialog = class {
     get fontFile() {
         return this._fontFile ? this._fontFile : null;
     }
+/**
+ * Sets the `fontfile` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `fontfile` value.
  * @param {any} value - New value to apply.
@@ -19007,6 +23598,10 @@ ui.ProgressDialog = class {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -19019,6 +23614,10 @@ ui.ProgressDialog = class {
         this._textSize = this._textProps.gstyles.fontSize = a;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -19034,6 +23633,10 @@ ui.ProgressDialog = class {
         this._textWeight = a;
         this._render();
     }
+/**
+ * @method textWeight
+ * @public
+ */
 /**
  * textWeight
  * Context: get textWeight() {
@@ -19056,6 +23659,10 @@ ui.addRadioGroup = function (a, b, c, d, e) {
     return new ui.RadioGroup(a, b, c, d, e);
 };
 ui.RadioGroup = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "RadioGroup");
         this._list = [];
@@ -19287,6 +23894,11 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnChange(a) {
         this._change = a;
     }
@@ -19295,6 +23907,10 @@ ui.RadioGroup = class extends ui.Control {
         this._props.value = a;
         this._render();
     }
+/**
+ * @method value
+ * @public
+ */
 /**
  * value
  * Context: get value() {
@@ -19309,9 +23925,18 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `value` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setValue(a) {
         this.value = a;
     }
+/**
+ * @method getValue
+ * @public
+ */
 /**
  * Returns the current value of `value`.
  * @returns {any} Current value of `value`.
@@ -19323,6 +23948,10 @@ ui.RadioGroup = class extends ui.Control {
         this._label = a;
         this._render();
     }
+/**
+ * @method label
+ * @public
+ */
 /**
  * label
  * Context: get label() {
@@ -19337,9 +23966,18 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `label` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setLabel(a) {
         this.label = a;
     }
+/**
+ * @method getLabel
+ * @public
+ */
 /**
  * Returns the current value of `label`.
  * @returns {any} Current value of `label`.
@@ -19359,6 +23997,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -19372,9 +24014,18 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setList(a) {
         this.list = a;
     }
+/**
+ * @method getList
+ * @public
+ */
 /**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
@@ -19382,6 +24033,11 @@ ui.RadioGroup = class extends ui.Control {
     getList() {
         return this.list;
     }
+/**
+ * Sets the `item` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `item` value.
  * @param {any} value - New value to apply.
@@ -19397,9 +24053,19 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itembyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemByName(a, b) {
         this.setItem(a, b);
     }
+/**
+ * Sets the `itembyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itembyindex` value.
  * @param {any} value - New value to apply.
@@ -19409,6 +24075,11 @@ ui.RadioGroup = class extends ui.Control {
         this._list[a] = b;
         this._render();
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -19429,6 +24100,11 @@ ui.RadioGroup = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
@@ -19439,11 +24115,21 @@ ui.RadioGroup = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByName(a) {
         this.removeItem(a);
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -19461,6 +24147,10 @@ ui.RadioGroup = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     popItem() {
@@ -19468,6 +24158,10 @@ ui.RadioGroup = class extends ui.Control {
         this.removeItemByIndex(this._list.length - 1);
         return a;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -19482,6 +24176,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method disabled
+ * @public
+ */
+/**
  * disabled
  * Context: get disabled() {
  * @method disabled
@@ -19490,6 +24188,11 @@ ui.RadioGroup = class extends ui.Control {
     get disabled() {
         return this._formLabelProps.every(a => !0 === a.disabled);
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -19504,6 +24207,10 @@ ui.RadioGroup = class extends ui.Control {
         }
     }
 /**
+ * @method getEnabled
+ * @public
+ */
+/**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
  */
@@ -19517,9 +24224,18 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByName(a, b) {
         this.setEnabled(a, b);
     }
+/**
+ * @method getEnabledByName
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyname`.
  * @returns {any} Current value of `enabledbyname`.
@@ -19532,10 +24248,19 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByIndex(a, b) {
         this._formLabelProps[a].disabled = !b;
         this._render();
     }
+/**
+ * @method getEnabledByIndex
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyindex`.
  * @returns {any} Current value of `enabledbyindex`.
@@ -19548,9 +24273,18 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `elevation` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setElevation(a) {
         this.elevation = a;
     }
+/**
+ * @method getElevation
+ * @public
+ */
 /**
  * Returns the current value of `elevation`.
  * @returns {any} Current value of `elevation`.
@@ -19558,6 +24292,11 @@ ui.RadioGroup = class extends ui.Control {
     getElevation() {
         return this.elevation;
     }
+/**
+ * Sets the `backcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `backcolor` value.
  * @param {any} value - New value to apply.
@@ -19571,6 +24310,10 @@ ui.RadioGroup = class extends ui.Control {
         this._style.backgroundColor = a;
         this._render();
     }
+/**
+ * @method backColor
+ * @public
+ */
 /**
  * backColor
  * Context: get backColor() {
@@ -19595,6 +24338,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textSize
+ * @public
+ */
+/**
  * textSize
  * Context: get textSize() {
  * @method textSize
@@ -19608,11 +24355,21 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setTextSizeIndex(c, b);
     }
+/**
+ * Sets the `textsizeindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textsizeindex` value.
  * @param {any} value - New value to apply.
@@ -19636,6 +24393,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -19649,11 +24410,21 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setTextColorByIndex(c, b);
     }
+/**
+ * Sets the `textcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -19678,6 +24449,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -19686,6 +24461,11 @@ ui.RadioGroup = class extends ui.Control {
     get textWeight() {
         return this._textWeight;
     }
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textweight` value.
  * @param {any} value - New value to apply.
@@ -19701,6 +24481,11 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextWeightByIndex(a, b) {
         b = b ? b.toLowerCase() : "regular";
         this._textStyles[a].fontWeight = _weight(b);
@@ -19710,6 +24495,10 @@ ui.RadioGroup = class extends ui.Control {
         this._labelPlacement = a ? a.toLowerCase() : "right";
         this._render();
     }
+/**
+ * @method textPosition
+ * @public
+ */
 /**
  * textPosition
  * Context: get textPosition() {
@@ -19726,6 +24515,10 @@ ui.RadioGroup = class extends ui.Control {
             this._render());
     }
 /**
+ * @method textOffset
+ * @public
+ */
+/**
  * textOffset
  * Context: get textOffset() {
  * @method textOffset
@@ -19737,6 +24530,10 @@ ui.RadioGroup = class extends ui.Control {
     set spaceBetween(a) {
         this.textOffset = a;
     }
+/**
+ * @method spaceBetween
+ * @public
+ */
 /**
  * spaceBetween
  * Context: get spaceBetween() {
@@ -19757,6 +24554,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -19770,11 +24571,21 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setColorByIndex(c, b);
     }
+/**
+ * Sets the `colorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `colorbyindex` value.
  * @param {any} value - New value to apply.
@@ -19791,6 +24602,10 @@ ui.RadioGroup = class extends ui.Control {
         this.color = a;
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -19806,6 +24621,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method radioSize
+ * @public
+ */
+/**
  * radioSize
  * Context: get radioSize() {
  * @method radioSize
@@ -19819,11 +24638,21 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `radiosize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setRadioSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setRadioSizeByIndex(c, b);
     }
+/**
+ * Sets the `radiosizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `radiosizebyindex` value.
  * @param {any} value - New value to apply.
@@ -19843,6 +24672,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method icon
+ * @public
+ */
+/**
  * icon
  * Context: get icon() {
  * @method icon
@@ -19856,11 +24689,21 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIcon(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setIconByIndex(c, b);
     }
+/**
+ * Sets the `iconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconbyindex` value.
  * @param {any} value - New value to apply.
@@ -19877,6 +24720,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method checkedIcon
+ * @public
+ */
+/**
  * checkedIcon
  * Context: get checkedIcon() {
  * @method checkedIcon
@@ -19885,6 +24732,11 @@ ui.RadioGroup = class extends ui.Control {
     get checkedIcon() {
         return this._checkedIcon;
     }
+/**
+ * Sets the `checkedicon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `checkedicon` value.
  * @param {any} value - New value to apply.
@@ -19900,6 +24752,11 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `checkediconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCheckedIconByIndex(a, b) {
         this._radioProps[a].checkedIcon = _R(_M.Icon, {}, b);
         this._render();
@@ -19909,6 +24766,10 @@ ui.RadioGroup = class extends ui.Control {
         this._labelPlacement = "left" == a ? "right" : "left";
         this._render();
     }
+/**
+ * @method radioPosition
+ * @public
+ */
 /**
  * radioPosition
  * Context: get radioPosition() {
@@ -19921,6 +24782,10 @@ ui.RadioGroup = class extends ui.Control {
     set iconPosition(a) {
         this.radioPosition = a;
     }
+/**
+ * @method iconPosition
+ * @public
+ */
 /**
  * iconPosition
  * Context: get iconPosition() {
@@ -19935,6 +24800,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method outlined
+ * @public
+ */
+/**
  * outlined
  * Context: get outlined() {
  * @method outlined
@@ -19948,6 +24817,11 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCornerRadius(a, b, c, d, e = "px") {
         this._cornerRad = { tl: a + e, tr: b + e, bl: c + e, br: d + e };
         this._style.borderTopLeftRadius = this._cornerRad.tl;
@@ -19956,6 +24830,10 @@ ui.RadioGroup = class extends ui.Control {
         this._style.borderBottomRightRadius = this._cornerRad.br;
         this._render();
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * Sets the `itempadding` value.
  * @param {any} value - New value to apply.
@@ -19977,6 +24855,10 @@ ui.RadioGroup = class extends ui.Control {
         this._itemPadding = a;
     }
 /**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
+/**
  * itemPadding
  * Context: get itemPadding() {
  * @method itemPadding
@@ -19991,6 +24873,10 @@ ui.RadioGroup = class extends ui.Control {
         this._orientation = a;
         this._render();
     }
+/**
+ * @method orientation
+ * @public
+ */
 /**
  * orientation
  * Context: get orientation() {
@@ -20011,6 +24897,10 @@ ui.RadioGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method itemColor
+ * @public
+ */
+/**
  * itemColor
  * Context: get itemColor() {
  * @method itemColor
@@ -20024,11 +24914,21 @@ ui.RadioGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itemcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.indexOf(a));
         this.setItemColorByIndex(c, b);
     }
+/**
+ * Sets the `itemcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itemcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -20054,6 +24954,10 @@ ui.addRating = function (a, b, c, d, e) {
     return new ui.Rating(a, b, c, d, e);
 };
 ui.Rating = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Rating");
         this._props.value = b;
@@ -20118,6 +25022,10 @@ ui.Rating = class extends ui.Control {
         this._render();
     }
 /**
+ * @method icon
+ * @public
+ */
+/**
  * icon
  * Context: get icon() {
  * @method icon
@@ -20131,9 +25039,19 @@ ui.Rating = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIcon(a, b) {
         this.setIconByIndex(a - 1, b);
     }
+/**
+ * Sets the `iconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconbyindex` value.
  * @param {any} value - New value to apply.
@@ -20149,6 +25067,10 @@ ui.Rating = class extends ui.Control {
         this._emptyIcon = this._props.emptyIcon = a;
         this._render();
     }
+/**
+ * @method emptyIcon
+ * @public
+ */
 /**
  * emptyIcon
  * Context: get emptyIcon() {
@@ -20168,6 +25090,10 @@ ui.Rating = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -20180,6 +25106,10 @@ ui.Rating = class extends ui.Control {
         this._props.precision = a;
         this._render();
     }
+/**
+ * @method precision
+ * @public
+ */
 /**
  * precision
  * Context: get precision() {
@@ -20194,6 +25124,10 @@ ui.Rating = class extends ui.Control {
         this._render();
     }
 /**
+ * @method value
+ * @public
+ */
+/**
  * value
  * Context: get value() {
  * @method value
@@ -20207,6 +25141,10 @@ ui.Rating = class extends ui.Control {
         this._render();
     }
 /**
+ * @method maxValue
+ * @public
+ */
+/**
  * maxValue
  * Context: get maxValue() {
  * @method maxValue
@@ -20215,6 +25153,11 @@ ui.Rating = class extends ui.Control {
     get maxValue() {
         return this._props.max;
     }
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onchange` value.
  * @param {any} value - New value to apply.
@@ -20236,6 +25179,10 @@ ui.addSelect = function (a, b, c, d, e) {
     return new ui.Select(a, b, c, d, e);
 };
 ui.Select = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Select");
         this._list = [];
@@ -20460,9 +25407,19 @@ ui.Select = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnChange(a) {
         this._change = a;
     }
+/**
+ * Sets the `onopen` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onopen` value.
  * @param {any} value - New value to apply.
@@ -20476,9 +25433,19 @@ ui.Select = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onclose` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnClose(a) {
         this._close = a;
     }
+/**
+ * Sets the `label` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `label` value.
  * @param {any} value - New value to apply.
@@ -20488,6 +25455,10 @@ ui.Select = class extends ui.Control {
         this._props.label = a;
         this._render();
     }
+/**
+ * @method getLabel
+ * @public
+ */
 /**
  * Returns the current value of `label`.
  * @returns {any} Current value of `label`.
@@ -20500,6 +25471,10 @@ ui.Select = class extends ui.Control {
         this._render();
     }
 /**
+ * @method label
+ * @public
+ */
+/**
  * label
  * Context: get label() {
  * @method label
@@ -20508,6 +25483,11 @@ ui.Select = class extends ui.Control {
     get label() {
         return this._props.label;
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -20522,6 +25502,11 @@ ui.Select = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByIndex(a) {
@@ -20533,12 +25518,21 @@ ui.Select = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByName(a) {
         a = this._list.indexOf(a);
         this.removeItemByIndex(a);
     }
+/**
+ * @method shifItem
+ * @public
+ */
 /**
  * shifItem
  * Context: shifItem() {
@@ -20552,6 +25546,10 @@ ui.Select = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     popItem() {
@@ -20560,12 +25558,21 @@ ui.Select = class extends ui.Control {
         return a;
     }
 /**
+ * @method getItem
+ * @public
+ */
+/**
  * Returns the current value of `item`.
  * @returns {any} Current value of `item`.
  */
     getItem(a) {
         return this._list[a];
     }
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `list` value.
  * @param {any} value - New value to apply.
@@ -20582,6 +25589,10 @@ ui.Select = class extends ui.Control {
         this._formatList();
         this._render();
     }
+/**
+ * @method getList
+ * @public
+ */
 /**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
@@ -20601,6 +25612,10 @@ ui.Select = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -20614,12 +25629,21 @@ ui.Select = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabled(a, b) {
         if ("boolean" == typeof a) this._props.disabled = !a;
         else if ("number" != typeof a) return;
         this._disabledItems[a] = !b;
         this._render();
     }
+/**
+ * @method getEnabled
+ * @public
+ */
 /**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
@@ -20634,12 +25658,21 @@ ui.Select = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByName(a, b) {
         "string" == typeof a &&
             "boolean" == typeof b &&
             ((a = this._list.indexOf(a.trim())),
             0 > a || ((this._disabledItems[a] = !b), this._render()));
     }
+/**
+ * @method getEnabledByName
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyname`.
  * @returns {any} Current value of `enabledbyname`.
@@ -20649,6 +25682,11 @@ ui.Select = class extends ui.Control {
         a = this._list.indexOf(a.trim());
         return 0 > a ? null : !this._disabledItems[a];
     }
+/**
+ * Sets the `value` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `value` value.
  * @param {any} value - New value to apply.
@@ -20683,6 +25721,10 @@ ui.Select = class extends ui.Control {
         this._render();
     }
 /**
+ * @method getValue
+ * @public
+ */
+/**
  * Returns the current value of `value`.
  * @returns {any} Current value of `value`.
  */
@@ -20692,6 +25734,10 @@ ui.Select = class extends ui.Control {
     set value(a) {
         this.setValue(a);
     }
+/**
+ * @method value
+ * @public
+ */
 /**
  * value
  * Context: get value() {
@@ -20706,9 +25752,18 @@ ui.Select = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `variant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setVariant(a) {
         this.variant = a;
     }
+/**
+ * @method getVariant
+ * @public
+ */
 /**
  * Returns the current value of `variant`.
  * @returns {any} Current value of `variant`.
@@ -20720,6 +25775,10 @@ ui.Select = class extends ui.Control {
         this._formProps.variant = a.toLowerCase();
         this._render();
     }
+/**
+ * @method variant
+ * @public
+ */
 /**
  * variant
  * Context: get variant() {
@@ -20734,9 +25793,18 @@ ui.Select = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `sizevariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method getSizeVariant
+ * @public
+ */
 /**
  * Returns the current value of `sizevariant`.
  * @returns {any} Current value of `sizevariant`.
@@ -20747,6 +25815,10 @@ ui.Select = class extends ui.Control {
     set sizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method sizeVariant
+ * @public
+ */
 /**
  * sizeVariant
  * Context: get sizeVariant() {
@@ -20761,6 +25833,10 @@ ui.Select = class extends ui.Control {
         this._render();
     }
 /**
+ * @method size
+ * @public
+ */
+/**
  * size
  * Context: get size() {
  * @method size
@@ -20774,6 +25850,10 @@ ui.Select = class extends ui.Control {
         this._textSize = a;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -20793,6 +25873,10 @@ ui.Select = class extends ui.Control {
         this._textColor = a;
         this._render();
     }
+/**
+ * @method textColor
+ * @public
+ */
 /**
  * textColor
  * Context: get textColor() {
@@ -20814,6 +25898,10 @@ ui.Select = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -20826,6 +25914,10 @@ ui.Select = class extends ui.Control {
         this._style2.color = a;
         this._render();
     }
+/**
+ * @method iconColor
+ * @public
+ */
 /**
  * iconColor
  * Context: get iconColor() {
@@ -20841,6 +25933,10 @@ ui.Select = class extends ui.Control {
         :   delete this._labelProps.gstyles.fontSize;
         this._render();
     }
+/**
+ * @method labelSize
+ * @public
+ */
 /**
  * labelSize
  * Context: get labelSize() {
@@ -20859,6 +25955,10 @@ ui.Select = class extends ui.Control {
         this._render();
     }
 /**
+ * @method labelColor
+ * @public
+ */
+/**
  * labelColor
  * Context: get labelColor() {
  * @method labelColor
@@ -20876,6 +25976,10 @@ ui.Select = class extends ui.Control {
         this._render();
     }
 /**
+ * @method labelTextWeight
+ * @public
+ */
+/**
  * labelTextWeight
  * Context: get labelTextWeight() {
  * @method labelTextWeight
@@ -20892,6 +25996,10 @@ ui.Select = class extends ui.Control {
         this._render();
     }
 /**
+ * @method popupColor
+ * @public
+ */
+/**
  * popupColor
  * Context: get popupColor() {
  * @method popupColor
@@ -20905,6 +26013,10 @@ ui.Select = class extends ui.Control {
         this._render();
     }
 /**
+ * @method maxHeight
+ * @public
+ */
+/**
  * maxHeight
  * Context: get maxHeight() {
  * @method maxHeight
@@ -20913,6 +26025,10 @@ ui.Select = class extends ui.Control {
     get maxHeight() {
         return this._props.MenuProps.PaperProps.style.maxHeight;
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * Shows the control in the layout.
  * @returns {void}
@@ -20933,6 +26049,10 @@ ui.addSlider = function (a, b, c, d, e) {
     return new ui.Slider(a, b, c, d, e);
 };
 ui.Slider = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Slider");
         document.addEventListener("touchstart", this._touchStart, {
@@ -20999,6 +26119,11 @@ ui.Slider = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnChange(a) {
         this._click = a;
     }
@@ -21007,9 +26132,19 @@ ui.Slider = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onselect` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnSelect(a) {
         this._select = a;
     }
+/**
+ * Sets the `range` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `range` value.
  * @param {any} value - New value to apply.
@@ -21025,6 +26160,10 @@ ui.Slider = class extends ui.Control {
         this._render();
     }
 /**
+ * @method minValue
+ * @public
+ */
+/**
  * minValue
  * Context: get minValue() {
  * @method minValue
@@ -21037,6 +26176,10 @@ ui.Slider = class extends ui.Control {
         this._props.max = a;
         this._render();
     }
+/**
+ * @method maxValue
+ * @public
+ */
 /**
  * maxValue
  * Context: get maxValue() {
@@ -21051,10 +26194,19 @@ ui.Slider = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `track` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTrack(a) {
         this._props.track = a;
         this._render();
     }
+/**
+ * @method getTrack
+ * @public
+ */
 /**
  * Returns the current value of `track`.
  * @returns {any} Current value of `track`.
@@ -21066,6 +26218,10 @@ ui.Slider = class extends ui.Control {
         this._props.track = a;
         this._render();
     }
+/**
+ * @method track
+ * @public
+ */
 /**
  * track
  * Context: get track() {
@@ -21080,10 +26236,19 @@ ui.Slider = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `step` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setStep(a) {
         this._props.step = a;
         this._render();
     }
+/**
+ * @method getStep
+ * @public
+ */
 /**
  * Returns the current value of `step`.
  * @returns {any} Current value of `step`.
@@ -21095,6 +26260,10 @@ ui.Slider = class extends ui.Control {
         this._props.step = a;
         this._render();
     }
+/**
+ * @method step
+ * @public
+ */
 /**
  * step
  * Context: get step() {
@@ -21109,10 +26278,19 @@ ui.Slider = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `orientation` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOrientation(a) {
         this._props.orientation = a;
         this._render();
     }
+/**
+ * @method getOrientation
+ * @public
+ */
 /**
  * Returns the current value of `orientation`.
  * @returns {any} Current value of `orientation`.
@@ -21124,6 +26302,10 @@ ui.Slider = class extends ui.Control {
         this._props.orientation = a;
         this._render();
     }
+/**
+ * @method orientation
+ * @public
+ */
 /**
  * orientation
  * Context: get orientation() {
@@ -21138,10 +26320,19 @@ ui.Slider = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `value` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setValue(a) {
         this._props.value = a;
         this._render();
     }
+/**
+ * @method getValue
+ * @public
+ */
 /**
  * Returns the current value of `value`.
  * @returns {any} Current value of `value`.
@@ -21153,6 +26344,10 @@ ui.Slider = class extends ui.Control {
         this._props.value = a;
         this._render();
     }
+/**
+ * @method value
+ * @public
+ */
 /**
  * value
  * Context: get value() {
@@ -21167,6 +26362,11 @@ ui.Slider = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `marks` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setMarks(a) {
         this._props.marks = a;
         this._render();
@@ -21176,12 +26376,20 @@ ui.Slider = class extends ui.Control {
         this._render();
     }
 /**
+ * @method getMarks
+ * @public
+ */
+/**
  * Returns the current value of `marks`.
  * @returns {any} Current value of `marks`.
  */
     getMarks() {
         return this._props.marks;
     }
+/**
+ * @method marks
+ * @public
+ */
 /**
  * marks
  * Context: get marks() {
@@ -21196,10 +26404,19 @@ ui.Slider = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `valuelabeldisplay` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setValueLabelDisplay(a) {
         this._props.valueLabelDisplay = a;
         this._render();
     }
+/**
+ * @method getValueLabelDisplay
+ * @public
+ */
 /**
  * Returns the current value of `valuelabeldisplay`.
  * @returns {any} Current value of `valuelabeldisplay`.
@@ -21211,6 +26428,10 @@ ui.Slider = class extends ui.Control {
         this._props.valueLabelDisplay = a;
         this._render();
     }
+/**
+ * @method valueLabelDisplay
+ * @public
+ */
 /**
  * valueLabelDisplay
  * Context: get valueLabelDisplay() {
@@ -21225,10 +26446,19 @@ ui.Slider = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this._props.color = a.toLowerCase();
         this._render();
     }
+/**
+ * @method getColor
+ * @public
+ */
 /**
  * Returns the current value of `color`.
  * @returns {any} Current value of `color`.
@@ -21240,6 +26470,10 @@ ui.Slider = class extends ui.Control {
         this._props.color = a.toLowerCase();
         this._render();
     }
+/**
+ * @method color
+ * @public
+ */
 /**
  * color
  * Context: get color() {
@@ -21254,6 +26488,10 @@ ui.Slider = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textSize
+ * @public
+ */
+/**
  * textSize
  * Context: get textSize() {
  * @method textSize
@@ -21262,6 +26500,10 @@ ui.Slider = class extends ui.Control {
     get textSize() {
         return this._style1.fontSize;
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * Shows the control in the layout.
  * @returns {void}
@@ -21282,6 +26524,10 @@ ui.addSpeedDial = function (a, b, c, d, e) {
     return new ui.SpeedDial(a, b, c, d, e);
 };
 ui.SpeedDial = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "SpeedDial");
         this._icon = "add";
@@ -21519,6 +26765,10 @@ ui.SpeedDial = class extends ui.Control {
         this._render();
     }
 /**
+ * @method icon
+ * @public
+ */
+/**
  * icon
  * Context: get icon() {
  * @method icon
@@ -21531,6 +26781,10 @@ ui.SpeedDial = class extends ui.Control {
         this._openIcon = a;
         this._render();
     }
+/**
+ * @method openIcon
+ * @public
+ */
 /**
  * openIcon
  * Context: get openIcon() {
@@ -21549,6 +26803,10 @@ ui.SpeedDial = class extends ui.Control {
             (this._fabStyles.backgroundColor = a));
         this._render();
     }
+/**
+ * @method color
+ * @public
+ */
 /**
  * color
  * Context: get color() {
@@ -21572,6 +26830,11 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `position` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setPosition(a, b) {
         this.left = a;
         this.top = b;
@@ -21580,6 +26843,10 @@ ui.SpeedDial = class extends ui.Control {
         this._fabStyles.borderRadius = a;
         this._render();
     }
+/**
+ * @method cornerRadius
+ * @public
+ */
 /**
  * cornerRadius
  * Context: get cornerRadius() {
@@ -21593,6 +26860,10 @@ ui.SpeedDial = class extends ui.Control {
         a && ((this._tooltipProps.placement = a), this._render());
     }
 /**
+ * @method tooltipPosition
+ * @public
+ */
+/**
  * tooltipPosition
  * Context: get tooltipPosition() {
  * @method tooltipPosition
@@ -21605,6 +26876,10 @@ ui.SpeedDial = class extends ui.Control {
         "boolean" == typeof a &&
             ((this._tooltipProps.arrow = a), this._render());
     }
+/**
+ * @method tooltipArrow
+ * @public
+ */
 /**
  * tooltipArrow
  * Context: get tooltipArrow() {
@@ -21628,10 +26903,20 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actioncolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionColor(a, b) {
         const c = this._actions.findIndex(d => d[0] === a);
         this.setActionColorByIndex(c, b);
     }
+/**
+ * Sets the `actioncolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actioncolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -21665,10 +26950,20 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actionsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionSize(a, b) {
         const c = this._actions.findIndex(d => d[0] === a);
         this.setActionSizeByIndex(c, b);
     }
+/**
+ * Sets the `actionsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actionsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -21693,10 +26988,20 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `actioncornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActionCornerRadius(a, b) {
         const c = this._actions.findIndex(d => d[0] == a);
         this.setActionCornerRadiusByIndex(c, b);
     }
+/**
+ * Sets the `actioncornerradiusbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `actioncornerradiusbyindex` value.
  * @param {any} value - New value to apply.
@@ -21711,10 +27016,20 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `name` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setName(a, b) {
         const c = this._actions.findIndex(d => d[0] == a);
         this.setNameByIndex(c, b);
     }
+/**
+ * Sets the `namebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `namebyindex` value.
  * @param {any} value - New value to apply.
@@ -21729,10 +27044,20 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIcon(a, b) {
         const c = this._actions.findIndex(d => d[0].trim() == a.trim());
         this.setIconByIndex(c, b);
     }
+/**
+ * Sets the `iconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconbyindex` value.
  * @param {any} value - New value to apply.
@@ -21752,10 +27077,20 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconColor(a, b) {
         const c = this._actions.findIndex(d => d[0] === a);
         this.setIconColorByIndex(c, b);
     }
+/**
+ * Sets the `iconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -21778,10 +27113,20 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconSize(a, b) {
         const c = this._actions.findIndex(d => d[0] === a);
         this.setIconSizeByIndex(c, b);
     }
+/**
+ * Sets the `iconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -21800,6 +27145,10 @@ ui.SpeedDial = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -21808,6 +27157,11 @@ ui.SpeedDial = class extends ui.Control {
     get list() {
         return this._actions;
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -21821,6 +27175,10 @@ ui.SpeedDial = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     popItem() {
@@ -21828,6 +27186,10 @@ ui.SpeedDial = class extends ui.Control {
         this._render();
         return a;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -21840,12 +27202,22 @@ ui.SpeedDial = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
         const b = this._actions.findIndex(c => c[0] == a);
         this.removeItemByIndex(b);
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -21865,9 +27237,19 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onopen` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnOpen(a) {
         this._onOpen = a;
     }
+/**
+ * Sets the `onclose` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onclose` value.
  * @param {any} value - New value to apply.
@@ -21881,6 +27263,11 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onaction` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnAction(a) {
         this._touch = a;
     }
@@ -21888,6 +27275,10 @@ ui.SpeedDial = class extends ui.Control {
         this._fabProps.disabled = a;
         this._render();
     }
+/**
+ * @method disabled
+ * @public
+ */
 /**
  * disabled
  * Context: get disabled() {
@@ -21897,6 +27288,11 @@ ui.SpeedDial = class extends ui.Control {
     get disabled() {
         return this._fabProps.disabled;
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -21914,10 +27310,19 @@ ui.SpeedDial = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByIndex(a, b) {
         this._actionProps[a].disabled = !b;
         this._render();
     }
+/**
+ * @method getEnabled
+ * @public
+ */
 /**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
@@ -21927,6 +27332,10 @@ ui.SpeedDial = class extends ui.Control {
         const b = this._actions.findIndex(c => c[0] == a);
         return this.getEnabledByIndex(b);
     }
+/**
+ * @method getEnabledByIndex
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyindex`.
  * @returns {any} Current value of `enabledbyindex`.
@@ -21944,6 +27353,10 @@ ui.SpeedDial = class extends ui.Control {
         this._render();
     }
 /**
+ * @method direction
+ * @public
+ */
+/**
  * direction
  * Context: get direction() {
  * @method direction
@@ -21956,6 +27369,10 @@ ui.SpeedDial = class extends ui.Control {
         this._props.backdrop = a;
         this._render();
     }
+/**
+ * @method backdrop
+ * @public
+ */
 /**
  * backdrop
  * Context: get backdrop() {
@@ -21978,6 +27395,10 @@ ui.addStepper = function (a, b, c, d, e) {
     return new ui.Stepper(a, b, c, d, e);
 };
 ui.Stepper = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Stepper");
         this._steps = b || [];
@@ -22317,6 +27738,11 @@ ui.Stepper = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `oncomplete` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnComplete(a) {
         this._onComplete = a;
     }
@@ -22325,9 +27751,18 @@ ui.Stepper = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnChange(a) {
         this._change = a;
     }
+/**
+ * @method nextStep
+ * @public
+ */
 /**
  * nextStep
  * Context: nextStep() {
@@ -22342,6 +27777,10 @@ ui.Stepper = class extends ui.Control {
         this._checkComplete();
         this._render();
     }
+/**
+ * @method previousStep
+ * @public
+ */
 /**
  * previousStep
  * Context: previousStep() {
@@ -22360,9 +27799,18 @@ ui.Stepper = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `activestep` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setActiveStep(a) {
         this.activeStep = a;
     }
+/**
+ * @method getActiveStep
+ * @public
+ */
 /**
  * Returns the current value of `activestep`.
  * @returns {any} Current value of `activestep`.
@@ -22378,6 +27826,10 @@ ui.Stepper = class extends ui.Control {
             this._render());
     }
 /**
+ * @method activeStep
+ * @public
+ */
+/**
  * activeStep
  * Context: get activeStep() {
  * @method activeStep
@@ -22391,10 +27843,19 @@ ui.Stepper = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `orientation` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOrientation(a) {
         this._props.orientation = a.toLowerCase();
         this._render();
     }
+/**
+ * @method getOrientation
+ * @public
+ */
 /**
  * Returns the current value of `orientation`.
  * @returns {any} Current value of `orientation`.
@@ -22407,6 +27868,10 @@ ui.Stepper = class extends ui.Control {
         this._render();
     }
 /**
+ * @method orientation
+ * @public
+ */
+/**
  * orientation
  * Context: get orientation() {
  * @method orientation
@@ -22416,12 +27881,20 @@ ui.Stepper = class extends ui.Control {
         return this._props.orientation;
     }
 /**
+ * @method getLayout
+ * @public
+ */
+/**
  * Returns the current value of `layout`.
  * @returns {any} Current value of `layout`.
  */
     getLayout(a) {
         return this._layouts[a];
     }
+/**
+ * @method getLayoutIndex
+ * @public
+ */
 /**
  * Returns the current value of `layoutindex`.
  * @returns {any} Current value of `layoutindex`.
@@ -22431,6 +27904,10 @@ ui.Stepper = class extends ui.Control {
             if (a == this._layouts[b]) return b;
         return -1;
     }
+/**
+ * @method addStep
+ * @public
+ */
 /**
  * addStep
  * Context: addStep(a, b) {
@@ -22452,6 +27929,10 @@ ui.Stepper = class extends ui.Control {
         this._render();
     }
 /**
+ * @method removeStep
+ * @public
+ */
+/**
  * removeStep
  * Context: removeStep(a) {
  * @method removeStep
@@ -22471,6 +27952,11 @@ ui.Stepper = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `titletext` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTitleText(a, b) {
         this._steps[a] = b;
         this._render();
@@ -22479,6 +27965,10 @@ ui.Stepper = class extends ui.Control {
         this._style1.fontSize = a;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -22492,6 +27982,10 @@ ui.Stepper = class extends ui.Control {
         this._style1.color = a;
         this._render();
     }
+/**
+ * @method textColor
+ * @public
+ */
 /**
  * textColor
  * Context: get textColor() {
@@ -22507,6 +28001,10 @@ ui.Stepper = class extends ui.Control {
         this._render();
     }
 /**
+ * @method backColor
+ * @public
+ */
+/**
  * backColor
  * Context: get backColor() {
  * @method backColor
@@ -22521,6 +28019,10 @@ ui.Stepper = class extends ui.Control {
         this._render();
     }
 /**
+ * @method cornerRadius
+ * @public
+ */
+/**
  * cornerRadius
  * Context: get cornerRadius() {
  * @method cornerRadius
@@ -22529,6 +28031,10 @@ ui.Stepper = class extends ui.Control {
     get cornerRadius() {
         return this._div.style.borderRadius;
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * Shows the control in the layout.
  * @returns {void}
@@ -22540,6 +28046,10 @@ ui.Stepper = class extends ui.Control {
         this._mobileProps.elevation = a;
         this._render();
     }
+/**
+ * @method elevation
+ * @public
+ */
 /**
  * elevation
  * Context: get elevation() {
@@ -22571,6 +28081,10 @@ ui.addSwitch = function (a, b, c, d, e) {
     return new ui.Switch(a, b, c, d, e);
 };
 ui.Switch = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Switch");
         this._text = b || "";
@@ -22663,10 +28177,19 @@ ui.Switch = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `value` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setValue(a) {
         this._props.checked = a;
         this._render();
     }
+/**
+ * @method getValue
+ * @public
+ */
 /**
  * Returns the current value of `value`.
  * @returns {any} Current value of `value`.
@@ -22678,6 +28201,10 @@ ui.Switch = class extends ui.Control {
         this._props.checked = a;
         this._render();
     }
+/**
+ * @method value
+ * @public
+ */
 /**
  * value
  * Context: get value() {
@@ -22692,10 +28219,19 @@ ui.Switch = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setText(a) {
         this._text = a;
         this._render();
     }
+/**
+ * @method getText
+ * @public
+ */
 /**
  * Returns the current value of `text`.
  * @returns {any} Current value of `text`.
@@ -22707,6 +28243,10 @@ ui.Switch = class extends ui.Control {
         this._text = a;
         this._render();
     }
+/**
+ * @method text
+ * @public
+ */
 /**
  * text
  * Context: get text() {
@@ -22721,6 +28261,11 @@ ui.Switch = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconposition` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconPosition(a) {
         a = a ? a.toLowerCase().trim() : "left";
         this._labelPlacement =
@@ -22730,6 +28275,10 @@ ui.Switch = class extends ui.Control {
             : "end";
         this._render();
     }
+/**
+ * @method getIconPositon
+ * @public
+ */
 /**
  * Returns the current value of `iconpositon`.
  * @returns {any} Current value of `iconpositon`.
@@ -22751,6 +28300,10 @@ ui.Switch = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconPosition
+ * @public
+ */
+/**
  * iconPosition
  * Context: get iconPosition() {
  * @method iconPosition
@@ -22768,6 +28321,11 @@ ui.Switch = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `required` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setRequired(a) {
         this._props.required = a;
         this._render();
@@ -22776,6 +28334,10 @@ ui.Switch = class extends ui.Control {
         this._props.required = a;
         this._render();
     }
+/**
+ * @method required
+ * @public
+ */
 /**
  * required
  * Context: get required() {
@@ -22790,6 +28352,10 @@ ui.Switch = class extends ui.Control {
         this._render();
     }
 /**
+ * @method disableRipple
+ * @public
+ */
+/**
  * disableRipple
  * Context: get disableRipple() {
  * @method disableRipple
@@ -22803,10 +28369,19 @@ ui.Switch = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this._props.color = a.toLowerCase();
         this._render();
     }
+/**
+ * @method getColor
+ * @public
+ */
 /**
  * Returns the current value of `color`.
  * @returns {any} Current value of `color`.
@@ -22818,6 +28393,10 @@ ui.Switch = class extends ui.Control {
         this._props.color = a.toLowerCase();
         this._render();
     }
+/**
+ * @method color
+ * @public
+ */
 /**
  * color
  * Context: get color() {
@@ -22832,6 +28411,11 @@ ui.Switch = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColor(a) {
         this._style1.color = a;
         this._render();
@@ -22840,6 +28424,10 @@ ui.Switch = class extends ui.Control {
         this._style1.color = a;
         this._render();
     }
+/**
+ * @method textColor
+ * @public
+ */
 /**
  * textColor
  * Context: get textColor() {
@@ -22854,6 +28442,10 @@ ui.Switch = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textSize
+ * @public
+ */
+/**
  * textSize
  * Context: get textSize() {
  * @method textSize
@@ -22867,10 +28459,19 @@ ui.Switch = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `sizevariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSizeVariant(a) {
         this._props.size = a.toLowerCase();
         this._render();
     }
+/**
+ * @method getSizeVariant
+ * @public
+ */
 /**
  * Returns the current value of `sizevariant`.
  * @returns {any} Current value of `sizevariant`.
@@ -22882,6 +28483,10 @@ ui.Switch = class extends ui.Control {
         this._props.size = a.toLowerCase();
         this._render();
     }
+/**
+ * @method sizeVariant
+ * @public
+ */
 /**
  * sizeVariant
  * Context: get sizeVariant() {
@@ -22896,9 +28501,18 @@ ui.Switch = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `edge` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEdge(a) {
         a && ((this._props.edge = a.toLowerCase().trim()), this._render());
     }
+/**
+ * @method getEdge
+ * @public
+ */
 /**
  * Returns the current value of `edge`.
  * @returns {any} Current value of `edge`.
@@ -22909,6 +28523,10 @@ ui.Switch = class extends ui.Control {
     set edge(a) {
         a && ((this._props.edge = a.toLowerCase().trim()), this._render());
     }
+/**
+ * @method edge
+ * @public
+ */
 /**
  * edge
  * Context: get edge() {
@@ -22923,6 +28541,10 @@ ui.Switch = class extends ui.Control {
         this._render();
     }
 /**
+ * @method enable
+ * @public
+ */
+/**
  * enable
  * Context: get enable() {
  * @method enable
@@ -22932,6 +28554,10 @@ ui.Switch = class extends ui.Control {
         return !this._props.disabled;
     }
 /**
+ * @method isEnabled
+ * @public
+ */
+/**
  * isEnabled
  * Context: isEnabled() {
  * @method isEnabled
@@ -22940,6 +28566,10 @@ ui.Switch = class extends ui.Control {
     isEnabled() {
         return !this._props.disabled;
     }
+/**
+ * @method isEnabled
+ * @public
+ */
 /**
  * isEnabled
  * Context: get isEnabled() {
@@ -22953,6 +28583,10 @@ ui.Switch = class extends ui.Control {
         this._style1.marginLeft = a;
         this._render();
     }
+/**
+ * @method spaceBetween
+ * @public
+ */
 /**
  * spaceBetween
  * Context: get spaceBetween() {
@@ -22971,6 +28605,10 @@ ui.Switch = class extends ui.Control {
             : "start";
         this._render();
     }
+/**
+ * @method textPosition
+ * @public
+ */
 /**
  * textPosition
  * Context: get textPosition() {
@@ -22997,6 +28635,10 @@ ui.addSwitchGroup = function (a, b, c, d, e) {
     return new ui.SwitchGroup(a, b, c, d, e);
 };
 ui.SwitchGroup = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "SwitchGroup");
         this._list = [];
@@ -23229,9 +28871,19 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnChange(a) {
         this._change = a;
     }
+/**
+ * Sets the `value` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `value` value.
  * @param {any} value - New value to apply.
@@ -23247,10 +28899,19 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `valuebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setValueByIndex(a, b) {
         this._checked[a] = b;
         this._render();
     }
+/**
+ * @method getValue
+ * @public
+ */
 /**
  * Returns the current value of `value`.
  * @returns {any} Current value of `value`.
@@ -23261,12 +28922,20 @@ ui.SwitchGroup = class extends ui.Control {
         return this.getValueByIndex(b);
     }
 /**
+ * @method getValueByIndex
+ * @public
+ */
+/**
  * Returns the current value of `valuebyindex`.
  * @returns {any} Current value of `valuebyindex`.
  */
     getValueByIndex(a) {
         return this._checked[a];
     }
+/**
+ * @method clearSelections
+ * @public
+ */
 /**
  * clearSelections
  * Context: clearSelections() {
@@ -23282,9 +28951,18 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setList(a) {
         this.list = a;
     }
+/**
+ * @method getList
+ * @public
+ */
 /**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
@@ -23304,6 +28982,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -23312,6 +28994,11 @@ ui.SwitchGroup = class extends ui.Control {
     get list() {
         return this._list;
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -23333,6 +29020,11 @@ ui.SwitchGroup = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
@@ -23343,11 +29035,21 @@ ui.SwitchGroup = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByName(a) {
         this.removeItem(a);
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -23366,6 +29068,10 @@ ui.SwitchGroup = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     popItem() {
@@ -23373,6 +29079,10 @@ ui.SwitchGroup = class extends ui.Control {
         this.removeItemByIndex(this._list.length - 1);
         return a;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -23387,6 +29097,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -23400,9 +29114,18 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this.color = a;
     }
+/**
+ * @method getColor
+ * @public
+ */
 /**
  * Returns the current value of `color`.
  * @returns {any} Current value of `color`.
@@ -23415,6 +29138,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method disabled
+ * @public
+ */
+/**
  * disabled
  * Context: get disabled() {
  * @method disabled
@@ -23423,6 +29150,11 @@ ui.SwitchGroup = class extends ui.Control {
     get disabled() {
         return this._itemProps.props.every(a => !0 === a.disabled);
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -23441,10 +29173,19 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByIndex(a, b) {
         this._itemProps.props[a].disabled = !b;
         this._render();
     }
+/**
+ * @method getEnabled
+ * @public
+ */
 /**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
@@ -23454,6 +29195,10 @@ ui.SwitchGroup = class extends ui.Control {
         "string" === typeof a && (b = this._list.findIndex(c => c[0] == a));
         return this.getEnabledByIndex(b);
     }
+/**
+ * @method getEnabledByIndex
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyindex`.
  * @returns {any} Current value of `enabledbyindex`.
@@ -23479,6 +29224,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -23492,11 +29241,21 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColor(a, b) {
         let c = a;
         "string" === typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTextColorByIndex(c, b);
     }
+/**
+ * Sets the `textcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -23525,6 +29284,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textSize
+ * @public
+ */
+/**
  * textSize
  * Context: get textSize() {
  * @method textSize
@@ -23538,11 +29301,21 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `textsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -23564,6 +29337,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -23577,11 +29354,21 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextWeight(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTextWeightByIndex(c, b);
     }
+/**
+ * Sets the `textweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -23601,6 +29388,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textOffset
+ * @public
+ */
+/**
  * textOffset
  * Context: get textOffset() {
  * @method textOffset
@@ -23617,6 +29408,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -23630,11 +29425,21 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setIconSizeByIndex(c, b);
     }
+/**
+ * Sets the `iconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -23656,6 +29461,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -23669,11 +29478,21 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconColor(a, b) {
         let c = a;
         "string" === typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setIconColorByIndex(c, b);
     }
+/**
+ * Sets the `iconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -23691,6 +29510,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method label
+ * @public
+ */
+/**
  * label
  * Context: get label() {
  * @method label
@@ -23704,9 +29527,18 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `label` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setLabel(a) {
         this.label = a;
     }
+/**
+ * @method getLabel
+ * @public
+ */
 /**
  * Returns the current value of `label`.
  * @returns {any} Current value of `label`.
@@ -23722,6 +29554,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method labelColor
+ * @public
+ */
+/**
  * labelColor
  * Context: get labelColor() {
  * @method labelColor
@@ -23736,6 +29572,10 @@ ui.SwitchGroup = class extends ui.Control {
         :   delete this._labelProps.gstyles.fontSize;
         this._render();
     }
+/**
+ * @method labelSize
+ * @public
+ */
 /**
  * labelSize
  * Context: get labelSize() {
@@ -23754,6 +29594,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._render();
     }
 /**
+ * @method labelWeight
+ * @public
+ */
+/**
  * labelWeight
  * Context: get labelWeight() {
  * @method labelWeight
@@ -23766,6 +29610,10 @@ ui.SwitchGroup = class extends ui.Control {
         this._paperProps.gprops.variant = a ? "outlined" : "elevation";
         this._render();
     }
+/**
+ * @method outlined
+ * @public
+ */
 /**
  * outlined
  * Context: get outlined() {
@@ -23780,9 +29628,18 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `elevation` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setElevation(a) {
         this.elevation = a;
     }
+/**
+ * @method getElevation
+ * @public
+ */
 /**
  * Returns the current value of `elevation`.
  * @returns {any} Current value of `elevation`.
@@ -23790,6 +29647,10 @@ ui.SwitchGroup = class extends ui.Control {
     getElevation() {
         return this.elevation;
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * Sets the `itempadding` value.
  * @param {any} value - New value to apply.
@@ -23809,6 +29670,10 @@ ui.SwitchGroup = class extends ui.Control {
             this.setItemPadding(...a)
         :   this.setItemPadding(a, a, a, a);
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * itemPadding
  * Context: get itemPadding() {
@@ -23832,11 +29697,21 @@ ui.SwitchGroup = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itemcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemColor(a, b) {
         let c = a;
         "string" === typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setItemColorByIndex(c, b);
     }
+/**
+ * Sets the `itemcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itemcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -23862,6 +29737,10 @@ ui.addTable = function (a, b, c, d, e) {
     return new ui.Table(a, b, c, d, e);
 };
 ui.Table = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Table");
         this._list = [];
@@ -24465,6 +30344,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method title
+ * @public
+ */
+/**
  * title
  * Context: get title() {
  * @method title
@@ -24478,6 +30361,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method description
+ * @public
+ */
+/**
  * description
  * Context: get description() {
  * @method description
@@ -24486,6 +30373,10 @@ ui.Table = class extends ui.Control {
     get description() {
         return this._props.description;
     }
+/**
+ * @method header
+ * @public
+ */
 /**
  * header
  * Context: get header() {
@@ -24499,6 +30390,10 @@ ui.Table = class extends ui.Control {
         this._props.elevation = a;
         this._render();
     }
+/**
+ * @method elevation
+ * @public
+ */
 /**
  * elevation
  * Context: get elevation() {
@@ -24523,6 +30418,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method rowsPerPageOptions
+ * @public
+ */
+/**
  * rowsPerPageOptions
  * Context: get rowsPerPageOptions() {
  * @method rowsPerPageOptions
@@ -24535,6 +30434,10 @@ ui.Table = class extends ui.Control {
         this._props.rowsPerPageText = a;
         this._render();
     }
+/**
+ * @method rowsPerPageText
+ * @public
+ */
 /**
  * rowsPerPageText
  * Context: get rowsPerPageText() {
@@ -24549,6 +30452,10 @@ ui.Table = class extends ui.Control {
             ((this._props.selectable = a), this._render());
     }
 /**
+ * @method selectable
+ * @public
+ */
+/**
  * selectable
  * Context: get selectable() {
  * @method selectable
@@ -24561,6 +30468,10 @@ ui.Table = class extends ui.Control {
         this._props.longPressDelay = a;
         this._render();
     }
+/**
+ * @method longTouchDelay
+ * @public
+ */
 /**
  * longTouchDelay
  * Context: get longTouchDelay() {
@@ -24575,10 +30486,20 @@ ui.Table = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `ontouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnTouch(a) {
         this._div.classList.add("uiTable-touchable");
         this._touch = a;
     }
+/**
+ * Sets the `onlongtouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onlongtouch` value.
  * @param {any} value - New value to apply.
@@ -24593,9 +30514,19 @@ ui.Table = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onselect` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnSelect(a) {
         this._onSelect = a;
     }
+/**
+ * Sets the `ondeselect` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `ondeselect` value.
  * @param {any} value - New value to apply.
@@ -24609,9 +30540,19 @@ ui.Table = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onselectall` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnSelectAll(a) {
         this._onSelectAll = a;
     }
+/**
+ * Sets the `ondeselectall` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `ondeselectall` value.
  * @param {any} value - New value to apply.
@@ -24625,6 +30566,11 @@ ui.Table = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onready` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnReady(a) {
         this._onReady = a;
     }
@@ -24633,9 +30579,18 @@ ui.Table = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onsort` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnSort(a) {
         this._onSort = a;
     }
+/**
+ * @method selectRowByIndex
+ * @public
+ */
 /**
  * selectRowByIndex
  * Context: selectRowByIndex(a) {
@@ -24646,6 +30601,10 @@ ui.Table = class extends ui.Control {
         this._selected[a] = !0;
         this._render();
     }
+/**
+ * @method selectRowByValue
+ * @public
+ */
 /**
  * selectRowByValue
  * Context: selectRowByValue(a, b) {
@@ -24667,6 +30626,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -24676,6 +30639,10 @@ ui.Table = class extends ui.Control {
         return this._list.map(a => a.slice(1));
     }
 /**
+ * @method getSelectedRows
+ * @public
+ */
+/**
  * Returns the current value of `selectedrows`.
  * @returns {any} Current value of `selectedrows`.
  */
@@ -24684,6 +30651,10 @@ ui.Table = class extends ui.Control {
             .filter((a, b) => this._selected[b])
             .map(a => a.slice(1));
     }
+/**
+ * @method getSelectedIndexes
+ * @public
+ */
 /**
  * Returns the current value of `selectedindexes`.
  * @returns {any} Current value of `selectedindexes`.
@@ -24702,6 +30673,10 @@ ui.Table = class extends ui.Control {
             ((this._props.page = a), this._render());
     }
 /**
+ * @method page
+ * @public
+ */
+/**
  * page
  * Context: get page() {
  * @method page
@@ -24710,6 +30685,10 @@ ui.Table = class extends ui.Control {
     get page() {
         return this._props.page;
     }
+/**
+ * @method totalPages
+ * @public
+ */
 /**
  * totalPages
  * Context: get totalPages() {
@@ -24720,6 +30699,10 @@ ui.Table = class extends ui.Control {
         return this._props.totalPages;
     }
 /**
+ * @method nextPage
+ * @public
+ */
+/**
  * nextPage
  * Context: nextPage() {
  * @method nextPage
@@ -24728,6 +30711,10 @@ ui.Table = class extends ui.Control {
     nextPage() {
         this.page = this._props.page + 1;
     }
+/**
+ * @method previousPage
+ * @public
+ */
 /**
  * previousPage
  * Context: previousPage() {
@@ -24738,12 +30725,20 @@ ui.Table = class extends ui.Control {
         this.page = this._props.page - 1;
     }
 /**
+ * @method getCurrentPageRows
+ * @public
+ */
+/**
  * Returns the current value of `currentpagerows`.
  * @returns {any} Current value of `currentpagerows`.
  */
     getCurrentPageRows() {
         return this._currList.map(a => a.slice(1));
     }
+/**
+ * @method getCurrentPageData
+ * @public
+ */
 /**
  * Returns the current value of `currentpagedata`.
  * @returns {any} Current value of `currentpagedata`.
@@ -24765,10 +30760,19 @@ ui.Table = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `rowbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setRowByIndex(a, b) {
         this._list[a] = [a, ...b];
         this._render();
     }
+/**
+ * @method addRow
+ * @public
+ */
 /**
  * addRow
  * Context: addRow(a, b) {
@@ -24801,6 +30805,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method popRow
+ * @public
+ */
+/**
  * popRow
  * Context: popRow() {
  * @method popRow
@@ -24813,6 +30821,10 @@ ui.Table = class extends ui.Control {
         return a;
     }
 /**
+ * @method shiftRow
+ * @public
+ */
+/**
  * shiftRow
  * Context: shiftRow() {
  * @method shiftRow
@@ -24824,6 +30836,10 @@ ui.Table = class extends ui.Control {
         this._render();
         return a;
     }
+/**
+ * @method removeRowByIndex
+ * @public
+ */
 /**
  * removeRowByIndex
  * Context: removeRowByIndex(a) {
@@ -24840,10 +30856,19 @@ ui.Table = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `sortable` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSortable(a, b) {
         this._sortable[a] = b;
         this._render();
     }
+/**
+ * @method getSortable
+ * @public
+ */
 /**
  * Returns the current value of `sortable`.
  * @returns {any} Current value of `sortable`.
@@ -24851,6 +30876,11 @@ ui.Table = class extends ui.Control {
     getSortable(a) {
         return this._sortable[a];
     }
+/**
+ * Sets the `sortablerange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `sortablerange` value.
  * @param {any} value - New value to apply.
@@ -24867,6 +30897,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method headerAlignment
+ * @public
+ */
+/**
  * headerAlignment
  * Context: get headerAlignment() {
  * @method headerAlignment
@@ -24875,6 +30909,11 @@ ui.Table = class extends ui.Control {
     get headerAlignment() {
         return this._headerProps.gprops.align || "center";
     }
+/**
+ * Sets the `headeralignment` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `headeralignment` value.
  * @param {any} value - New value to apply.
@@ -24893,6 +30932,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method headerColor
+ * @public
+ */
+/**
  * headerColor
  * Context: get headerColor() {
  * @method headerColor
@@ -24901,6 +30944,11 @@ ui.Table = class extends ui.Control {
     get headerColor() {
         return this._headerProps.gstyles.backgroundColor || "";
     }
+/**
+ * Sets the `headercolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `headercolor` value.
  * @param {any} value - New value to apply.
@@ -24923,6 +30971,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method headerTextColor
+ * @public
+ */
+/**
  * headerTextColor
  * Context: get headerTextColor() {
  * @method headerTextColor
@@ -24931,6 +30983,11 @@ ui.Table = class extends ui.Control {
     get headerTextColor() {
         return this._headerTextColor;
     }
+/**
+ * Sets the `headertextcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `headertextcolor` value.
  * @param {any} value - New value to apply.
@@ -24952,6 +31009,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method headerTextSize
+ * @public
+ */
+/**
  * headerTextSize
  * Context: get headerTextSize() {
  * @method headerTextSize
@@ -24960,6 +31021,11 @@ ui.Table = class extends ui.Control {
     get headerTextSize() {
         return this._headerTextSize;
     }
+/**
+ * Sets the `headertextsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `headertextsize` value.
  * @param {any} value - New value to apply.
@@ -24982,6 +31048,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method headerTextWeight
+ * @public
+ */
+/**
  * headerTextWeight
  * Context: get headerTextWeight() {
  * @method headerTextWeight
@@ -24990,6 +31060,11 @@ ui.Table = class extends ui.Control {
     get headerTextWeight() {
         return this._headerTextWeight;
     }
+/**
+ * Sets the `headertextweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `headertextweight` value.
  * @param {any} value - New value to apply.
@@ -25010,6 +31085,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method columnAlignment
+ * @public
+ */
+/**
  * columnAlignment
  * Context: get columnAlignment() {
  * @method columnAlignment
@@ -25018,6 +31097,11 @@ ui.Table = class extends ui.Control {
     get columnAlignment() {
         return this._cellProps.gprops.align || "center";
     }
+/**
+ * Sets the `columnalignment` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `columnalignment` value.
  * @param {any} value - New value to apply.
@@ -25038,11 +31122,21 @@ ui.Table = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `cellalignment` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCellAlignment(a, b, c = "center") {
         a = this._getCellCoords(a, b);
         this._cellProps.props[a.row][a.col].align = c.toLowerCase();
         this._render();
     }
+/**
+ * Sets the `cellrowspan` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cellrowspan` value.
  * @param {any} value - New value to apply.
@@ -25054,6 +31148,11 @@ ui.Table = class extends ui.Control {
             (this._cellProps.props[a.row][a.col].rowSpan = c),
             this._render());
     }
+/**
+ * Sets the `cellcolumnspan` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cellcolumnspan` value.
  * @param {any} value - New value to apply.
@@ -25076,6 +31175,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method cellColor
+ * @public
+ */
+/**
  * cellColor
  * Context: get cellColor() {
  * @method cellColor
@@ -25084,6 +31187,11 @@ ui.Table = class extends ui.Control {
     get cellColor() {
         return this._cellColor;
     }
+/**
+ * Sets the `cellcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cellcolor` value.
  * @param {any} value - New value to apply.
@@ -25109,6 +31217,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method cellTextColor
+ * @public
+ */
+/**
  * cellTextColor
  * Context: get cellTextColor() {
  * @method cellTextColor
@@ -25117,6 +31229,11 @@ ui.Table = class extends ui.Control {
     get cellTextColor() {
         return this._cellTextColor;
     }
+/**
+ * Sets the `celltextcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `celltextcolor` value.
  * @param {any} value - New value to apply.
@@ -25138,6 +31255,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method cellTextSize
+ * @public
+ */
+/**
  * cellTextSize
  * Context: get cellTextSize() {
  * @method cellTextSize
@@ -25146,6 +31267,11 @@ ui.Table = class extends ui.Control {
     get cellTextSize() {
         return this._cellTextSize;
     }
+/**
+ * Sets the `celltextsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `celltextsize` value.
  * @param {any} value - New value to apply.
@@ -25170,6 +31296,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method cellTextWeight
+ * @public
+ */
+/**
  * cellTextWeight
  * Context: get cellTextWeight() {
  * @method cellTextWeight
@@ -25178,6 +31308,11 @@ ui.Table = class extends ui.Control {
     get cellTextWeight() {
         return this._cellTextWeight;
     }
+/**
+ * Sets the `celltextweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `celltextweight` value.
  * @param {any} value - New value to apply.
@@ -25197,6 +31332,10 @@ ui.Table = class extends ui.Control {
         this._render();
     }
 /**
+ * @method columnNames
+ * @public
+ */
+/**
  * columnNames
  * Context: get columnNames() {
  * @method columnNames
@@ -25213,6 +31352,10 @@ ui.Table = class extends ui.Control {
         this._props.orderBy && (this._getCurrentList(), this._render());
     }
 /**
+ * @method order
+ * @public
+ */
+/**
  * order
  * Context: get order() {
  * @method order
@@ -25226,6 +31369,10 @@ ui.Table = class extends ui.Control {
             ((this._props.orderBy = a),
             this._props.order && (this._getCurrentList(), this._render()));
     }
+/**
+ * @method orderBy
+ * @public
+ */
 /**
  * orderBy
  * Context: get orderBy() {
@@ -25256,6 +31403,11 @@ ui.Table = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `border` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setBorder(a, b, c, d, e, f) {
         e && (this._style.borderColor = e);
         f && (this._style.borderStyle = f.toLowerCase());
@@ -25266,6 +31418,10 @@ ui.Table = class extends ui.Control {
             (this._style.borderBottomWidth = d + "px");
         this._render();
     }
+/**
+ * @method clear
+ * @public
+ */
 /**
  * clear
  * Context: clear() {
@@ -25288,6 +31444,10 @@ ui.addTabs = function (a, b, c, d, e) {
     return new ui.Tabs(a, b, c, d, e);
 };
 ui.Tabs = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Tabs");
         this._names = [];
@@ -25643,9 +31803,19 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnChange(a) {
         this._change = a;
     }
+/**
+ * Sets the `tabs` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `tabs` value.
  * @param {any} value - New value to apply.
@@ -25657,6 +31827,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method getTabs
+ * @public
+ */
+/**
  * Returns the current value of `tabs`.
  * @returns {any} Current value of `tabs`.
  */
@@ -25667,6 +31841,10 @@ ui.Tabs = class extends ui.Control {
         this.setTabs(a);
     }
 /**
+ * @method tabs
+ * @public
+ */
+/**
  * tabs
  * Context: get tabs() {
  * @method tabs
@@ -25675,6 +31853,10 @@ ui.Tabs = class extends ui.Control {
     get tabs() {
         return this._names;
     }
+/**
+ * @method addTab
+ * @public
+ */
 /**
  * addTab
  * Context: addTab(a, b, c) {
@@ -25700,11 +31882,20 @@ ui.Tabs = class extends ui.Control {
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
  * @returns {void}
  */
     addItem(a, b, c) {
         this.addTab(a, b, c);
     }
+/**
+ * @method removeTab
+ * @public
+ */
 /**
  * removeTab
  * Context: removeTab(a) {
@@ -25716,6 +31907,10 @@ ui.Tabs = class extends ui.Control {
         "string" == typeof a && (b = this._names.findIndex(c => c[0] == a));
         this.removeTabByIndex(b);
     }
+/**
+ * @method removeTabByIndex
+ * @public
+ */
 /**
  * removeTabByIndex
  * Context: removeTabByIndex(a) {
@@ -25738,11 +31933,20 @@ ui.Tabs = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByIndex(a) {
         this.removeTabByIndex(a);
     }
+/**
+ * @method removeTabByName
+ * @public
+ */
 /**
  * removeTabByName
  * Context: removeTabByName(a) {
@@ -25755,11 +31959,20 @@ ui.Tabs = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItemByName(a) {
         this.removeTab(a);
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -25769,6 +31982,10 @@ ui.Tabs = class extends ui.Control {
         this.removeTabByIndex(0);
         return a;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -25784,11 +32001,21 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `item` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItem(a, b, c) {
         let d = a;
         "string" == typeof a && (d = this._names.findIndex(e => e[0] == a));
         this.setItemByIndex(d, b, c);
     }
+/**
+ * Sets the `itembyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itembyindex` value.
  * @param {any} value - New value to apply.
@@ -25803,12 +32030,22 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setText(a, b) {
         let c = a;
         "string" == typeof a && (c = this._names.findIndex(d => d[0] == a));
         this._names[c][0] = b;
         this._render();
     }
+/**
+ * Sets the `titletext` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `titletext` value.
  * @param {any} value - New value to apply.
@@ -25827,6 +32064,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -25840,11 +32081,21 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._names.findIndex(d => d[0] == a));
         this.setTextColorByIndex(c, b);
     }
+/**
+ * Sets the `textcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -25865,6 +32116,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textSize
+ * @public
+ */
+/**
  * textSize
  * Context: get textSize() {
  * @method textSize
@@ -25878,11 +32133,21 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextSize(a, b) {
         let c = a;
         "string" == typeof a && (c = this._names.findIndex(d => d[0] == a));
         this.setTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `textsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -25904,6 +32169,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -25912,6 +32181,11 @@ ui.Tabs = class extends ui.Control {
     get textWeight() {
         return this._textWeight;
     }
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textweight` value.
  * @param {any} value - New value to apply.
@@ -25927,6 +32201,11 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextWeightByIndex(a, b) {
         b ?
             ((b = b.toLowerCase()),
@@ -25934,6 +32213,11 @@ ui.Tabs = class extends ui.Control {
         :   delete this._textProps.styles[a].fontWeight;
         this._render();
     }
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `icon` value.
  * @param {any} value - New value to apply.
@@ -25955,6 +32239,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconColor
+ * @public
+ */
+/**
  * iconColor
  * Context: get iconColor() {
  * @method iconColor
@@ -25968,11 +32256,21 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._names.findIndex(d => d[0] == a));
         this.setIconColorByIndex(c, b);
     }
+/**
+ * Sets the `iconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -25993,6 +32291,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method iconSize
+ * @public
+ */
+/**
  * iconSize
  * Context: get iconSize() {
  * @method iconSize
@@ -26001,6 +32303,11 @@ ui.Tabs = class extends ui.Control {
     get iconSize() {
         return this._iconProps.gstyles.fontSize;
     }
+/**
+ * Sets the `iconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconsize` value.
  * @param {any} value - New value to apply.
@@ -26016,12 +32323,21 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconSizeByIndex(a, b) {
         b ?
             (this._iconProps.styles[a].fontSize = b)
         :   delete this._iconProps.styles[a].fontSize;
         this._render();
     }
+/**
+ * @method getLayout
+ * @public
+ */
 /**
  * Returns the current value of `layout`.
  * @returns {any} Current value of `layout`.
@@ -26032,12 +32348,20 @@ ui.Tabs = class extends ui.Control {
         return this.getLayoutByIndex(b);
     }
 /**
+ * @method getLayoutByIndex
+ * @public
+ */
+/**
  * Returns the current value of `layoutbyindex`.
  * @returns {any} Current value of `layoutbyindex`.
  */
     getLayoutByIndex(a) {
         return this._layouts[a];
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * showTab
  * Context: showTab(a) {
@@ -26050,6 +32374,10 @@ ui.Tabs = class extends ui.Control {
         this.showTabByIndex(b);
     }
 /**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
+/**
  * showTabByIndex
  * Context: showTabByIndex(a) {
  * @method showTabByIndex
@@ -26058,6 +32386,11 @@ ui.Tabs = class extends ui.Control {
     showTabByIndex(a) {
         0 > a || ((this._value = a), this._render());
     }
+/**
+ * Sets the `enabled` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `enabled` value.
  * @param {any} value - New value to apply.
@@ -26076,10 +32409,19 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByIndex(a, b) {
         this._tabProps.props[a].disabled = !b;
         this._render();
     }
+/**
+ * @method getEnabled
+ * @public
+ */
 /**
  * Returns the current value of `enabled`.
  * @returns {any} Current value of `enabled`.
@@ -26089,6 +32431,10 @@ ui.Tabs = class extends ui.Control {
         "string" == typeof a && (b = this._names.findIndex(c => c[0] == a));
         this.setEnabledByIndex(b, enabled);
     }
+/**
+ * @method getEnabledByIndex
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyindex`.
  * @returns {any} Current value of `enabledbyindex`.
@@ -26101,9 +32447,18 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `enabledbyname` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEnabledByName(a, b) {
         this.setEnabled(a, b);
     }
+/**
+ * @method getEnabledByName
+ * @public
+ */
 /**
  * Returns the current value of `enabledbyname`.
  * @returns {any} Current value of `enabledbyname`.
@@ -26117,6 +32472,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method disabled
+ * @public
+ */
+/**
  * disabled
  * Context: get disabled() {
  * @method disabled
@@ -26126,6 +32485,10 @@ ui.Tabs = class extends ui.Control {
         let a = this._tabProps.gprops.disabled;
         return this._tabProps.props.every(b => 1 == b.disabled) || a;
     }
+/**
+ * @method isEnabled
+ * @public
+ */
 /**
  * isEnabled
  * Context: isEnabled(a) {
@@ -26145,6 +32508,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method color
+ * @public
+ */
+/**
  * color
  * Context: get color() {
  * @method color
@@ -26158,9 +32525,18 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this.color = a;
     }
+/**
+ * @method getColor
+ * @public
+ */
 /**
  * Returns the current value of `color`.
  * @returns {any} Current value of `color`.
@@ -26171,6 +32547,10 @@ ui.Tabs = class extends ui.Control {
     set tabColor(a) {
         this.color = a;
     }
+/**
+ * @method tabColor
+ * @public
+ */
 /**
  * tabColor
  * Context: get tabColor() {
@@ -26189,6 +32569,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method backColor
+ * @public
+ */
+/**
  * backColor
  * Context: get backColor() {
  * @method backColor
@@ -26205,6 +32589,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method variant
+ * @public
+ */
+/**
  * variant
  * Context: get variant() {
  * @method variant
@@ -26218,9 +32606,18 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `variant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setVariant(a) {
         this.variant = a;
     }
+/**
+ * @method getVariant
+ * @public
+ */
 /**
  * Returns the current value of `variant`.
  * @returns {any} Current value of `variant`.
@@ -26233,6 +32630,10 @@ ui.Tabs = class extends ui.Control {
         this._initStyle();
         this._render();
     }
+/**
+ * @method orientation
+ * @public
+ */
 /**
  * orientation
  * Context: get orientation() {
@@ -26247,9 +32648,18 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `orientation` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOrientation(a) {
         this.orientation = a;
     }
+/**
+ * @method getOrientation
+ * @public
+ */
 /**
  * Returns the current value of `orientation`.
  * @returns {any} Current value of `orientation`.
@@ -26261,6 +32671,10 @@ ui.Tabs = class extends ui.Control {
         this._props.centered = a;
         this._render();
     }
+/**
+ * @method centered
+ * @public
+ */
 /**
  * centered
  * Context: get centered() {
@@ -26275,9 +32689,18 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `centered` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setCentered(a) {
         this.centered = a;
     }
+/**
+ * @method isCentered
+ * @public
+ */
 /**
  * isCentered
  * Context: isCentered() {
@@ -26287,6 +32710,10 @@ ui.Tabs = class extends ui.Control {
     isCentered() {
         return this._props.centered;
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * showScrollButton
  * Context: showScrollButton(a) {
@@ -26302,6 +32729,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method scrollButtonMode
+ * @public
+ */
+/**
  * scrollButtonMode
  * Context: get scrollButtonMode() {
  * @method scrollButtonMode
@@ -26310,6 +32741,10 @@ ui.Tabs = class extends ui.Control {
     get scrollButtonMode() {
         return this._props.scrollButtons;
     }
+/**
+ * @method getLayoutIndex
+ * @public
+ */
 /**
  * Returns the current value of `layoutindex`.
  * @returns {any} Current value of `layoutindex`.
@@ -26333,6 +32768,10 @@ ui.Tabs = class extends ui.Control {
             ((this._paperProps.gprops.elevation = a), this._render());
     }
 /**
+ * @method elevation
+ * @public
+ */
+/**
  * elevation
  * Context: get elevation() {
  * @method elevation
@@ -26341,6 +32780,11 @@ ui.Tabs = class extends ui.Control {
     get elevation() {
         return this._paperProps.gprops.elevation;
     }
+/**
+ * Sets the `cornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `cornerradius` value.
  * @param {any} value - New value to apply.
@@ -26359,9 +32803,18 @@ ui.Tabs = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `indicatorcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIndicatorColor(a) {
         this.indicatorColor = a;
     }
+/**
+ * @method getIndicatorColor
+ * @public
+ */
 /**
  * Returns the current value of `indicatorcolor`.
  * @returns {any} Current value of `indicatorcolor`.
@@ -26369,6 +32822,11 @@ ui.Tabs = class extends ui.Control {
     getIndicatorColor() {
         return this.indicatorColor;
     }
+/**
+ * Sets the `indicatorstyle` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `indicatorstyle` value.
  * @param {any} value - New value to apply.
@@ -26384,6 +32842,10 @@ ui.Tabs = class extends ui.Control {
         this._render();
     }
 /**
+ * @method getIndicatorStyle
+ * @public
+ */
+/**
  * Returns the current value of `indicatorstyle`.
  * @returns {any} Current value of `indicatorstyle`.
  */
@@ -26394,6 +32856,10 @@ ui.Tabs = class extends ui.Control {
         this._indicator.width = a;
         this._render();
     }
+/**
+ * @method indicatorWidth
+ * @public
+ */
 /**
  * indicatorWidth
  * Context: get indicatorWidth() {
@@ -26411,6 +32877,10 @@ ui.Tabs = class extends ui.Control {
         :   (b.style.height = a + "px");
     }
 /**
+ * @method indicatorThickness
+ * @public
+ */
+/**
  * indicatorThickness
  * Context: get indicatorThickness() {
  * @method indicatorThickness
@@ -26424,6 +32894,10 @@ ui.Tabs = class extends ui.Control {
         this._div.querySelector(".MuiTabs-indicator").style.borderRadius =
             this._indicator.radius;
     }
+/**
+ * @method indicatorRadius
+ * @public
+ */
 /**
  * indicatorRadius
  * Context: get indicatorRadius() {
@@ -26448,6 +32922,10 @@ ui.Tabs = class extends ui.Control {
         this._div.querySelector(".MuiTabs-indicator").style.backgroundColor = a;
     }
 /**
+ * @method indicatorColor
+ * @public
+ */
+/**
  * indicatorColor
  * Context: get indicatorColor() {
  * @method indicatorColor
@@ -26465,6 +32943,10 @@ ui.Tabs = class extends ui.Control {
         }
     }
 /**
+ * @method alignTitle
+ * @public
+ */
+/**
  * alignTitle
  * Context: get alignTitle() {
  * @method alignTitle
@@ -26473,6 +32955,10 @@ ui.Tabs = class extends ui.Control {
     get alignTitle() {
         return this._alignTitle;
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * Sets the `tabpadding` value.
  * @param {any} value - New value to apply.
@@ -26499,6 +32985,10 @@ ui.Tabs = class extends ui.Control {
         :   this.setTabPadding(a, a, a, a);
     }
 /**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
+/**
  * tabPadding
  * Context: get tabPadding() {
  * @method tabPadding
@@ -26517,6 +33007,10 @@ ui.Tabs = class extends ui.Control {
             b.style.padding = "0px 12px";
         });
     }
+/**
+ * @method tabHeight
+ * @public
+ */
 /**
  * tabHeight
  * Context: get tabHeight() {
@@ -26540,6 +33034,10 @@ ui.addText = function (a, b, c, d, e) {
     return new ui.Text(a, b, c, d, e);
 };
 ui.Text = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Text");
         this._text = b;
@@ -26677,6 +33175,11 @@ ui.Text = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `ontouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnTouch(a) {
         this._touch = a;
         platform.ios || platform.android ?
@@ -26684,6 +33187,11 @@ ui.Text = class extends ui.Control {
         :   (this._div.onclick = this._onTouch.bind(this));
         this._div.classList.add("uiControlTouchable");
     }
+/**
+ * Sets the `onlongtouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onlongtouch` value.
  * @param {any} value - New value to apply.
@@ -26706,6 +33214,10 @@ ui.Text = class extends ui.Control {
         this._render();
     }
 /**
+ * @method text
+ * @public
+ */
+/**
  * text
  * Context: get text() {
  * @method text
@@ -26719,10 +33231,19 @@ ui.Text = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setText(a) {
         this._text = a;
         this._render();
     }
+/**
+ * @method getText
+ * @public
+ */
 /**
  * Returns the current value of `text`.
  * @returns {any} Current value of `text`.
@@ -26734,6 +33255,10 @@ ui.Text = class extends ui.Control {
         this._props.variant = a;
         this._render();
     }
+/**
+ * @method variant
+ * @public
+ */
 /**
  * variant
  * Context: get variant() {
@@ -26748,10 +33273,19 @@ ui.Text = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `variant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setVariant(a) {
         this._props.variant = a;
         this._render();
     }
+/**
+ * @method getVariant
+ * @public
+ */
 /**
  * Returns the current value of `variant`.
  * @returns {any} Current value of `variant`.
@@ -26763,6 +33297,10 @@ ui.Text = class extends ui.Control {
         this._props.color = a ? a.toLowerCase() : "default";
         this._render();
     }
+/**
+ * @method color
+ * @public
+ */
 /**
  * color
  * Context: get color() {
@@ -26780,6 +33318,10 @@ ui.Text = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -26794,6 +33336,10 @@ ui.Text = class extends ui.Control {
         this._render();
     }
 /**
+ * @method html
+ * @public
+ */
+/**
  * html
  * Context: get html() {
  * @method html
@@ -26807,11 +33353,20 @@ ui.Text = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `html` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setHtml(a) {
         this.text = a;
         this._options = this._options.replace("icon", "") + ",html";
         this._render();
     }
+/**
+ * @method getHtml
+ * @public
+ */
 /**
  * Returns the current value of `html`.
  * @returns {any} Current value of `html`.
@@ -26824,6 +33379,10 @@ ui.Text = class extends ui.Control {
             ((this._style.textOverflow = a.toLowerCase()), this._render());
     }
 /**
+ * @method ellipsize
+ * @public
+ */
+/**
  * ellipsize
  * Context: get ellipsize() {
  * @method ellipsize
@@ -26832,6 +33391,11 @@ ui.Text = class extends ui.Control {
     get ellipsize() {
         return this._style.textOverflow || null;
     }
+/**
+ * Sets the `textshadow` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textshadow` value.
  * @param {any} value - New value to apply.
@@ -26850,6 +33414,11 @@ ui.Text = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `fontweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setFontWeight(a) {
         this._style.fontWeight = a;
         this._render();
@@ -26861,6 +33430,10 @@ ui.Text = class extends ui.Control {
         this._textWeight = a;
         this._render();
     }
+/**
+ * @method textWeight
+ * @public
+ */
 /**
  * textWeight
  * Context: get textWeight() {
@@ -26875,6 +33448,10 @@ ui.Text = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textSize
+ * @public
+ */
+/**
  * textSize
  * Context: get textSize() {
  * @method textSize
@@ -26887,6 +33464,10 @@ ui.Text = class extends ui.Control {
         this._style.fontStyle = a.toLowerCase();
         this._render();
     }
+/**
+ * @method textStyle
+ * @public
+ */
 /**
  * textStyle
  * Context: get textStyle() {
@@ -26915,6 +33496,10 @@ ui.Text = class extends ui.Control {
         this._render();
     }
 /**
+ * @method alignment
+ * @public
+ */
+/**
  * alignment
  * Context: get alignment() {
  * @method alignment
@@ -26938,6 +33523,10 @@ ui.Text = class extends ui.Control {
         this._div.style.alignItems = a;
     }
 /**
+ * @method verticalAlignment
+ * @public
+ */
+/**
  * verticalAlignment
  * Context: get verticalAlignment() {
  * @method verticalAlignment
@@ -26951,6 +33540,10 @@ ui.Text = class extends ui.Control {
         this._style.fontWeight = _weight(this._textWeight);
         this._render();
     }
+/**
+ * @method bold
+ * @public
+ */
 /**
  * bold
  * Context: get bold() {
@@ -26966,6 +33559,10 @@ ui.Text = class extends ui.Control {
         :   "italic" == this._style.fontStyle && (this._style.fontStyle = null);
         this._render();
     }
+/**
+ * @method italic
+ * @public
+ */
 /**
  * italic
  * Context: get italic() {
@@ -26983,6 +33580,10 @@ ui.Text = class extends ui.Control {
         this._render();
     }
 /**
+ * @method underline
+ * @public
+ */
+/**
  * underline
  * Context: get underline() {
  * @method underline
@@ -26995,6 +33596,10 @@ ui.Text = class extends ui.Control {
         this._props.href = a;
         this._render();
     }
+/**
+ * @method url
+ * @public
+ */
 /**
  * url
  * Context: get url() {
@@ -27017,6 +33622,10 @@ ui.addTextField = function (a, b, c, d, e) {
     return new ui.TextField(a, b, c, d, e);
 };
 ui.TextField = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "TextField");
         this._startAdorn = {};
@@ -27225,9 +33834,19 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onenter` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnEnter(a) {
         this._enter = a;
     }
+/**
+ * Sets the `onsubmit` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onsubmit` value.
  * @param {any} value - New value to apply.
@@ -27241,6 +33860,11 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onchange` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnChange(a) {
         this._change = a;
     }
@@ -27248,6 +33872,10 @@ ui.TextField = class extends ui.Control {
         this._props.value = a;
         this._render();
     }
+/**
+ * @method text
+ * @public
+ */
 /**
  * text
  * Context: get text() {
@@ -27262,9 +33890,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `text` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setText(a) {
         this.text = a;
     }
+/**
+ * @method getText
+ * @public
+ */
 /**
  * Returns the current value of `text`.
  * @returns {any} Current value of `text`.
@@ -27281,6 +33918,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textColor
+ * @public
+ */
+/**
  * textColor
  * Context: get textColor() {
  * @method textColor
@@ -27294,9 +33935,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColor(a) {
         this.textColor = a;
     }
+/**
+ * @method getTextColor
+ * @public
+ */
 /**
  * Returns the current value of `textcolor`.
  * @returns {any} Current value of `textcolor`.
@@ -27310,6 +33960,10 @@ ui.TextField = class extends ui.Control {
         :   delete this._inputProps.gstyles.fontSize;
         this._render();
     }
+/**
+ * @method textSize
+ * @public
+ */
 /**
  * textSize
  * Context: get textSize() {
@@ -27328,6 +33982,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -27340,6 +33998,10 @@ ui.TextField = class extends ui.Control {
         this._props.label = a;
         this._render();
     }
+/**
+ * @method label
+ * @public
+ */
 /**
  * label
  * Context: get label() {
@@ -27354,9 +34016,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `label` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setLabel(a) {
         this.label = a;
     }
+/**
+ * @method getLabel
+ * @public
+ */
 /**
  * Returns the current value of `label`.
  * @returns {any} Current value of `label`.
@@ -27378,6 +34049,10 @@ ui.TextField = class extends ui.Control {
         this._labelColor = a;
     }
 /**
+ * @method labelColor
+ * @public
+ */
+/**
  * labelColor
  * Context: get labelColor() {
  * @method labelColor
@@ -27386,6 +34061,11 @@ ui.TextField = class extends ui.Control {
     get labelColor() {
         return this._labelColor || this._props.color;
     }
+/**
+ * Sets the `labelcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `labelcolor` value.
  * @param {any} value - New value to apply.
@@ -27400,6 +34080,10 @@ ui.TextField = class extends ui.Control {
         :   delete this._labelProps.gstyles.fontSize;
         this._render();
     }
+/**
+ * @method labelSize
+ * @public
+ */
 /**
  * labelSize
  * Context: get labelSize() {
@@ -27418,6 +34102,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method labelWeight
+ * @public
+ */
+/**
  * labelWeight
  * Context: get labelWeight() {
  * @method labelWeight
@@ -27430,6 +34118,10 @@ ui.TextField = class extends ui.Control {
         this._props.placeholder = a;
         this._render();
     }
+/**
+ * @method placeholder
+ * @public
+ */
 /**
  * placeholder
  * Context: get placeholder() {
@@ -27444,9 +34136,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `placeholder` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setPlaceholder(a) {
         this.placeholder = a;
     }
+/**
+ * @method getPlaceholder
+ * @public
+ */
 /**
  * Returns the current value of `placeholder`.
  * @returns {any} Current value of `placeholder`.
@@ -27459,6 +34160,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method required
+ * @public
+ */
+/**
  * required
  * Context: get required() {
  * @method required
@@ -27467,6 +34172,10 @@ ui.TextField = class extends ui.Control {
     get required() {
         return this._props.required;
     }
+/**
+ * @method isRequired
+ * @public
+ */
 /**
  * isRequired
  * Context: isRequired(a) {
@@ -27481,6 +34190,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method autoFocus
+ * @public
+ */
+/**
  * autoFocus
  * Context: get autoFocus() {
  * @method autoFocus
@@ -27494,9 +34207,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `autofocus` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setAutoFocus(a) {
         this.autoFocus = a;
     }
+/**
+ * @method focus
+ * @public
+ */
 /**
  * focus
  * Context: focus() {
@@ -27515,6 +34237,11 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onfocus` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnFocus(a) {
         this._onFocus = a;
     }
@@ -27522,6 +34249,10 @@ ui.TextField = class extends ui.Control {
         this._props.placeholder = a;
         this._render();
     }
+/**
+ * @method hint
+ * @public
+ */
 /**
  * hint
  * Context: get hint() {
@@ -27536,9 +34267,19 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `hint` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setHint(a) {
         this.hint = a;
     }
+/**
+ * Sets the `rows` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `rows` value.
  * @param {any} value - New value to apply.
@@ -27554,6 +34295,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method minRows
+ * @public
+ */
+/**
  * minRows
  * Context: get minRows() {
  * @method minRows
@@ -27566,6 +34311,10 @@ ui.TextField = class extends ui.Control {
         this._props.rowsMax = a;
         this._render();
     }
+/**
+ * @method maxRows
+ * @public
+ */
 /**
  * maxRows
  * Context: get maxRows() {
@@ -27580,6 +34329,11 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `startadornment` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setStartAdornment(a, b) {
         this._startAdorn = { text: a, type: b ? b.toLowerCase() : "" };
         this._render();
@@ -27589,9 +34343,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `startadornmentontouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setStartAdornmentOnTouch(a) {
         this._startAdornCb = a;
     }
+/**
+ * @method getStartAdornment
+ * @public
+ */
 /**
  * Returns the current value of `startadornment`.
  * @returns {any} Current value of `startadornment`.
@@ -27599,6 +34362,10 @@ ui.TextField = class extends ui.Control {
     getStartAdornment() {
         return this._startAdorn.text;
     }
+/**
+ * @method startAdornment
+ * @public
+ */
 /**
  * startAdornment
  * Context: get startAdornment() {
@@ -27613,6 +34380,11 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `endadornment` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEndAdornment(a, b) {
         this._endAdorn = { text: a, type: b ? b.toLowerCase() : "" };
         this._render();
@@ -27622,9 +34394,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `endadornmentontouch` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setEndAdornmentOnTouch(a) {
         this._endAdornCb = a;
     }
+/**
+ * @method getEndAdornment
+ * @public
+ */
 /**
  * Returns the current value of `endadornment`.
  * @returns {any} Current value of `endadornment`.
@@ -27632,6 +34413,10 @@ ui.TextField = class extends ui.Control {
     getEndAdornment() {
         return this._endAdorn.text;
     }
+/**
+ * @method endAdornment
+ * @public
+ */
 /**
  * endAdornment
  * Context: get endAdornment() {
@@ -27646,6 +34431,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method variant
+ * @public
+ */
+/**
  * variant
  * Context: get variant() {
  * @method variant
@@ -27659,9 +34448,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `variant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setVariant(a) {
         this.variant = a;
     }
+/**
+ * @method getVariant
+ * @public
+ */
 /**
  * Returns the current value of `variant`.
  * @returns {any} Current value of `variant`.
@@ -27674,6 +34472,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method size
+ * @public
+ */
+/**
  * size
  * Context: get size() {
  * @method size
@@ -27685,6 +34487,10 @@ ui.TextField = class extends ui.Control {
     set sizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method sizeVariant
+ * @public
+ */
 /**
  * sizeVariant
  * Context: get sizeVariant() {
@@ -27699,9 +34505,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `sizevariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSizeVariant(a) {
         this.size = a;
     }
+/**
+ * @method getSizeVariant
+ * @public
+ */
 /**
  * Returns the current value of `sizevariant`.
  * @returns {any} Current value of `sizevariant`.
@@ -27713,6 +34528,10 @@ ui.TextField = class extends ui.Control {
         this._props.color = a ? a.toLowerCase() : "";
         this._render();
     }
+/**
+ * @method color
+ * @public
+ */
 /**
  * color
  * Context: get color() {
@@ -27727,9 +34546,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a) {
         this.color = a;
     }
+/**
+ * @method getColor
+ * @public
+ */
 /**
  * Returns the current value of `color`.
  * @returns {any} Current value of `color`.
@@ -27741,6 +34569,10 @@ ui.TextField = class extends ui.Control {
         this._props.type = a ? a.toLowerCase() : "text";
         this._render();
     }
+/**
+ * @method inputType
+ * @public
+ */
 /**
  * inputType
  * Context: get inputType() {
@@ -27755,9 +34587,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `inputtype` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setInputType(a) {
         this.inputType = a;
     }
+/**
+ * @method getInputType
+ * @public
+ */
 /**
  * Returns the current value of `inputtype`.
  * @returns {any} Current value of `inputtype`.
@@ -27780,6 +34621,10 @@ ui.TextField = class extends ui.Control {
         this._outlineColor = a;
     }
 /**
+ * @method outlineColor
+ * @public
+ */
+/**
  * outlineColor
  * Context: get outlineColor() {
  * @method outlineColor
@@ -27793,9 +34638,18 @@ ui.TextField = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `outlinecolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOutlineColor(a) {
         this.outlineColor = a;
     }
+/**
+ * @method getOutlineColor
+ * @public
+ */
 /**
  * Returns the current value of `outlinecolor`.
  * @returns {any} Current value of `outlinecolor`.
@@ -27821,6 +34675,10 @@ ui.TextField = class extends ui.Control {
         this._underlineColor = a;
     }
 /**
+ * @method underlineColor
+ * @public
+ */
+/**
  * underlineColor
  * Context: get underlineColor() {
  * @method underlineColor
@@ -27843,6 +34701,10 @@ ui.TextField = class extends ui.Control {
         this._underlineThickness = a;
     }
 /**
+ * @method underlineThickness
+ * @public
+ */
+/**
  * underlineThickness
  * Context: get underlineThickness() {
  * @method underlineThickness
@@ -27863,6 +34725,10 @@ ui.TextField = class extends ui.Control {
             (this._filledColor = a),
             this._render());
     }
+/**
+ * @method filledColor
+ * @public
+ */
 /**
  * filledColor
  * Context: get filledColor() {
@@ -27889,6 +34755,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method helperText
+ * @public
+ */
+/**
  * helperText
  * Context: get helperText() {
  * @method helperText
@@ -27902,6 +34772,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method error
+ * @public
+ */
+/**
  * error
  * Context: get error() {
  * @method error
@@ -27910,6 +34784,10 @@ ui.TextField = class extends ui.Control {
     get error() {
         return this._props.error;
     }
+/**
+ * Shows the control in the layout.
+ * @returns {{void}}
+ */
 /**
  * Shows the control in the layout.
  * @returns {void}
@@ -27922,6 +34800,10 @@ ui.TextField = class extends ui.Control {
         this._render();
     }
 /**
+ * @method stepIncrement
+ * @public
+ */
+/**
  * stepIncrement
  * Context: get stepIncrement() {
  * @method stepIncrement
@@ -27930,6 +34812,11 @@ ui.TextField = class extends ui.Control {
     get stepIncrement() {
         return this._props.inputProps.step;
     }
+/**
+ * Sets the `selection` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `selection` value.
  * @param {any} value - New value to apply.
@@ -27945,6 +34832,10 @@ ui.TextField = class extends ui.Control {
         )
             (c && d.focus(), d.setSelectionRange(a, b));
     }
+/**
+ * @method getSelection
+ * @public
+ */
 /**
  * Returns the current value of `selection`.
  * @returns {any} Current value of `selection`.
@@ -27981,6 +34872,10 @@ ui.addTimePicker = function (a, b) {
  * @classdesc Public UI control for `TimePicker`.
  */
 ui.TimePicker = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b = "", c, d) {
         this.options = b.toLowerCase();
         this._callback = c;
@@ -28015,6 +34910,10 @@ ui.TimePicker = class {
     }
 /**
  * Shows the control in the layout.
+ * @returns {{void}}
+ */
+/**
+ * Shows the control in the layout.
  * @returns {void}
  */
     show() {
@@ -28022,11 +34921,20 @@ ui.TimePicker = class {
     }
 /**
  * Hides the control from the layout.
+ * @returns {{void}}
+ */
+/**
+ * Hides the control from the layout.
  * @returns {void}
  */
     hide() {
         this._shown && (this._timeDlg.toggle(), (this._shown = !1));
     }
+/**
+ * Sets the `onselect` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onselect` value.
  * @param {any} value - New value to apply.
@@ -28040,12 +34948,21 @@ ui.TimePicker = class {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `format` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setFormat(a) {
         this._format = a;
     }
     set format(a) {
         this._format = a;
     }
+/**
+ * @method format
+ * @public
+ */
 /**
  * format
  * Context: get format() {
@@ -28056,12 +34973,20 @@ ui.TimePicker = class {
         return this._format;
     }
 /**
+ * Returns whether the control is currently visible.
+ * @returns {{boolean}}
+ */
+/**
  * Reports whether the element is currently visible.
  * @returns {boolean}
  */
     isVisible() {
         return this._shown;
     }
+/**
+ * Returns whether the control is currently visible.
+ * @returns {{boolean}}
+ */
 /**
  * Reports whether the element is currently visible.
  * @returns {boolean}
@@ -28085,6 +35010,10 @@ ui.showTimePicker = function (a, b, c) {
  * @classdesc Public UI control for `TimePickerDialog`.
  */
 ui.TimePickerDialog = class {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b = "", c) {
         this.options = b.toLowerCase();
         this._callback = c;
@@ -28136,6 +35065,10 @@ ui.TimePickerDialog = class {
     }
 /**
  * Hides the control from the layout.
+ * @returns {{void}}
+ */
+/**
+ * Hides the control from the layout.
  * @returns {void}
  */
     hide() {
@@ -28158,6 +35091,10 @@ ui.addTimeline = function (a, b, c, d, e) {
     return new ui.Timeline(a, b, c, d, e);
 };
 ui.Timeline = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "Timeline");
         this._list = [];
@@ -28388,6 +35325,10 @@ ui.Timeline = class extends ui.Control {
         this._render();
     }
 /**
+ * @method alignment
+ * @public
+ */
+/**
  * alignment
  * Context: get alignment() {
  * @method alignment
@@ -28400,6 +35341,10 @@ ui.Timeline = class extends ui.Control {
         this._props.variant = (a || "default").toLowerCase();
         this._render();
     }
+/**
+ * @method variant
+ * @public
+ */
 /**
  * variant
  * Context: get variant() {
@@ -28431,11 +35376,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `dotcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setDotColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] === a));
         this.setDotColorByIndex(c, b);
     }
+/**
+ * Sets the `dotcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `dotcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -28461,11 +35416,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `dotcornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setDotCornerRadius(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] === a));
         this.setDotCornerRadiusByIndex(c, b);
     }
+/**
+ * Sets the `dotcornerradiusbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `dotcornerradiusbyindex` value.
  * @param {any} value - New value to apply.
@@ -28484,10 +35449,20 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `icon` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIcon(a, b) {
         const c = this._list.findIndex(d => d[0] === a);
         this.setIconByIndex(c, b);
     }
+/**
+ * Sets the `iconbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconbyindex` value.
  * @param {any} value - New value to apply.
@@ -28514,11 +35489,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconColor(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] === a));
         this.setIconColorByIndex(c, b);
     }
+/**
+ * Sets the `iconcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -28549,11 +35534,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconSize(a, b) {
         let c = a;
         "string" === typeof a && (c = this._list.findIndex(d => d[0] === a));
         this.setIconSizeByIndex(c, b);
     }
+/**
+ * Sets the `iconsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `iconsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -28584,10 +35579,20 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextColor(a, b) {
         const c = this._list.findIndex(d => d[0] === a);
         this.setTextColorByIndex(c, b);
     }
+/**
+ * Sets the `textcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -28610,11 +35615,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextSize(a, b) {
         let c = a;
         "string" === typeof a && (c = this._list.findIndex(d => d[0] === a));
         this.setTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `textsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -28634,11 +35649,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textvariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextVariant(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] === a));
         this.setTextVariantByIndex(c, b);
     }
+/**
+ * Sets the `textvariantbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textvariantbyindex` value.
  * @param {any} value - New value to apply.
@@ -28655,6 +35680,10 @@ ui.Timeline = class extends ui.Control {
         this._render();
     }
 /**
+ * @method textWeight
+ * @public
+ */
+/**
  * textWeight
  * Context: get textWeight() {
  * @method textWeight
@@ -28668,11 +35697,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextWeight(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setTextWeightByIndex(c, b);
     }
+/**
+ * Sets the `textweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -28704,11 +35743,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `secondarytextcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSecondaryTextColor(a, b) {
         let c = a;
         "string" === typeof a && (c = this._list.findIndex(d => d[0] === a));
         this.setSecondaryTextColorByIndex(c, b);
     }
+/**
+ * Sets the `secondarytextcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `secondarytextcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -28731,11 +35780,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `secondarytextsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSecondaryTextSize(a, b) {
         let c = a;
         "string" === typeof a && (c = this._list.findIndex(d => d[0] === a));
         this.setSecondaryTextSizeByIndex(c, b);
     }
+/**
+ * Sets the `secondarytextsizebyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `secondarytextsizebyindex` value.
  * @param {any} value - New value to apply.
@@ -28755,11 +35814,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `secondarytextvariant` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSecondaryTextVariant(a, b) {
         let c = a;
         "string" === typeof a && (c = this._list.findIndex(d => d[0] === a));
         this.setSecondaryTextVariantByIndex(c, b);
     }
+/**
+ * Sets the `secondarytextvariantbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `secondarytextvariantbyindex` value.
  * @param {any} value - New value to apply.
@@ -28776,6 +35845,10 @@ ui.Timeline = class extends ui.Control {
         this._render();
     }
 /**
+ * @method secondaryTextWeight
+ * @public
+ */
+/**
  * secondaryTextWeight
  * Context: get secondaryTextWeight() {
  * @method secondaryTextWeight
@@ -28789,11 +35862,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `secondarytextweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setSecondaryTextWeight(a, b) {
         let c = a;
         "string" == typeof a && (c = this._list.findIndex(d => d[0] == a));
         this.setSecondaryTextWeightByIndex(c, b);
     }
+/**
+ * Sets the `secondarytextweightbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `secondarytextweightbyindex` value.
  * @param {any} value - New value to apply.
@@ -28813,11 +35896,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `connectorcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setConnectorColor(a, b) {
         let c = a;
         "string" === typeof a && (c = this._list.findIndex(d => d[0] === a));
         this.setConnectorColorByIndex(c, b);
     }
+/**
+ * Sets the `connectorcolorbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `connectorcolorbyindex` value.
  * @param {any} value - New value to apply.
@@ -28836,6 +35929,11 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `connectorwidth` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setConnectorWidth(a, b) {
         let c = a;
         "string" === typeof a && (c = this._list.findIndex(d => d[0] === a));
@@ -28846,10 +35944,19 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `connectorwidthbyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setConnectorWidthByIndex(a, b) {
         this._connectorStyles[a].width = b;
         this._render();
     }
+/**
+ * @method getLayout
+ * @public
+ */
 /**
  * Returns the current value of `layout`.
  * @returns {any} Current value of `layout`.
@@ -28864,6 +35971,10 @@ ui.Timeline = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -28872,6 +35983,11 @@ ui.Timeline = class extends ui.Control {
     get list() {
         return this._list;
     }
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
@@ -28887,6 +36003,10 @@ ui.Timeline = class extends ui.Control {
     }
 /**
  * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
+/**
+ * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
  */
     popItem() {
@@ -28895,6 +36015,10 @@ ui.Timeline = class extends ui.Control {
         this._render();
         return a;
     }
+/**
+ * Removes the first/last item and returns it.
+ * @returns {{Array|string|number}} Removed item.
+ */
 /**
  * Removes the first/last item and returns it.
  * @returns {Array|string|number} Removed item.
@@ -28908,12 +36032,22 @@ ui.Timeline = class extends ui.Control {
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
  * @returns {void}
  */
     removeItem(a) {
         const b = this._list.findIndex(c => c[0] === a);
         this.removeItemByIndex(b);
     }
+/**
+ * Removes an item from the widget list by value or index.
+ * @param {string|number} value - Display value or zero-based index.
+ * @returns {{void}}
+ */
 /**
  * Removes an item from the widget list by value or index.
  * @param {string|number} value - Display value or zero-based index.
@@ -28929,11 +36063,21 @@ ui.Timeline = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `item` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItem(a, b, c, d) {
         let e = a;
         "string" == typeof a && (e = this._list.findIndex(f => f[0] == a));
         this.setItemByIndex(e, b, c, d);
     }
+/**
+ * Sets the `itembyindex` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `itembyindex` value.
  * @param {any} value - New value to apply.
@@ -28958,6 +36102,10 @@ ui.addTreeView = function (a, b, c, d, e) {
     return new ui.TreeView(a, b, c, d, e);
 };
 ui.TreeView = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "TreeView");
         this._list = b ? JSON.parse(JSON.stringify(b)) : {};
@@ -29107,9 +36255,19 @@ ui.TreeView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `ontoggle` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnToggle(a) {
         this._onToggle = a;
     }
+/**
+ * Sets the `list` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `list` value.
  * @param {any} value - New value to apply.
@@ -29119,6 +36277,10 @@ ui.TreeView = class extends ui.Control {
         this._list = a ? JSON.parse(JSON.stringify(a)) : {};
         this._render();
     }
+/**
+ * @method getList
+ * @public
+ */
 /**
  * Returns the current value of `list`.
  * @returns {any} Current value of `list`.
@@ -29131,6 +36293,10 @@ ui.TreeView = class extends ui.Control {
         this._render();
     }
 /**
+ * @method list
+ * @public
+ */
+/**
  * list
  * Context: get list() {
  * @method list
@@ -29139,6 +36305,10 @@ ui.TreeView = class extends ui.Control {
     get list() {
         return this._list;
     }
+/**
+ * @method value
+ * @public
+ */
 /**
  * value
  * Context: get value() {
@@ -29153,6 +36323,10 @@ ui.TreeView = class extends ui.Control {
         this._render();
     }
 /**
+ * @method selected
+ * @public
+ */
+/**
  * selected
  * Context: get selected() {
  * @method selected
@@ -29166,6 +36340,10 @@ ui.TreeView = class extends ui.Control {
         this._render();
     }
 /**
+ * @method expanded
+ * @public
+ */
+/**
  * expanded
  * Context: get expanded() {
  * @method expanded
@@ -29177,12 +36355,21 @@ ui.TreeView = class extends ui.Control {
 /**
  * Appends a new item into the widget item list.
  * @param {string|number|Object} value - Item payload or display value.
+ * @returns {{void}}
+ */
+/**
+ * Appends a new item into the widget item list.
+ * @param {string|number|Object} value - Item payload or display value.
  * @returns {void}
  */
     addItem(a, b) {
         this._list[a] = b ? JSON.parse(JSON.stringify(b)) : {};
         this._render();
     }
+/**
+ * @method getItem
+ * @public
+ */
 /**
  * Returns the current value of `item`.
  * @returns {any} Current value of `item`.
@@ -29205,6 +36392,10 @@ ui.TreeView = class extends ui.Control {
         }
     }
 /**
+ * @method fontFile
+ * @public
+ */
+/**
  * fontFile
  * Context: get fontFile() {
  * @method fontFile
@@ -29218,6 +36409,11 @@ ui.TreeView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `fontfile` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setFontFile(a) {
         this.fontFile = a;
     }
@@ -29225,6 +36421,10 @@ ui.TreeView = class extends ui.Control {
         this._props.collapseIcon = a;
         this._render();
     }
+/**
+ * @method collapseIcon
+ * @public
+ */
 /**
  * collapseIcon
  * Context: get collapseIcon() {
@@ -29238,6 +36438,10 @@ ui.TreeView = class extends ui.Control {
         this._props.expandIcon = a;
         this._render();
     }
+/**
+ * @method expandIcon
+ * @public
+ */
 /**
  * expandIcon
  * Context: get expandIcon() {
@@ -29282,11 +36486,21 @@ ui.TreeView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `color` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setColor(a, b = "") {
         a = this._getPath(a);
         this._pathStyles[a] &&
             ((this._pathStyles[a].backgroundColor = b), this._render());
     }
+/**
+ * Sets the `textcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textcolor` value.
  * @param {any} value - New value to apply.
@@ -29303,6 +36517,11 @@ ui.TreeView = class extends ui.Control {
         });
         this._render();
     }
+/**
+ * Sets the `textsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `textsize` value.
  * @param {any} value - New value to apply.
@@ -29325,6 +36544,11 @@ ui.TreeView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `textweight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setTextWeight(a, b) {
         a = this._getPath(a);
         this._pathStyles[a] &&
@@ -29341,6 +36565,11 @@ ui.TreeView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itemheight` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemHeight(a, b, c = "px") {
         a = this._getPath(a);
         this._pathStyles[a] &&
@@ -29352,6 +36581,10 @@ ui.TreeView = class extends ui.Control {
         });
         this._render();
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * Sets the `itempadding` value.
  * @param {any} value - New value to apply.
@@ -29391,6 +36624,11 @@ ui.TreeView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `itemcornerradius` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setItemCornerRadius(a, b, c, d, e, f) {
         "number" == typeof a ?
             ((f = e),
@@ -29424,6 +36662,11 @@ ui.TreeView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconcolor` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconColor(a, b) {
         a = this._getPath(a);
         this._pathIconStyles[a] &&
@@ -29440,6 +36683,11 @@ ui.TreeView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `iconsize` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setIconSize(a, b) {
         a = this._getPath(a);
         this._pathIconStyles[a] &&
@@ -29451,6 +36699,10 @@ ui.TreeView = class extends ui.Control {
         });
         this._render();
     }
+/**
+ * Margin/Padding state object.
+ * @type {{Object}}
+ */
 /**
  * Sets the `iconmargins` value.
  * @param {any} value - New value to apply.
@@ -29478,6 +36730,10 @@ ui.addVideoView = function (a, b = "", c = "", d, e) {
     return new ui.VideoView(a, b, c, d, e);
 };
 ui.VideoView = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "VideoView");
         this._url = b;
@@ -29544,6 +36800,10 @@ ui.VideoView = class extends ui.Control {
         this._ctl.src = a;
     }
 /**
+ * @method url
+ * @public
+ */
+/**
  * url
  * Context: get url() {
  * @method url
@@ -29556,6 +36816,10 @@ ui.VideoView = class extends ui.Control {
         this._ctl.volume = a;
     }
 /**
+ * @method volume
+ * @public
+ */
+/**
  * volume
  * Context: get volume() {
  * @method volume
@@ -29564,6 +36828,10 @@ ui.VideoView = class extends ui.Control {
     get volume() {
         return this._ctl.volume;
     }
+/**
+ * @method duration
+ * @public
+ */
 /**
  * duration
  * Context: get duration() {
@@ -29574,6 +36842,10 @@ ui.VideoView = class extends ui.Control {
         return this._ctl.duration;
     }
 /**
+ * @method played
+ * @public
+ */
+/**
  * played
  * Context: get played() {
  * @method played
@@ -29583,6 +36855,10 @@ ui.VideoView = class extends ui.Control {
         return this._ctl.played;
     }
 /**
+ * @method paused
+ * @public
+ */
+/**
  * paused
  * Context: get paused() {
  * @method paused
@@ -29591,6 +36867,10 @@ ui.VideoView = class extends ui.Control {
     get paused() {
         return this._ctl.paused;
     }
+/**
+ * @method completed
+ * @public
+ */
 /**
  * completed
  * Context: get completed() {
@@ -29604,6 +36884,10 @@ ui.VideoView = class extends ui.Control {
         this._ctl.muted = a;
     }
 /**
+ * @method muted
+ * @public
+ */
+/**
  * muted
  * Context: get muted() {
  * @method muted
@@ -29612,6 +36896,10 @@ ui.VideoView = class extends ui.Control {
     get muted() {
         return this._ctl.muted;
     }
+/**
+ * @method seeking
+ * @public
+ */
 /**
  * seeking
  * Context: get seeking() {
@@ -29625,6 +36913,10 @@ ui.VideoView = class extends ui.Control {
         this._ctl.playbackRate = a;
     }
 /**
+ * @method speed
+ * @public
+ */
+/**
  * speed
  * Context: get speed() {
  * @method speed
@@ -29637,6 +36929,10 @@ ui.VideoView = class extends ui.Control {
         this._ctl.loop = a;
     }
 /**
+ * @method loop
+ * @public
+ */
+/**
  * loop
  * Context: get loop() {
  * @method loop
@@ -29645,6 +36941,10 @@ ui.VideoView = class extends ui.Control {
     get loop() {
         return this._ctl.loop;
     }
+/**
+ * @method enterFullscreen
+ * @public
+ */
 /**
  * enterFullscreen
  * Context: enterFullscreen() {
@@ -29657,6 +36957,10 @@ ui.VideoView = class extends ui.Control {
         :   console.warn("Fullscreen is not supported");
     }
 /**
+ * @method exitFullscreen
+ * @public
+ */
+/**
  * exitFullscreen
  * Context: exitFullscreen() {
  * @method exitFullscreen
@@ -29668,6 +36972,10 @@ ui.VideoView = class extends ui.Control {
         :   console.warn("Video is not playing in fullscreen");
     }
 /**
+ * @method play
+ * @public
+ */
+/**
  * play
  * Context: play() {
  * @method play
@@ -29676,6 +36984,10 @@ ui.VideoView = class extends ui.Control {
     play() {
         this._ctl.play();
     }
+/**
+ * @method stop
+ * @public
+ */
 /**
  * stop
  * Context: stop() {
@@ -29690,9 +37002,19 @@ ui.VideoView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onready` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnReady(a) {
         this._onReady = a;
     }
+/**
+ * Sets the `onplay` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onplay` value.
  * @param {any} value - New value to apply.
@@ -29706,9 +37028,19 @@ ui.VideoView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onpause` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnPause(a) {
         this._onPause = a;
     }
+/**
+ * Sets the `oncomplete` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `oncomplete` value.
  * @param {any} value - New value to apply.
@@ -29722,9 +37054,19 @@ ui.VideoView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onerror` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnError(a) {
         this._onError = a;
     }
+/**
+ * Sets the `onseek` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onseek` value.
  * @param {any} value - New value to apply.
@@ -29738,9 +37080,19 @@ ui.VideoView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onseeking` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnSeeking(a) {
         this._onSeeking = a;
     }
+/**
+ * Sets the `onvolume` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onvolume` value.
  * @param {any} value - New value to apply.
@@ -29754,9 +37106,18 @@ ui.VideoView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onprogress` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnProgress(a) {
         this._onProg = a;
     }
+/**
+ * @method load
+ * @public
+ */
 /**
  * load
  * Context: load() {
@@ -29767,6 +37128,10 @@ ui.VideoView = class extends ui.Control {
         this._ctl.load();
     }
 /**
+ * @method seekTo
+ * @public
+ */
+/**
  * seekTo
  * Context: seekTo(a) {
  * @method seekTo
@@ -29775,6 +37140,10 @@ ui.VideoView = class extends ui.Control {
     seekTo(a) {
         this._ctl.currentTime = a;
     }
+/**
+ * @method capture
+ * @public
+ */
 /**
  * capture
  * Context: capture(a = "jpg", b = "base64") {
@@ -29812,6 +37181,10 @@ ui.addWebView = function (a, b, c, d, e) {
     return new ui.WebView(a, b, c, d, e);
 };
 ui.WebView = class extends ui.Control {
+/**
+ * @method constructor
+ * @public
+ */
     constructor(a, b, c, d, e) {
         super(a, d, e, c, "WebView");
         this._url = b || "about:blank";
@@ -29865,6 +37238,10 @@ ui.WebView = class extends ui.Control {
         this._div && this._div.appendChild(this._ctl);
     }
 /**
+ * @method loadUrl
+ * @public
+ */
+/**
  * loadUrl
  * Context: loadUrl(a) {
  * @method loadUrl
@@ -29880,6 +37257,10 @@ ui.WebView = class extends ui.Control {
         this._ctl.src = this._url;
     }
 /**
+ * @method url
+ * @public
+ */
+/**
  * url
  * Context: get url() {
  * @method url
@@ -29893,9 +37274,19 @@ ui.WebView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onload` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnLoad(a) {
         this._onload = a;
     }
+/**
+ * Sets the `onerror` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onerror` value.
  * @param {any} value - New value to apply.
@@ -29909,9 +37300,19 @@ ui.WebView = class extends ui.Control {
  * @param {any} value - New value to apply.
  * @returns {void}
  */
+/**
+ * Sets the `onurl` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
     setOnUrl(a) {
         this._onUrl = a;
     }
+/**
+ * Sets the `onprogress` value.
+ * @param {any} value - New value to apply.
+ * @returns {void}
+ */
 /**
  * Sets the `onprogress` value.
  * @param {any} value - New value to apply.
@@ -29924,6 +37325,10 @@ ui.WebView = class extends ui.Control {
         this._ctl.srcdoc = a;
     }
 /**
+ * @method html
+ * @public
+ */
+/**
  * html
  * Context: get html() {
  * @method html
@@ -29935,6 +37340,10 @@ ui.WebView = class extends ui.Control {
     set errorPage(a) {
         this._errorUrl = a;
     }
+/**
+ * @method errorPage
+ * @public
+ */
 /**
  * errorPage
  * Context: get errorPage() {
@@ -29949,6 +37358,10 @@ ui.WebView = class extends ui.Control {
         this.document.body.style.zoom = 100 * a + "%";
     }
 /**
+ * @method textZoom
+ * @public
+ */
+/**
  * textZoom
  * Context: get textZoom() {
  * @method textZoom
@@ -29958,6 +37371,10 @@ ui.WebView = class extends ui.Control {
         return this._textZoom;
     }
 /**
+ * @method stop
+ * @public
+ */
+/**
  * stop
  * Context: stop() {
  * @method stop
@@ -29966,6 +37383,10 @@ ui.WebView = class extends ui.Control {
     stop() {
         this._ctl.src = "about:blank";
     }
+/**
+ * @method reload
+ * @public
+ */
 /**
  * reload
  * Context: reload() {
@@ -29979,6 +37400,10 @@ ui.WebView = class extends ui.Control {
             this._ctl.srcdoc = a;
         } else this._url && (this._ctl.src = this._url);
     }
+/**
+ * @method print
+ * @public
+ */
 /**
  * print
  * Context: print() {
