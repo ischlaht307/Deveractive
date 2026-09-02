@@ -1,6 +1,17 @@
 /** @format */
+// @ts-nocheck
+// !!!! ====================================================================================
+
+// !!!! ====================================================================================
+
+
 
 const utils = {};
+
+
+// !!!! ====================================================================================
+
+// !!!! ====================================================================================
 
 /**
  * Converts a given value to its lowercase equivalent.
@@ -33,6 +44,12 @@ utils.toLowerCase = val => {
     return newList;
 };
 
+// !!!! ====================================================================================
+
+
+// !!!! ====================================================================================
+
+
 /**
  * Converts various data types into an array.
  * - If the input is already an array, it is returned as is.
@@ -62,6 +79,10 @@ utils.toArray = val => {
     if (val instanceof Map) return Array.from(val.values());
     return [];
 };
+
+
+// !!!! ====================================================================================
+
 
 /**
  * Converts various data types into a Set.
@@ -99,6 +120,12 @@ utils.toSet = val => {
     if (val instanceof Set) return val;
 };
 
+
+// !!!! ====================================================================================
+
+// !!!! ====================================================================================
+
+
 /**
  * Checks if a value is strictly null.
  *
@@ -116,6 +143,10 @@ utils.isNull = val => {
     return val === null;
 };
 
+
+// !!!! ====================================================================================
+
+
 /**
  * Checks if a value is strictly undefined.
  *
@@ -132,6 +163,10 @@ utils.isNull = val => {
 utils.isUndefined = val => {
     return val === undefined;
 };
+
+
+// !!!! ====================================================================================
+
 
 /**
  * Checks if a value is null or undefined (i.e., nullish).
@@ -153,6 +188,10 @@ utils.isUndefined = val => {
 utils.isNullish = val => {
     return utils.isNull(val) || utils.isUndefined(val);
 };
+
+
+// !!!! ====================================================================================
+
 
 /**
  * Checks if a value is considered empty. Currently, it returns true if the value is nullish (null or undefined).
@@ -178,6 +217,10 @@ utils.isEmpty = val => {
     return false; // Explicitly return false if not nullish
 };
 
+
+// !!!! ====================================================================================
+
+
 /**
  * Checks if a value is a function.
  * This check is robust and typically works across different JavaScript environments.
@@ -197,6 +240,10 @@ utils.isEmpty = val => {
 utils.isFunction = val => {
     return !!(val && val.constructor && val.call && val.apply);
 };
+
+
+// !!!! ====================================================================================
+
 
 /**
  * Checks if a value is a plain JavaScript object (i.e., an object created by `{}` or `new Object()`).
@@ -224,6 +271,10 @@ utils.isObject = val => {
     );
 };
 
+
+// !!!! ====================================================================================
+
+
 /**
  * Checks if a value is an array.
  *
@@ -243,6 +294,10 @@ utils.isArray = val => {
     return Array.isArray(val);
 };
 
+
+// !!!! ====================================================================================
+
+
 /**
  * Checks if a value is a string.
  *
@@ -259,6 +314,10 @@ utils.isArray = val => {
 utils.isString = val => {
     return typeof val === "string" || val instanceof String;
 };
+
+
+// !!!! ====================================================================================
+
 
 /**
  * Checks if a value is a finite number.
@@ -281,6 +340,9 @@ utils.isNumber = val => {
     return Number.isFinite(val);
 };
 
+
+// !!!! ====================================================================================
+
 /**
  * Checks if a value is a boolean.
  *
@@ -299,6 +361,10 @@ utils.isNumber = val => {
 utils.isBoolean = val => {
     return typeof val === "boolean";
 };
+
+
+// !!!! ====================================================================================
+
 
 /**
  * Checks if a value is a finite floating-point number (i.e., not an integer).
@@ -319,6 +385,10 @@ utils.isFloat = val => {
     return Number.isFinite(val) && val % 1 !== 0;
 };
 
+
+// !!!! ====================================================================================
+
+
 /**
  * Checks if a value is a finite integer.
  *
@@ -337,6 +407,10 @@ utils.isFloat = val => {
 utils.isInteger = val => {
     return Number.isFinite(val) && val % 1 === 0;
 };
+
+
+// !!!! ====================================================================================
+
 
 /**
  * Checks if a value is a Set object.
@@ -357,6 +431,10 @@ utils.isSet = val => {
     return val instanceof Set;
 };
 
+
+// !!!! ====================================================================================
+
+
 /**
  * Checks if a value is a Map object.
  *
@@ -375,6 +453,12 @@ utils.isSet = val => {
 utils.isMap = val => {
     return val instanceof Map;
 };
+
+
+// !!!! ====================================================================================
+
+// !!!! ====================================================================================
+
 
 /**
  * Checks if an object has a specific key.
@@ -397,6 +481,10 @@ utils.hasKey = (obj, key) => {
     return result.length > 0;
 };
 
+
+// !!!! ====================================================================================
+
+
 /**
  * Checks if an iterable object contains a specific value.
  *
@@ -417,7 +505,11 @@ utils.has = (obj, val) => {
         if (item === val) result = true;
     });
     return result;
-}
+};
+
+
+// !!!! ====================================================================================
+
 
 utils.hasAny = (obj, ...vals) => {
     let result = false;
@@ -425,7 +517,11 @@ utils.hasAny = (obj, ...vals) => {
         if (utils.has(obj, key)) result = true;
     });
     return result;
-}
+};
+
+
+// !!!! ====================================================================================
+
 
 utils.hasAnyRecurse = (obj, ...vals) => {
     let result = false;
@@ -434,7 +530,11 @@ utils.hasAnyRecurse = (obj, ...vals) => {
         if (utils.has(obj, key)) result = true;
     });
     return result;
-}
+};
+
+
+// !!!! ====================================================================================
+
 
 /**
  * Checks if an iterable object contains all specified values.
@@ -457,7 +557,11 @@ utils.hasAll = (obj, ...vals) => {
         if (!utils.has(obj, key)) result = false;
     });
     return result;
-}
+};
+
+
+// !!!! ====================================================================================
+
 
 /**
  * Checks if an iterable object contains all specified values, including those in nested arrays.
@@ -483,7 +587,13 @@ utils.hasAllRecurse = (obj, ...vals) => {
         if (!utils.has(obj, key)) result = false;
     });
     return result;
-}
+};
+
+
+// !!!! ====================================================================================
+
+// !!!! ====================================================================================
+
 
 /**
  * Finds all occurrences of specified values within an iterable object and returns them as an array.
@@ -507,7 +617,10 @@ utils.matchAll = (obj, ...vals) => {
         if (utils.has(obj, key)) result.push(key);
     });
     return result;
-}
+};
+
+
+// !!!! ====================================================================================
 
 
 /**
@@ -538,7 +651,14 @@ utils.matchAllReg = (obj, regex) => {
         result.push(matches);
     }
     return result;
-}
+};
+
+
+// !!!! ====================================================================================
+// ?? ======================================================================================
+// ?? ======================================================================================
+// !!!! ====================================================================================
+
 
 
 
@@ -678,6 +798,12 @@ utils.u_UseInternalInterfaces = function () {
         return this;
     }.bind(Object.prototype);
 };
+
+// !!!! ====================================================================================
+
+
+// !!!! ====================================================================================
+
 
 //----------------------------------------------------------------------------------------------------------
 

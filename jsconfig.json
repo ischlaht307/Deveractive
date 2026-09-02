@@ -10,8 +10,8 @@
 		"moduleResolution": "node"
 	},
 	"typeAcquisition": {
-		"include": ["jest"]
+		"include": ["jest", "node", "nwjs", "nwjs-types"]
 	},
-	// "include": ["srcs/**/*", "utils.mjs", "Lib/**/*","" "*.mjs", "utils.d.ts", "types/**/*.d.ts"],
+	"include": ["srcs/**/*", "utils.mjs", "Lib/**/*", "utils.d.ts", "types/**/*.d.ts"],
 	"exclude": ["node_modules", "docs", "trash"]
 }

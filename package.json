@@ -1,19 +1,61 @@
 {
-    "type": "module",
-    "name": "deveractive",
-    "version": "1.0.0",
-    "description": "Deveractive",
+    "name": "popcut",
+    "chromium-args": "--enable-node-worker --mixed-context",
+    "bg-script": "./srcs/components/modals/bgscript.js",
     "main": "index.html",
+    "window": {
+        "title": "Popcut",
+        "icon": "./g",
+        "toolbar": false,
+        "frame": true,
+        "position": "top left",
+        "resizable": true,
+        "width": 500,
+        "height": 250,
+        "min_width": 400,
+        "min_height": 200,
+        "max_width": 1080,
+        "max_height": 600
+    },
+    "version": "1.0.0",
+    "description": "Popcut",
     "author": "MrSch",
     "license": "MIT",
     "keywords": [
-        "deveractive"
+        "popcut",
+        "shortcut",
+        "popup",
+        "nwjs",
+        "nw",
+        "node-webkit",
+        "nodejs",
+        "javascript",
+        "desktop",
+        "hotkey",
+        "hotkeys"
     ],
-    "dependencies": {
-        "@mendable/firecrawl-js": "^4.3.7"
-    },
     "scripts": {
         "setup": "npm install && npm start",
-        "start": "nw C:/Users/mrsch/Documents/devops/projects/enjine.io/deveractive/"
+        "start": "C:/Users/mrsch/Documents/devops/nw.js/bin/nw.exe C:/Users/mrsch/Documents/devops/projects/nw/popcut",
+        "runScript": "npm run start",
+        "runInstall": "npm run setup"
+    },
+    "devDependencies": {
+        "@types/fs-extra": "^11.0.4",
+        "@types/fs-promise": "^1.0.3",
+        "@types/jquery": "^4.0.1",
+        "@types/node": "^26.4.0",
+        "@types/nw.js": "^0.115.0",
+        "@types/react": "^19.2.18",
+        "@types/react-dom": "^19.2.5"
+    },
+    "dependencies": {
+        "nw.gui": "^0.0.1-security"
+    },
+    "cross_origin_embedder_policy": {
+        "value": "require-corp"
+    },
+    "cross_origin_opener_policy": {
+        "value": "same-origin"
     }
 }
