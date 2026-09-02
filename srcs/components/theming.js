@@ -42,7 +42,6 @@ class Theming {
 
         return {
 
-
             set mode(md){
                 if(!isfun(ui.setTheme)){
                      throw new TypeError(`ui.setTheme is not available! [theming.js, Theming.theme.mode setter]`);
